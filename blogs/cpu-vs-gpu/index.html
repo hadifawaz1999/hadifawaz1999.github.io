@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CPU vs GPU | Parallel Pixel Lab</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="model.js"></script>
+    <script defer src="sobel.js"></script>
+    <script defer src="app.js"></script>
+    <script defer src="rgb.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="eyebrow">COMPUTER SCIENCE / INTERACTIVE LAB</div>
+        <h1>One image. <span>Two architectures.</span></h1>
+        <p>
+          A CPU has a few versatile cores. A GPU can perform the same operation
+          on many pixels at once. Draw an image and watch them race.
+        </p>
+        <div class="header-meta">
+          <a href="https://ai-fawaz.fr/">Authored by Ali Ismail-Fawaz ↗</a>
+          <div class="badge">
+            Interactive illustration · Not a hardware benchmark
+          </div>
+        </div>
+      </header>
+      <section class="controls" aria-label="Simulation settings">
+        <label
+          >Hardware preset<select id="preset">
+            <option value="learning">Learning mode</option>
+            <option value="entry">Entry-level desktop</option>
+            <option value="gaming">Gaming desktop</option>
+            <option value="high">High-end desktop</option>
+            <option value="custom">Custom</option>
+          </select></label
+        ><label
+          >Mode<select id="mode">
+            <option value="ideal">Explore parallelism</option>
+            <option value="real">Real-world constraints</option>
+          </select></label
+        ><label
+          >Resolution<select id="size">
+            <option value="16">16 × 16 px</option>
+            <option value="32" selected>32 × 32 px</option>
+            <option value="64">64 × 64 px</option>
+            <option value="128">128 × 128 px</option>
+            <option value="256">256 × 256 px</option>
+          </select></label
+        ><label
+          >Operation<select id="operation">
+            <option value="invert">Color inversion</option>
+            <option value="gray">Grayscale</option>
+            <option value="bright">Brightness +60</option>
+            <option value="threshold">Threshold</option>
+            <option value="branch">Adaptive brightness (branching)</option>
+            <option value="sobelX">Sobel X — vertical edges</option>
+            <option value="sobelY">Sobel Y — horizontal edges</option>
+            <option value="sobelXY">Sobel XY — all edges</option>
+            <option value="customFilter">Custom 3 × 3 filter</option>
+          </select></label
+        ><label
+          >CPU cores<select id="cpuWorkers">
+            <option>1</option>
+            <option>2</option>
+            <option selected>4</option>
+            <option>8</option>
+            <option>16</option>
+            <option>32</option>
+          </select></label
+        ><label
+          >GPU multiprocessors (SMs)<select id="gpuWorkers">
+            <option>1</option>
+            <option selected>4</option>
+            <option>20</option>
+            <option>40</option>
+            <option>46</option>
+            <option>80</option>
+            <option>128</option>
+          </select></label
+        ><label
+          >Speed <output id="speedLabel">20 frames/s</output
+          ><input id="speed" type="range" min="1" max="120" value="20"
+        /></label>
+      </section>
+      <section class="boards">
+        <article class="card source">
+          <div class="cardhead">
+            <div>
+              <small>01 / INPUT</small>
+              <h2>Your canvas</h2>
+            </div>
+            <button id="rgbOpen">Explore RGB</button>
+          </div>
+          <div
+            class="tools drawing-tools"
+            role="group"
+            aria-label="Drawing tools"
+          >
+            <span class="tool-caption">Drawing tools</span
+            ><label class="color"
+              >Ink <input type="color" id="color" value="#ffba69" /></label
+            ><button id="brush" aria-pressed="true">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="m14 6 4 4M4 20c4 1 7-1 7-4l9-9a2.8 2.8 0 0 0-4-4l-9 9c-3 0-5 3-3 8Z"
+                /></svg
+              >Brush</button
+            ><button id="inspect" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="10" cy="10" r="6" />
+                <path d="m15 15 6 6M10 7v6M7 10h6" /></svg
+              >Inspect</button
+            ><button id="eraser" aria-pressed="false">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="m3 14 10-10a2 2 0 0 1 3 0l5 5a2 2 0 0 1 0 3l-8 8H9Z M8 9l9 9M13 20h9"
+                /></svg
+              >Eraser</button
+            ><label
+              >Size
+              <select id="brushSize">
+                <option>1</option>
+                <option selected>2</option>
+                <option>4</option>
+              </select></label
+            >
+          </div>
+          <div class="canvas-slot">
+            <canvas id="source" aria-label="Drawing canvas"></canvas>
+          </div>
+          <div class="card-footer">
+            <div id="sobelInfo" hidden></div>
+            <div class="tools">
+              <button id="sample">Sample art</button
+              ><button id="clear">Clear</button
+              ><label class="upload"
+                >Upload image<input id="upload" type="file" accept="image/*"
+              /></label>
+            </div>
+          </div>
+        </article>
+        <article class="card cpu">
+          <div class="cardhead">
+            <div>
+              <small>02 / FEW VERSATILE CORES</small>
+              <h2>CPU</h2>
+            </div>
+            <span class="pill" id="cpuBadge"></span>
+          </div>
+          <div class="architecture" id="cpuUnits"></div>
+          <div class="canvas-slot">
+            <canvas id="cpu" aria-label="CPU processing visualization"></canvas>
+          </div>
+          <div class="card-footer">
+            <div class="progress"><i id="cpuBar"></i></div>
+            <div class="metrics" id="cpuStats"></div>
+          </div>
+        </article>
+        <article class="card gpu">
+          <div class="cardhead">
+            <div>
+              <small>03 / MANY PARALLEL LANES</small>
+              <h2>GPU</h2>
+            </div>
+            <span class="pill" id="gpuBadge"></span>
+          </div>
+          <div class="architecture" id="gpuUnits"></div>
+          <div class="canvas-slot">
+            <canvas id="gpu" aria-label="GPU processing visualization"></canvas>
+          </div>
+          <div class="card-footer">
+            <div class="progress"><i id="gpuBar"></i></div>
+            <div class="metrics" id="gpuStats"></div>
+          </div>
+        </article>
+      </section>
+      <section class="transport">
+        <button class="primary" id="start">▶ Start</button
+        ><button id="step">Step</button><button id="reset">Reset run</button
+        ><span id="status" role="status">Ready to process</span
+        ><button id="settings">Model &amp; assumptions</button>
+        <div class="legend">
+          <span>▧ Active batch</span><span>■ Processed pixels</span>
+        </div>
+      </section>
+      <section class="summary">
+        <div>
+          <small>ESTIMATED SPEEDUP</small><strong id="speedup">32×</strong>
+          <p id="formula"></p>
+          <p id="capacityRatio"></p>
+        </div>
+        <div>
+          <h2><span id="verdict">Same work. Different architecture.</span></h2>
+          <p><span id="explanation"></span></p>
+        </div>
+      </section>
+    </main>
+    <dialog id="modelDialog">
+      <form method="dialog"><button class="close">Close</button></form>
+      <h2>How the race works</h2>
+      <p>
+        Parallelism mode compares ideal arithmetic throughput only, with data
+        ready in memory. Real-world mode adds bandwidth, launch and transfers.
+        Neither mode predicts measured hardware performance.
+      </p>
+      <p>
+        Presets are illustrative configurations, not exact commercial hardware.
+        Scalar mode assumes one packed 32-bit pixel; vector widths represent
+        packed RGBA8 data capacity, not guaranteed instruction throughput. GPU
+        lanes represent ideal arithmetic capacity; warp scheduling and
+        instruction type affect real throughput. Illustrative desktop-class
+        effective rates, editable for teaching; not calibrated to a particular
+        device. Times in microseconds; no actual hardware is benchmarked.
+      </p>
+      <div id="parameters"></div>
+      <label id="residentRow"
+        ><input type="checkbox" id="resident" /> GPU-resident workload (no host
+        transfers; CPU baseline starts in RAM)</label
+      >
+      <h3>Equations</h3>
+      <p>
+        N = preview pixels × repetitions. Point operations model 8 bytes per
+        output (RGBA8 read + write). Sobel and custom filters model 40 bytes per
+        output (nine RGBA8 reads + one write), without cache reuse; grayscale
+        conversion is included in the illustrative instruction budget. The
+        preview uses a precomputed grayscale image. Sobel uses replicated
+        borders and clips absolute gradients or gradient magnitude to 255.
+        Operations per pixel are illustrative vector/lane instruction counts.
+      </p>
+      <p>
+        CPU arithmetic = ops × ceil(N / (cores × SIMD pixels)) / (GHz × issue ×
+        1000). GPU arithmetic = ops × ceil(N / (SMs × lanes per SM)) × (1 +
+        mixed warp fraction) / (GHz × issue × 1000).
+      </p>
+      <p>
+        Effective CPU bandwidth = min(active cores × per-core bandwidth, shared
+        RAM cap). Effective GPU bandwidth = min(active SMs × per-SM bandwidth,
+        shared VRAM cap). Memory time = bytes per output × N / (effective GB/s ×
+        1000). Compute phase = max(arithmetic, memory). GPU total = upload +
+        launch + compute + download; each transfer = fixed transfer latency + 4N
+        / (link GB/s × 1000). CPU total = compute.
+      </p>
+      <p>
+        Mixed warps model two equally costly branches; CPU assumes branchless
+        SIMD or perfect prediction. Actual compilers may predicate either
+        architecture. No cache capacity, occupancy, latency hiding, scheduling,
+        write allocation, CPU thread launch is modeled. Bandwidth scaling is a
+        simplified saturation curve, not a measured per-core or per-SM rate.
+        Workload repetitions represent independent images streamed as one batch,
+        not repeated passes on the same resident buffer. Effective rates absorb
+        some of these effects; small workloads are especially approximate.
+        Preview pixels show aggregate progress, not literal hardware scheduling.
+      </p>
+      <pre id="breakdown"></pre>
+    </dialog>
+    <dialog id="rgbDialog" class="rgb-dialog">
+      <form method="dialog"><button class="close">Close</button></form>
+      <h2>Explore RGB</h2>
+      <nav class="rgb-tabs">
+        <button data-tab="channels" aria-pressed="true">Image channels</button
+        ><button data-tab="mix" aria-pressed="false">Color mixer</button>
+      </nav>
+      <section id="rgb-mix" hidden>
+        <p>Mix red, green and blue light to create a color.</p>
+        <div class="rgb-mix-grid">
+          <canvas
+            id="rgbCircles"
+            width="280"
+            height="220"
+            aria-label="Additive color mixing"
+          ></canvas>
+          <div>
+            <div id="rgbSliders"></div>
+            <div class="rgb-preview" id="rgbPreview"></div>
+            <p id="rgbCode"></p>
+            <button id="useInk">Use as brush color</button>
+          </div>
+        </div>
+        <h3>Inside a screen pixel</h3>
+        <div class="subpixel-row">
+          <div id="subpixels"></div>
+          <span>→</span>
+          <div id="subResult"></div>
+        </div>
+        <p class="rgb-note">
+          A typical RGB stripe display combines three subpixels. Encoded values
+          are not necessarily proportional to physical light intensity.
+        </p>
+      </section>
+      <section id="rgb-channels">
+        <p>
+          Each image contains three grids of numbers. Toggle channels to see how
+          they combine.
+        </p>
+        <div class="channel-grid" id="channelGrid"></div>
+        <p class="rgb-note">
+          Channel images show intensity in grayscale. The combined image uses
+          the enabled channels.
+        </p>
+        <p class="rgb-note" id="zoomPixels">
+          Hover over the combined image to explore its screen subpixels.
+        </p>
+        <canvas
+          id="screenZoom"
+          width="360"
+          height="180"
+          aria-label="Magnified RGB subpixels"
+        ></canvas>
+      </section>
+    </dialog>
+    <section id="pixelTip" hidden>
+      <p id="pixelPosition"></p>
+      <div id="pixelCompare"></div>
+      <div id="pixelMath"></div>
+    </section>
+  </body>
+</html>

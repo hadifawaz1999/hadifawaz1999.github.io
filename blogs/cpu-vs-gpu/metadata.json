@@ -1,0 +1,11 @@
+{
+    "title": "CPU vs GPU: Parallel Pixel Lab",
+    "subtitle": "One image. Two architectures.",
+    "description": "Draw an image and visualize how simplified CPU and GPU architectures process pixels in parallel. Explore worker counts, image resolution and theoretical speedup through an interactive simulation.",
+    "tags": [
+        "Computer Architecture",
+        "Parallel Computing",
+        "Computer Graphics"
+    ],
+    "hidden": false
+}
