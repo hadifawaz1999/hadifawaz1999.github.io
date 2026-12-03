@@ -1,4 +1,4 @@
-import { initTimeSeries } from "../animations/time-series.js?v=2";
+import { initTimeSeries } from "../animations/time-series.js?v=3";
 import { element, link } from "../core/data.js";
 export function renderShell() {
   const nav = element("nav");
