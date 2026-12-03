@@ -99,7 +99,7 @@ export function initTimeSeries() {
       }
     }else if(task===2||task===6){
       text("Time series",left,18);text(task===2?"Pattern clusters":"Compact embeddings",right,18);
-      for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2?"#A1A7B3":COLORS[i%3],(t,k)=>wave(t,k)+.12*noise(t,i),.8);
+      for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2 && q<.75?"#A1A7B3":COLORS[i%3],(t,k)=>wave(t,k)+.12*noise(t,i),.8);
       processing(W*.38,cy,W*.24,q);
       if(task===2){
         for(let i=0;i<30;i++){
