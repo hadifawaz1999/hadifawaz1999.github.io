@@ -1,4 +1,4 @@
-import { initTimeSeries } from "../animations/time-series.js";
+import { initTimeSeries } from "../animations/time-series.js?v=2";
 import { element, link } from "../core/data.js";
 export function renderShell() {
   const nav = element("nav");
@@ -24,7 +24,7 @@ export function renderShell() {
   const header = document.querySelector("#site-header");
   header.append(nav);
   const template = document.createElement("template");
-  template.innerHTML = `<section class="signal" aria-label="Animated synthetic time series"><svg viewBox="0 0 640 100" preserveAspectRatio="none" role="img" aria-label="Three synthetic streaming signals"><g class="grid"><path d="M0 17H640 M0 50H640 M0 83H640 M80 0V100 M160 0V100 M240 0V100 M320 0V100 M400 0V100 M480 0V100 M560 0V100"/></g><g class="traces"><path/><path/><path/></g></svg><div class="caption"><span>Synthetic time series · 3 channels</span><button id="motion" type="button">Pause</button></div></section>`;
+  template.innerHTML = `<section class="signal research-animation" aria-label="Animated time series machine learning demonstrations"><canvas role="img" aria-label="Illustrative synthetic time series machine learning tasks"></canvas><div class="caption"><span class="task-name"></span><div class="task-progress" aria-hidden="true"><i></i></div><div class="task-controls"><button type="button" data-step="-1" aria-label="Previous task">‹</button><button id="motion" type="button">Pause</button><button type="button" data-step="1" aria-label="Next task">›</button></div></div></section>`;
   header.append(template.content);
   initTimeSeries();
   const footer = document.querySelector("#site-footer");
