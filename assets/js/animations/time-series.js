@@ -133,12 +133,19 @@ export function initTimeSeries() {
       line([[cut,25],[cut,H-8]],"#667080",.9,[3,4]);
       line(history.map((v,i)=>[start+(cut-start)*i/100,y(v)]),COLORS[0]);
       const n=Math.max(2,Math.floor(q*60));
-      const future=Array.from({length:n},(_,i)=>{const u=i/59;return [cut+(end-cut)*u,y(history[100]+u*6+Math.sin(u*5)*1.2)]});
+      // Continue from the last observed price with comparable short-term volatility.
+      let predicted=history[100];
+      const future=Array.from({length:n},(_,i)=>{
+        const u=i/59;
+        if(i>0)predicted+=.10+Math.sin((i+100)*17.31)*1.65+
+          Math.cos((i+100)*7.19)*1.3+Math.sin((i+100)*.17)*.65;
+        return [cut+(end-cut)*u,y(predicted)];
+      });
       ctx.save();ctx.fillStyle="rgba(184,176,232,.16)";ctx.beginPath();
       future.forEach(([x,y],i)=>{const d=2+16*i/59;i?ctx.lineTo(x,y-d):ctx.moveTo(x,y-d)});
       future.slice().reverse().forEach(([x,y],i)=>ctx.lineTo(x,y+2+16*(n-1-i)/59));
       ctx.closePath();ctx.fill();ctx.restore();
-      line(future,COLORS[1],1,[5,4]);
+      line(future,COLORS[1],1,[3,2]);
     }else{
       text("Text prompt",left,18);text("Generated ECG",right,18);
       text("“ECG signal with",left,cy-8,"#E5E7EB","left",14);
