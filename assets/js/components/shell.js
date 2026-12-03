@@ -10,7 +10,7 @@ export function renderShell() {
     ["teaching", "Teaching", "teaching/"],
     ["software", "Software", "software.html"],
     ["blogs", "Blogs", "blogs/"],
-    ["about", "About", "legacy.html#bio"],
+    ["about", "About", "about.html"],
   ]) {
     const a = link(title, url);
     a.dataset.sameTab = "true";

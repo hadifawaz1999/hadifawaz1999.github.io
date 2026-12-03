@@ -1,30 +1,37 @@
 {
-	"name": "Dr. Ali El Hadi Ismail Fawaz",
-	"title": "Data Scientest - Associate Professor in Computer Science @ <a href=\"https://www.uha.fr/en/index.html\" style=\"color: black;\">UHA</a> - <a href=\"https://www.ensisa.uha.fr/\" style=\"color: black;\">ENSISA</a> - <a href=\"https://msd-irimas.github.io/\" style=\"color: black;\">MSD-IRIMAS</a>",
-	"abstract": "I am an Associate Professor in Computer Science at the <a href=\"https://www.uha.fr/fr/index.html\">Universite de Haute-Alsace</a>, lecturer at <a href=\"https://www.ensisa.uha.fr/\">ENSISA</a> and researcher at <a href=\"http://www.irimas.uha.fr\">IRIMAS institute</a> in the <a href=\"https://msd-irimas.github.io/\">MSD team</a>, specializing in time series analysis. My research explores time series machine learning, focusing on tasks such as classification, regression, clustering, and generation, with a particular specialty in deep learning. The applications of my work span human motion sequences, remote sensing, and medical domains. <br> Author of the <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification</a> webpage in collaboration with <a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> and the <a href=\"https://msd-irimas.github.io/\">MSD team</a>. Core developer in the Python open source package<a href=\"\"> aeon-toolkit</a> for time series machine learning, leading and maintaining the deep learning modules.",
-	"image" : "imgs/my_profile_pic.png",
-	"keywords": ["Data Science", "Time Series", "Pattern Recognition", "Machine Learning", "Deep Learning", "Human Motion Generation", "Generative Models", "Time Series Classification"],
-	"contact": 
-	{
-		"employer": "IRIMAS / Univ. Haute Alsace",
-		"street": "12 rue des frères Lumière",
-		"city": "68200 Mulhouse, France",
-		"email": "ali-el-hadi[dot]ismail-fawaz[at]uha[dot]fr",
-		"phone": ""	
-	},
-	"links":
-	{
-		"linkedin": "https://www.linkedin.com/in/ali-el-hadi-ismail-fawaz/",
-		"twitter": "https://x.com/AHIsmailFawaz",
-		"github": "https://github.com/hadifawaz1999",
-		"hackerrank" : "https://www.hackerrank.com/AHIF1999",
-		"kaggle" : "https://www.kaggle.com/alielhadiismailfawaz",
-		"webofscience": "https://www.webofscience.com/wos/author/record/61109192",
-		"researchgate" : "https://www.researchgate.net/profile/Ali-Ismail-Fawaz",
-		"scholar" : "https://scholar.google.com/citations?user=ELd4mo0AAAAJ&hl=en",
-		"orcid" : "https://orcid.org/0000-0001-5385-3339",
-		"arxiv" : "https://arxiv.org/a/ismailfawaz_a_1.html",
-		"dblp" : "https://dblp.org/pid/339/8220.html",
-		"hal" : "https://cv.hal.science/ali-ismail-fawaz"
-	}
+  "name": "Dr. Ali El Hadi Ismail Fawaz",
+  "title": "Data Scientest - Associate Professor in Computer Science @ <a href=\"https://www.uha.fr/en/index.html\" style=\"color: black;\">UHA</a> - <a href=\"https://www.ensisa.uha.fr/\" style=\"color: black;\">ENSISA</a> - <a href=\"https://msd-irimas.github.io/\" style=\"color: black;\">MSD-IRIMAS</a>",
+  "abstract": "I am an Associate Professor in Computer Science at the <a href=\"https://www.uha.fr/fr/index.html\">Universite de Haute-Alsace</a>, lecturer at <a href=\"https://www.ensisa.uha.fr/\">ENSISA</a> and researcher at <a href=\"http://www.irimas.uha.fr\">IRIMAS institute</a> in the <a href=\"https://msd-irimas.github.io/\">MSD team</a>, specializing in time series analysis. My research explores time series machine learning, focusing on tasks such as classification, regression, clustering, and generation, with a particular specialty in deep learning. The applications of my work span human motion sequences, remote sensing, and medical domains. <br> Author of the <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification</a> webpage in collaboration with <a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> and the <a href=\"https://msd-irimas.github.io/\">MSD team</a>. Core developer in the Python open source package<a href=\"https://github.com/aeon-toolkit/aeon\"> aeon-toolkit</a> for time series machine learning, leading and maintaining the deep learning modules.",
+  "image": "imgs/my_profile_pic.png",
+  "keywords": [
+    "Data Science",
+    "Time Series",
+    "Pattern Recognition",
+    "Machine Learning",
+    "Deep Learning",
+    "Human Motion Generation",
+    "Generative Models",
+    "Time Series Classification"
+  ],
+  "contact": {
+    "employer": "IRIMAS / Univ. Haute Alsace",
+    "street": "12 rue des frères Lumière",
+    "city": "68200 Mulhouse, France",
+    "email": "ali-el-hadi[dot]ismail-fawaz[at]uha[dot]fr",
+    "phone": ""
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/ali-el-hadi-ismail-fawaz/",
+    "twitter": "https://x.com/AHIsmailFawaz",
+    "github": "https://github.com/hadifawaz1999",
+    "hackerrank": "https://www.hackerrank.com/AHIF1999",
+    "kaggle": "https://www.kaggle.com/alielhadiismailfawaz",
+    "webofscience": "https://www.webofscience.com/wos/author/record/61109192",
+    "researchgate": "https://www.researchgate.net/profile/Ali-Ismail-Fawaz",
+    "scholar": "https://scholar.google.com/citations?user=ELd4mo0AAAAJ&hl=en",
+    "orcid": "https://orcid.org/0000-0001-5385-3339",
+    "arxiv": "https://arxiv.org/a/ismailfawaz_a_1.html",
+    "dblp": "https://dblp.org/pid/339/8220.html",
+    "hal": "https://cv.hal.science/ali-ismail-fawaz"
+  }
 }
