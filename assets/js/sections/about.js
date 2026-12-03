@@ -6,7 +6,7 @@ function timeline(target,date,title,place,content,extra){const row=element('arti
 function dated(target,items){for(const item of items){const row=element('article',null,'about-dated');row.append(element('time',item.date,'software-date'),rich(element('div'),item.content));root(target).append(row);}}
 export async function renderAbout(){
  const [profile,bio,activities]=await Promise.all(['profil','bio','activities'].map(n=>loadJSON('jsons/'+n+'.json')));
- root('bio').append(rich(element('p'),profile.abstract));
+ rich(root('bio'),profile.abstract);
  timeline('experience','2025–present','Associate Professor in Computer Science',names(['Université de Haute-Alsace','ENSISA','IRIMAS · MSD team'],['https://www.uha.fr/','https://www.ensisa.uha.fr/','https://msd-irimas.github.io/']),'Teaching and research in machine learning for time series.');
  for(const e of bio.experience){const supervisors=element('p');supervisors.append('Supervisors: ',names(e.supervisors,e.supervisors_links));timeline('experience',e.date+' · '+e.duration,e.type,names(e.places,e.places_links),e.about,supervisors);}
  for(const e of bio.education)timeline('education',e.date,e.degree,names(e.school,e.school_links),e.content);
