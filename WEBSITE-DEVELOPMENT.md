@@ -4,3 +4,5 @@
 - Apply this to static HTML, dynamically generated links, and HTML loaded from JSON or BibTeX. Use `link()` or `configureLink()` from `assets/js/core/data.js` on redesigned pages.
 - Preserve existing JSON and BibTeX sources. Apply link behavior during rendering.
 - Existing standalone applications and legacy pages will adopt this convention when migrated.
+
+- Remove replaced legacy markup, scripts and unused dependencies once the replacement is available. Preserve source data and use Git history rather than backup copies.
