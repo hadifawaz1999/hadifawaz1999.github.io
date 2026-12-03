@@ -1,54 +1,58 @@
 [
-    {
-        "title": "Parallel Pixel Lab",
-        "slug": "cpu-vs-gpu",
-        "description": "An interactive playground for exploring image processing, RGB color representation, and parallel computing through visual comparisons of CPU and GPU architectures.",
-        "categories": [
-            "Parallel Computing",
-            "Image Processing"
-        ],
-        "date": "2026-11-25",
-        "author": "Ali Ismail-Fawaz",
-        "url": "./cpu-vs-gpu/",
-        "featured": true
-    },
-    {
-        "title": "Discriminative vs Generative Models",
-        "slug": "disc-vs-gen",
-        "description": "Understanding the fundamental differences between discriminative and generative machine learning models.",
-        "categories": [
-            "Machine Learning",
-            "Probability"
-        ],
-        "date": "2026-06-20",
-        "author": "Ali Ismail-Fawaz",
-        "url": "./disc-vs-gen/",
-        "featured": true
-    },
-    {
-        "title": "ECG + Heart Synchronization",
-        "slug": "ecg-heart-sync",
-        "description": "Interactive visualization showing how ECG waveform phases synchronize with atrial and ventricular contraction.",
-        "categories": [
-            "Data Visualization",
-            "Medical AI"
-        ],
-        "date": "2026-02-03",
-        "author": "Ali Ismail-Fawaz",
-        "url": "./ecg/",
-        "featured": true
-    },
-    {
-        "title": "Marvel Comic Books Dataset",
-        "slug": "marvel-comic-books-dataset",
-        "description": "An interactive visualization of the Marvel comic books dataset, showcasing character appearances and relationships.",
-        "categories": [
-            "Data Visualization",
-            "Comics"
-        ],
-        "date": "2025-12-21",
-        "author": "Ali Ismail-Fawaz",
-        "url": "./mmr/",
-        "featured": true
-    }
+  {
+    "title": "Parallel Pixel Lab",
+    "slug": "cpu-vs-gpu",
+    "description": "An interactive playground for exploring image processing, RGB color representation, and parallel computing through visual comparisons of CPU and GPU architectures.",
+    "categories": [
+      "Parallel Computing",
+      "Image Processing"
+    ],
+    "date": "2026-11-25",
+    "author": "Ali Ismail-Fawaz",
+    "url": "./cpu-vs-gpu/",
+    "featured": true,
+    "image_source": "blogs/images/parallel-pixel.svg"
+  },
+  {
+    "title": "Discriminative vs Generative Models",
+    "slug": "disc-vs-gen",
+    "description": "Understanding the fundamental differences between discriminative and generative machine learning models.",
+    "categories": [
+      "Machine Learning",
+      "Probability"
+    ],
+    "date": "2026-06-20",
+    "author": "Ali Ismail-Fawaz",
+    "url": "./disc-vs-gen/",
+    "featured": true,
+    "image_source": "blogs/disc-vs-gen/experiment_outputs/figures/02-generative-model.png"
+  },
+  {
+    "title": "ECG + Heart Synchronization",
+    "slug": "ecg-heart-sync",
+    "description": "Interactive visualization showing how ECG waveform phases synchronize with atrial and ventricular contraction.",
+    "categories": [
+      "Data Visualization",
+      "Medical AI"
+    ],
+    "date": "2026-02-03",
+    "author": "Ali Ismail-Fawaz",
+    "url": "./ecg/",
+    "featured": true,
+    "image_source": "blogs/ecg/heart.svg"
+  },
+  {
+    "title": "Marvel Comic Books Dataset",
+    "slug": "marvel-comic-books-dataset",
+    "description": "An interactive visualization of the Marvel comic books dataset, showcasing character appearances and relationships.",
+    "categories": [
+      "Data Visualization",
+      "Comics"
+    ],
+    "date": "2025-12-21",
+    "author": "Ali Ismail-Fawaz",
+    "url": "./mmr/",
+    "featured": true,
+    "image_source": "blogs/images/comic-network.svg"
+  }
 ]
