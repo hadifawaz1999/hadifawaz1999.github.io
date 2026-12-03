@@ -63,13 +63,3 @@ export async function renderStudents() {
       return row;
     });
 }
-export async function renderService() {
-  const data = await loadJSON("jsons/bio.json"),
-    root = document.querySelector("#service");
-  if (data.reviewer?.length) {
-    root.append(element("h3", "Reviewer", "group-title"));
-    const ul = element("ul");
-    for (const item of data.reviewer) ul.append(rich(element("li"), item));
-    root.append(ul);
-  }
-}

@@ -9,6 +9,7 @@ export function renderShell() {
     ["publications", "Publications", "publications.html"],
     ["teaching", "Teaching", "teaching/"],
     ["software", "Software", "software.html"],
+    ["activities", "Activities", "activities.html"],
     ["blogs", "Blogs", "blogs/"],
     ["about", "About", "about.html"],
   ]) {
