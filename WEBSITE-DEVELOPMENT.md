@@ -1,0 +1,6 @@
+# Website development conventions
+
+- All hyperlinks (`a[href]`), including internal navigation, must open in a new tab using `target="_blank" rel="noopener noreferrer"`.
+- Apply this to static HTML, dynamically generated links, and HTML loaded from JSON or BibTeX. Use `link()` or `configureLink()` from `assets/js/core/data.js` on redesigned pages.
+- Preserve existing JSON and BibTeX sources. Apply link behavior during rendering.
+- Existing standalone applications and legacy pages will adopt this convention when migrated.
