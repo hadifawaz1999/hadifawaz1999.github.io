@@ -24,6 +24,16 @@
       "content": "Annual IRIMAS seminar."
     },
     {
+      "date": "2025-10-14",
+      "topic": "Time Series Machine Learning with aeon",
+      "invited_by_workplace": "Inria",
+      "city": "Paris",
+      "country": "France",
+      "content": "P16 annual meetup.",
+      "slides": "talks/2025/10-14/presentation.pdf",
+      "video": "https://www.youtube.com/watch?v=AXEiQlvI6_o&t=1096s"
+    },
+    {
       "date": "2024-05",
       "topic": "Deep Learning for Time Series Classification",
       "invited_by_workplace": "Air Liquide",
