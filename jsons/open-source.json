@@ -75,7 +75,9 @@
         "Docker",
         "GPU Acceleration",
         "Tutorial"
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/docker/docs/main/static/assets/images/logo-docker-main.png",
+      "image_alt": "Docker logo"
     },
     {
       "id": "Simple-KAN-4-Time-Series",
