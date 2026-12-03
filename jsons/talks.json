@@ -65,7 +65,7 @@
       "city": "Berlin",
       "country": "Germany",
       "topic": "Deep Learning for Time Series Analysis",
-      "image_source": "images/events/Patrick_Schafer_2023_11/pic0.png",
+      "image_source": "assets/images/events/Patrick_Schafer_2023_11/pic0.png",
       "content": "The purpose of my visit to Dr. Patrick Schäfer's workplace was to give a talk on Deep Learning for Time Series Analysis, especially in the field of Classification and what I contributed in this field to evolve it ever since <a href=\"https://link.springer.com/article/10.1007/s10618-020-00710-y\">InceptionTime</a> got published in 2020. These contributions consist on both the hand-crafted convolution filters that produced <a href=\"https://ieeexplore.ieee.org/abstract/document/10020496\">H-InceptionTime</a> and the efficient deep learning model <a href=\"https://ieeexplore.ieee.org/abstract/document/10302569\">LITETime</a>."
     },
     {
@@ -77,7 +77,7 @@
       "city": "Melbourne",
       "country": "Australia",
       "topic": "Time Series Analysis",
-      "image_source": "images/events/Melbourne_visit_2023_07/bitmap.png",
+      "image_source": "assets/images/events/Melbourne_visit_2023_07/bitmap.png",
       "content": "During my visit to Prof. Geoff Webb's at the Monash University, I got the opportunity to meet all his research group and we discussed on many topics while I presented my PhD thesis work as well as my colleagues' work. During my stay we worked on a paper for Time Series Averaging and evaluated it usnig Clustering. The paper titled \"<a href=\"https://germain-forestier.info/publis/aaltd2023.pdf\">ShapeDBA: Generating Effective Time Series Prototypes using ShapeDTW Barycenter Averaging</a>\" got then accepted at the <a href=\"https://ecml-aaltd.github.io/aaltd2023/\">AALTD</a> workshop of the <a href=\"https://2023.ecmlpkdd.org/\">ECML/PKDD</a> conference in 2023."
     }
   ]
