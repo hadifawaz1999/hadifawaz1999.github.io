@@ -1,5 +1,5 @@
 // Illustrative synthetic examples, not outputs of trained models.
-const TASKS = ["Classification", "Regression / Rehabilitation Assessment", "Clustering", "Forecasting",
+const TASKS = ["Classification", "Extrinsic Regression", "Clustering", "Forecasting",
   "Text-to-Series Generation", "Series-to-Series Transformation", "Representation Learning / Foundation Models"];
 const COLORS = ["#A8C7FA", "#B8B0E8", "#91D5B4", "#E8B58C"];
 const DURATION = 10000;
@@ -97,7 +97,7 @@ export function initTimeSeries() {
       };
       const scale=Math.min((H-38)/110,W*.13/78), ox=W*.105, oy=H-12;
       const joints=pose(capture), point=v=>[ox+v[0]*scale,oy+v[1]*scale];
-      text("Squat",ox,18,"#A1A7B3","center");
+      text("Rehabilitation assessment",W*.05,18);
       line([[ox-30*scale,oy+3],[ox+36*scale,oy+3]],"#667080");
       for(const [u,v] of [["ankle","k"],["k","h"],["h","shoulder"],["shoulder","head"],["shoulder","elbow"],["elbow","wrist"]]){
         line([point(joints[u]),point(joints[v])],"#A8C7FA");
@@ -107,10 +107,10 @@ export function initTimeSeries() {
         const [x,y]=point(v);dot(x,y,name==="k"?COLORS[0]:name==="h"?COLORS[1]:name==="shoulder"?COLORS[2]:"#E5E7EB",name==="head"?5*scale:2.5);
       }
       const sx=W*.19, sw=W*.24;
-      text("Joint angles",sx,18);
+      text("Joint angles",sx,32);
       const channels=[["Knee",1.9],["Hip",1.68],["Trunk",.38]];
       channels.forEach(([label,amp],i)=>{
-        const y=43+i*(H-48)/3;
+        const y=53+i*(H-58)/3;
         text(label,sx,y-9,COLORS[i],"left",11);
         line([[sx,y+7],[sx+sw,y+7]],"#343943");
         const count=Math.max(2,Math.floor(capture*100)+1);
