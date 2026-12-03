@@ -713,3 +713,7 @@ body:has(.image-lightbox[open]) {
 .task-controls {display:flex;align-items:center;gap:12px;flex-shrink:0;}
 .header .research-animation .task-controls button {padding:4px 6px;min-width:26px;}
 @media(max-width:600px){.header .research-animation canvas{height:122px}.research-animation .caption{gap:6px}.task-controls{gap:3px}.task-progress{display:none}}
+
+.header .research-animation .caption {font-size:14px;}
+.header .research-animation .task-controls button {font-size:14px;}
+@media(max-width:600px){.header .research-animation .caption{font-size:12px;}}

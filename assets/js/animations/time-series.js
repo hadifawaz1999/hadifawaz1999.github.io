@@ -1,6 +1,6 @@
 // Illustrative synthetic examples, not outputs of trained models.
 const TASKS = ["Classification", "Regression", "Clustering", "Forecasting",
-  "Generation", "Series-to-Series Transformation", "Representation Learning"];
+  "Text-to-Series Generation", "Series-to-Series Transformation", "Representation Learning / Foundation Models"];
 const COLORS = ["#A8C7FA", "#B8B0E8", "#91D5B4", "#E8B58C"];
 const DURATION = 10000;
 const clamp = x => Math.max(0, Math.min(1, x));
@@ -34,8 +34,8 @@ export function initTimeSeries() {
     points.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));
     ctx.stroke();ctx.restore();
   }
-  function text(s,x,y,color="#A1A7B3",align="left",size=11) {
-    ctx.fillStyle=color;ctx.font=size+"px system-ui, sans-serif";ctx.textAlign=align;
+  function text(s,x,y,color="#A1A7B3",align="left",size=14) {
+    ctx.fillStyle=color;ctx.font=(width<500?Math.max(10,size-3):size)+"px system-ui, sans-serif";ctx.textAlign=align;
     ctx.fillText(s,x,y);
   }
   function dot(x,y,color,r=3,alpha=1) {
@@ -48,10 +48,10 @@ export function initTimeSeries() {
   }
   function processing(x,y,w,p) {
     const barWidth=Math.max(24,w), h=5;
-    text("ML model",x+barWidth/2,y-13,"#A1A7B3","center",10);
+    text("ML model",x+barWidth/2,y-13,"#A1A7B3","center",14);
     ctx.fillStyle="#343943";ctx.fillRect(x,y-2,barWidth,h);
     ctx.fillStyle=COLORS[0];ctx.fillRect(x,y-2,barWidth*p,h);
-    text(p>=.999?"Complete":"Processing…",x+barWidth/2,y+16,"#A1A7B3","center",9);
+    text(p>=.999?"Complete":"Processing…",x+barWidth/2,y+16,"#A1A7B3","center",12);
   }
   function draw() {
     const W=width,H=height;
@@ -62,63 +62,89 @@ export function initTimeSeries() {
     const small=W<500;
     for(let x=0;x<W;x+=40)line([[x,0],[x,H]],"#343943",.28);
     for(let y=20;y<H;y+=24)line([[0,y],[W,y]],"#343943",.28);
-    title.textContent=TASKS[task]+" · synthetic illustration";
+    title.textContent=TASKS[task];
     progress.style.width=(p*100)+"%";
     ctx.save();
     ctx.globalAlpha=Math.min(1, .25+p*8, .25+(1-p)*8);
     if(task===0){
-      text("Input sequences",left,14);text("Predicted classes",right,14);
+      text("Input sequence",left,18);text("Class probabilities",right,18);
+      trace(left,cy,span,30,0,COLORS[0]);
       processing(W*.38,cy,W*.24,q);
+      const probs=[.12,.73,.15], base=H-35, bw=span/5;
       for(let i=0;i<3;i++){
-        const y=30+i*(H-42)/3;
-        trace(left,y,span,10,i,COLORS[i],wave,.9);
-        
-        dot(right+8,y,COLORS[i],5,reveal);
-        if(reveal>.1)text("Class "+String.fromCharCode(65+i),right+20,y+4,COLORS[i]);
+        const x=right+span*(i+.5)/3, h=(H-65)*probs[i]*reveal;
+        ctx.fillStyle=i===1&&reveal>.95?COLORS[2]:COLORS[i];
+        ctx.fillRect(x-bw/2,base-h,bw,h);
+        text(["A","B","C"][i],x,base+15,"#A1A7B3","center",12);
+        if(reveal>.1)text(Math.round(probs[i]*100)+"%",x,base-h-5,COLORS[i],"center",12);
       }
+      if(reveal>.95)text("Winner: B",right+span/2,H-3,COLORS[2],"center",13);
     }else if(task===1||task===5){
-      text("Multivariate input",left,14);text(task===1?"Predicted value":"Output sequence",right,14);
-      for(let i=0;i<3;i++)trace(left,32+i*(H-42)/3,span,9,i,COLORS[i]);
+      text("Multivariate input",left,18);text(task===1?"Normalized prediction":"Output sequence",right,18);
+      for(let i=0;i<3;i++)trace(left,36+i*(H-48)/3,span,10,i,COLORS[i]);
       processing(W*.38,cy,W*.24,q);
       if(task===1){
-        text(reveal>.1?"0.82":"—",right+span*.45,cy+10,COLORS[0],"center",small?26:36);
-        text("Regression output",right+span*.45,cy+30,"#A1A7B3","center",10);
+        const x=right+span*.82, y=cy;
+        const gradient=ctx.createLinearGradient(right,0,right+span,0);
+        gradient.addColorStop(0,COLORS[1]);gradient.addColorStop(.5,COLORS[0]);gradient.addColorStop(1,COLORS[2]);
+        ctx.fillStyle=gradient;ctx.fillRect(right,y,span,10);
+        text("0",right,y+29);text("1",right+span,y+29,"#A1A7B3","right");
+        if(reveal>.1){
+          line([[x,y-8],[x,y+15]],"#E5E7EB");
+          dot(x,y+5,"#E5E7EB",4);
+          text("0.82",x,y-14,COLORS[2],"center",16);
+        }
       }else{
         for(let i=0;i<2;i++)trace(right,40+i*(H-55)/2,span,14,i,COLORS[i+2],(t,k)=>wave(t,k+2)*.7+Math.sin(t*6)*.3,reveal);
       }
     }else if(task===2||task===6){
-      text("Time series",left,14);text(task===2?"Pattern clusters":"Latent space",right,14);
-      for(let i=0;i<6;i++)trace(left,25+i*(H-32)/6,span,5,i%3,COLORS[i%3],(t,k)=>wave(t,k)+.12*noise(t,i),.8);
+      text("Time series",left,18);text(task===2?"Pattern clusters":"Compact embeddings",right,18);
+      for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2?"#A1A7B3":COLORS[i%3],(t,k)=>wave(t,k)+.12*noise(t,i),.8);
       processing(W*.38,cy,W*.24,q);
-      for(let i=0;i<30;i++){
-        const k=i%3, angle=i*2.39996, r=4+(i%7)*2;
-        const cx=right+span*(.19+k*.30), yy=cy+(k===1?-20:15);
-        const sx=right+span*(.1+.8*((i*17)%31)/31), sy=24+(H-42)*((i*13)%31)/31;
-        dot(sx+(cx+Math.cos(angle)*r-sx)*reveal,sy+(yy+Math.sin(angle)*r-sy)*reveal,COLORS[k],2.7,.85);
+      if(task===2){
+        for(let i=0;i<30;i++){
+          const k=i%3, angle=i*2.39996, r=4+(i%7)*2;
+          const cx=right+span*(.19+k*.30), yy=cy+(k===1?-20:15);
+          const sx=right+span*(.1+.8*((i*17)%31)/31), sy=24+(H-42)*((i*13)%31)/31;
+          dot(sx+(cx+Math.cos(angle)*r-sx)*q,sy+(yy+Math.sin(angle)*r-sy)*q,q>.45?COLORS[k]:"#A1A7B3",2.7,.85);
+        }
+      }else{
+        const cell=span/8;
+        for(let i=0;i<5;i++){
+          const y=29+i*(H-40)/5;
+          for(let j=0;j<8;j++){
+            const v=Math.sin(i*2.7+j*1.9);
+            ctx.save();ctx.globalAlpha=reveal*(.25+.75*Math.abs(v));
+            ctx.fillStyle=v>0?COLORS[0]:COLORS[1];
+            ctx.fillRect(right+j*cell,y,Math.max(1,cell-2),11);ctx.restore();
+          }
+        }
+        if(reveal>.9)text("8-D vectors",right+span/2,H-3,"#A1A7B3","center",12);
       }
     }else if(task===3){
       const cut=W*.64, start=W*.05, end=W*.95;
-      text("Observed history",start,14);text("Forecast",cut+8,14);
-      const y=t=>cy-24*wave(t,0);
-      line([[cut,22],[cut,H-8]],"#667080",.9,[3,4]);
-      const points=Array.from({length:100},(_,i)=>[start+(cut-start)*i/99,y(i/99*.64)]);
-      line(points,COLORS[0]);
+      text("Observed price history",start,18);text("Forecast",cut+8,18);
+      let value=0;
+      const history=Array.from({length:101},(_,i)=>{
+        value+=.13+Math.sin(i*17.31)*1.8+Math.cos(i*7.19)*1.4+Math.sin(i*.17)*.65;
+        return value;
+      });
+      const y=v=>cy+12-v*1.7;
+      line([[cut,25],[cut,H-8]],"#667080",.9,[3,4]);
+      line(history.map((v,i)=>[start+(cut-start)*i/100,y(v)]),COLORS[0]);
       const n=Math.max(2,Math.floor(q*60));
-      const future=Array.from({length:n},(_,i)=>{const u=i/59;return [cut+(end-cut)*u,y(.64+.36*u)]});
-      ctx.save();ctx.fillStyle="rgba(184,176,232,.13)";ctx.beginPath();
+      const future=Array.from({length:n},(_,i)=>{const u=i/59;return [cut+(end-cut)*u,y(history[100]+u*6+Math.sin(u*5)*1.2)]});
+      ctx.save();ctx.fillStyle="rgba(184,176,232,.16)";ctx.beginPath();
       future.forEach(([x,y],i)=>{const d=2+16*i/59;i?ctx.lineTo(x,y-d):ctx.moveTo(x,y-d)});
       future.slice().reverse().forEach(([x,y],i)=>ctx.lineTo(x,y+2+16*(n-1-i)/59));
       ctx.closePath();ctx.fill();ctx.restore();
       line(future,COLORS[1],1,[5,4]);
     }else{
-      text("Random noise",left,14);text("Generated structure",right,14);
+      text("Text prompt",left,18);text("Generated ECG",right,18);
+      text("“ECG signal with",left,cy-8,"#E5E7EB","left",14);
+      text("regular heartbeats”",left,cy+12,"#E5E7EB","left",14);
       processing(W*.38,cy,W*.24,q);
-      for(let i=0;i<3;i++){
-        const y=32+i*(H-42)/3;
-        trace(left,y,span,10,i,"#78818F",noise);
-        
-        trace(right,y,span,12,i,COLORS[i],(t,k)=>(1-q)*noise(t,k)+q*wave(t,k));
-      }
+      trace(right,cy,span,34,0,COLORS[0],(t,k)=>(1-q)*noise(t,k)+q*wave(t,k));
     }
     ctx.restore();
   }
