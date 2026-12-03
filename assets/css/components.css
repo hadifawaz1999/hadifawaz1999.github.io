@@ -2,3 +2,13 @@ h1,h2{font-family:var(--font-heading);font-weight:400;line-height:1.2}h1{font-si
 #name,h2{color:var(--color-highlight)}.news-row time{color:var(--color-highlight);font-weight:600}.news-controls{display:flex;gap:24px;flex-wrap:wrap}.research-keywords{font-size:13px;color:var(--color-highlight);font-weight:600;margin-top:18px}.research-keywords span+span::before{content:" · ";color:var(--color-muted)}
 
 .page-title,.group-title{color:var(--color-highlight)}.group-title{font-size:16px;margin:24px 0 8px;font-weight:600}.research-record{padding:12px 0;border-bottom:1px solid var(--color-border)}.record-heading{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:5px}.record-heading time{color:var(--color-highlight);font-weight:600}.research-record p{margin:4px 0}.record-meta{font-size:13px;color:var(--color-muted)}
+
+/* Editorial text alignment and research hierarchy */
+main p,#intro,.news-row>div{text-align:justify;hyphens:auto;overflow-wrap:break-word}
+main .record-meta,.blog-row p,.research-keywords{text-align:left}
+body[data-page="research"] .group-title{margin-left:16px}
+body[data-page="research"] .research-record{margin-left:32px}
+body[data-page="research"] #service ul{margin-left:16px;padding-left:16px}
+body[data-page="research"] .record-heading{align-items:baseline}
+body[data-page="research"] .record-heading time{margin-left:auto;white-space:nowrap}
+@media(max-width:760px){body[data-page="research"] .group-title{margin-left:8px}body[data-page="research"] .research-record{margin-left:16px}body[data-page="research"] #service ul{margin-left:8px}main p,#intro,.news-row>div{text-align:left}}
