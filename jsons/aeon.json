@@ -61,5 +61,78 @@
       "Machine Learning",
       "Open Source"
     ]
-  }
+  },
+  "contributions": [
+    {
+      "title": "Docker Tutorial for GPU Acceleration",
+      "description": "A practical tutorial on Docker containers and GPU acceleration, including NVIDIA container tooling and TensorFlow.",
+      "repository": "https://github.com/MSD-IRIMAS/docker-tutorial",
+      "tags": [
+        "Docker",
+        "GPU Acceleration",
+        "Tutorial"
+      ]
+    },
+    {
+      "title": "Simple KAN for Time Series",
+      "description": "A feature-based time series classifier using Kolmogorov–Arnold Networks (KANs).",
+      "repository": "https://github.com/MSD-IRIMAS/Simple-KAN-4-Time-Series",
+      "tags": [
+        "Python",
+        "KAN",
+        "Time Series Classification"
+      ]
+    },
+    {
+      "title": "1D Convolutional Filter Visualization",
+      "description": "Visualizations of one-dimensional convolutional filter spaces for time series analysis.",
+      "repository": "https://github.com/MSD-IRIMAS/filter1D_visualization",
+      "tags": [
+        "Python",
+        "CNN",
+        "Time Series"
+      ]
+    },
+    {
+      "title": "DeepRehabPile",
+      "description": "A standardized benchmark for skeleton-based rehabilitation assessment using deep learning.",
+      "repository": "https://github.com/MSD-IRIMAS/DeepRehabPile",
+      "documentation": "https://msd-irimas.github.io/pages/DeepRehabPile/",
+      "tags": [
+        "Python",
+        "Human Motion",
+        "Rehabilitation"
+      ]
+    },
+    {
+      "title": "Augmenting TSC with Elastic Averaging",
+      "description": "Time series data augmentation using weighted elastic barycenter averaging.",
+      "repository": "https://github.com/MSD-IRIMAS/Augmenting-TSC-Elastic-Averaging",
+      "tags": [
+        "Python",
+        "Data Augmentation",
+        "DTW"
+      ]
+    },
+    {
+      "title": "Multi Comparison Matrix",
+      "description": "A long-term approach to benchmark evaluations and comparisons.",
+      "repository": "https://github.com/MSD-IRIMAS/Multi_Comparison_Matrix",
+      "tags": [
+        "Python",
+        "Benchmarking",
+        "Evaluation"
+      ]
+    },
+    {
+      "title": "Elastic Warping Visualization",
+      "description": "Visualizations of elastic warping and dynamic time warping for time series.",
+      "repository": "https://github.com/MSD-IRIMAS/Elastic_Warping_Vis",
+      "tags": [
+        "Python",
+        "DTW",
+        "Visualization"
+      ]
+    }
+  ]
 }
