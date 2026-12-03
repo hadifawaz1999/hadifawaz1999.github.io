@@ -67,7 +67,7 @@ export function initTimeSeries() {
     ctx.save();
     ctx.globalAlpha=Math.min(1, .25+p*8, .25+(1-p)*8);
     if(task===0){
-      text("Input sequence",left,18);text("Class probabilities",right,18);
+      text("ECG · rhythm recognition",left,18);text("Class probabilities",right,18);
       trace(left,cy,span,30,0,COLORS[0]);
       processing(W*.38,cy,W*.24,q);
       const probs=[.86,.06,.03,.05];
@@ -137,13 +137,13 @@ export function initTimeSeries() {
         text(score>.5?"Correct":"Incorrect",rx+rw/2,y+48,score>.5?COLORS[2]:"#D88D91","center",14);
       }
     }else if(task===5){
-      text("Multivariate input",left,18);text("Output sequence",right,18);
+      text("EMG · muscle activity",left,18);text("Joint motion",right,18);
       for(let i=0;i<3;i++)trace(left,36+i*(H-48)/3,span,10,i,COLORS[i]);
       processing(W*.38,cy,W*.24,q);
       for(let i=0;i<2;i++)trace(right,40+i*(H-55)/2,span,14,i,COLORS[i+2],(t,k)=>wave(t,k+2)*.7+Math.sin(t*6)*.3,reveal);
     }else if(task===2||task===6){
-      text("Time series",left,18);text(task===2?"Pattern clusters":"Compact embeddings",right,18);
-      for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2 && q<.75?"#A1A7B3":COLORS[i%3],(t,k)=>wave(t,k)+.12*noise(t,i),.8);
+      text(task===2?"EEG · patient recordings":"Wearable sensor signals",left,18);text(task===2?"Patient clusters":"Compact embeddings",right,18);
+      for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2 && q<.75?"#A1A7B3":COLORS[i%3],(t,k)=>task===2 ? (.35+.18*Math.sin(t*9+i))*Math.sin(t*(48+k*24)+i)+.22*Math.sin(t*(95+k*15)+i)+.16*noise(t,i)+.15*Math.sin(t*13+i) : wave(t,k)+.12*noise(t,i),.8);
       processing(W*.38,cy,W*.24,q);
       if(task===2){
         for(let i=0;i<30;i++){
@@ -167,7 +167,7 @@ export function initTimeSeries() {
       }
     }else if(task===3){
       const cut=W*.64, start=W*.05, end=W*.95;
-      text("Observed price history",start,18);text("Forecast",cut+8,18);
+      text("Finance · stock prices",start,18);text("Forecast",cut+8,18);
       let value=0;
       const history=Array.from({length:101},(_,i)=>{
         value+=.13+Math.sin(i*17.31)*1.8+Math.cos(i*7.19)*1.4+Math.sin(i*.17)*.65;
@@ -191,7 +191,7 @@ export function initTimeSeries() {
       ctx.closePath();ctx.fill();ctx.restore();
       line(future,COLORS[1],1,[3,2]);
     }else{
-      text("Text prompt",left,18);text("Generated ECG",right,18);
+      text("Synthetic ECG · text prompt",left,18);text("Generated ECG",right,18);
       text("“ECG signal with",left,cy-8,"#E5E7EB","left",14);
       text("regular heartbeats”",left,cy+12,"#E5E7EB","left",14);
       processing(W*.38,cy,W*.24,q);
