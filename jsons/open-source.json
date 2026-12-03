@@ -88,7 +88,9 @@
         "Python",
         "KAN",
         "Time Series Classification"
-      ]
+      ],
+      "image_source": "imgs/portfolio/simple-kan-time-series.svg",
+      "image_alt": "Time series to Catch22 features to KAN classifier"
     },
     {
       "id": "filter1D_visualization",
