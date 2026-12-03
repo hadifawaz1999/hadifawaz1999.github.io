@@ -696,3 +696,5 @@ body:has(.image-lightbox[open]) {
 
 
 .software-open-project{margin:20px 0 26px}.software-open-project .software-subgroup h4{color:#A8C7FA;font-size:17px;margin:16px 0 10px}
+
+.software-feature-with-image{display:flex;align-items:center;gap:20px}.software-feature .software-body{flex:1;min-width:0}.software-feature-with-image h3{font-size:21px}@media(max-width:760px){.software-feature-with-image{flex-direction:column;align-items:stretch}.software-feature-with-image .publication-thumbnail{align-self:center}}

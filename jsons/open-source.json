@@ -141,6 +141,58 @@
         "DTW",
         "Visualization"
       ]
+    },
+    {
+      "id": "dnn-4-of",
+      "title": "Deep Learning for Optic Fiber",
+      "description": "The aim of this project is to teach a Deep Learning model to remove non-linearity produced by an Optic Fiber when in a Communication System. This project is done for the Deep Learning class in my master year 2 <a href=\"https://micas.telecom-paris.fr/\">MICAS</a> in collaboration with my partner <a href=\"https://www.linkedin.com/in/valentin-gorse-433309149/?originalSubdomain=fr\">Valentin Gorse</a>.",
+      "image_source": "imgs/portfolio/dnn-optic.png",
+      "tags": [
+        "Deep Learning",
+        "Optical Communications"
+      ],
+      "type": "Academic project",
+      "repository": "https://github.com/hadifawaz1999/dnn-4-of",
+      "image_alt": "dnn optic fiber"
+    },
+    {
+      "id": "dtw-gui",
+      "title": "Dynamic Time Warping (DTW) Illustration",
+      "description": "Check out how the <a href=\"https://rtavenar.github.io/blog/dtw.html\">Dynamic Time Warping (DTW)</a> algorithm whithout applying a warping window tries to find an optimal path to allign 2 Time Series of the SmoothSubspace dataset of the <a href=\"https://www.cs.ucr.edu/~eamonn/time_series_data_2018/\">UCR Archive</a>.",
+      "image_source": "imgs/portfolio/DTW_GUI.gif",
+      "tags": [
+        "Time Series",
+        "DTW"
+      ],
+      "type": "Personal project",
+      "repository": "https://github.com/hadifawaz1999/DTW_GUI",
+      "image_alt": "dtw"
+    },
+    {
+      "id": "dtw-gui-warped",
+      "title": "Dynamic Time Warping (DTW) with Warping Window Illustration",
+      "description": "Check out how the <a href=\"https://rtavenar.github.io/blog/dtw.html\">Dynamic Time Warping (DTW)</a> algorithm when applying a warping window tries to find an optimal path to allign 2 Time Series of the SmoothSubspace dataset of the <a href=\"https://www.cs.ucr.edu/~eamonn/time_series_data_2018/\">UCR Archive</a>.",
+      "image_source": "imgs/portfolio/DTW_GUI_warped.gif",
+      "tags": [
+        "Time Series",
+        "Constrained DTW"
+      ],
+      "type": "Personal project",
+      "repository": "https://github.com/hadifawaz1999/DTW_GUI",
+      "image_alt": "dtw warped"
+    },
+    {
+      "id": "soft-dtw-draw",
+      "title": "Soft-DTW Barycentering Illustration",
+      "description": "Check out how the <a href=\"https://rtavenar.github.io/blog/softdtw.html\">Soft Dynamic Time Warping (Soft-DTW)</a> algorithm's barrycenter results on the Coffe Time Series dataset of the <a href=\"https://www.cs.ucr.edu/~eamonn/time_series_data_2018/\">UCR Archive</a>.",
+      "image_source": "imgs/portfolio/soft_dtw.gif",
+      "tags": [
+        "Time Series",
+        "Soft-DTW"
+      ],
+      "type": "Personal project",
+      "repository": "https://github.com/hadifawaz1999/Soft_dtw_draw",
+      "image_alt": "soft dtw"
     }
   ]
 }
