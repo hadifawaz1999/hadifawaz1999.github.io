@@ -6,3 +6,5 @@
 - Existing standalone applications and legacy pages will adopt this convention when migrated.
 
 - Remove replaced legacy markup, scripts and unused dependencies once the replacement is available. Preserve source data and use Git history rather than backup copies.
+
+- All redesigned academic pages use the shared site header, including the compact time-series animation.

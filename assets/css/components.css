@@ -12,3 +12,5 @@ body[data-page="research"] #service ul{margin-left:16px;padding-left:16px}
 body[data-page="research"] .record-heading{align-items:baseline}
 body[data-page="research"] .record-heading time{margin-left:auto;white-space:nowrap}
 @media(max-width:760px){body[data-page="research"] .group-title{margin-left:8px}body[data-page="research"] .research-record{margin-left:16px}body[data-page="research"] #service ul{margin-left:8px}main p,#intro,.news-row>div{text-align:left}}
+
+.header .signal{margin:12px 0 0;padding:0;border:0;border-bottom:1px solid var(--color-border)}.header .signal svg{height:84px;width:100%}.header .signal .caption{font-size:11px}.header .signal .caption button{padding:2px 0 6px}@media(max-width:760px){.header .signal svg{height:64px}}
