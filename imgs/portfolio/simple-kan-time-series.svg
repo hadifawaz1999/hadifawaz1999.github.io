@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
 <title id="title">Simple KAN for Time Series</title><desc id="desc">Conceptual pipeline: time series, Catch22 feature extraction, Kolmogorov–Arnold network with nonlinear edge functions, class prediction.</desc>
 <rect width="640" height="420" rx="20" fill="#22252c"/>
 <g font-family="system-ui,sans-serif" text-anchor="middle" fill="#e5e7eb">
