@@ -29,6 +29,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Generate sitemap
+        run: python3 scripts/generate_sitemap.py
+
       - name: Run MyADE pipeline
         working-directory: teaching/MyADE
         run: |
