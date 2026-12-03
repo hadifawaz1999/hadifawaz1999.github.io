@@ -1,5 +1,5 @@
 // Illustrative synthetic examples, not outputs of trained models.
-const TASKS = ["Classification", "Regression", "Clustering", "Forecasting",
+const TASKS = ["Classification", "Regression / Rehabilitation Assessment", "Clustering", "Forecasting",
   "Text-to-Series Generation", "Series-to-Series Transformation", "Representation Learning / Foundation Models"];
 const COLORS = ["#A8C7FA", "#B8B0E8", "#91D5B4", "#E8B58C"];
 const DURATION = 10000;
@@ -81,24 +81,66 @@ export function initTimeSeries() {
         if(reveal>.1)text(Math.round(probs[i]*100)+"%",x,base-h-5,i===0?COLORS[2]:COLORS[i],"center",12);
       }
       if(reveal>.95)text("Normal sinus rhythm",right+span/2,H-3,COLORS[2],"center",13);
-    }else if(task===1||task===5){
-      text("Multivariate input",left,18);text(task===1?"Normalized prediction":"Output sequence",right,18);
+    }else if(task===1){
+      // A side-view articulated skeleton and joint-angle channels share one motion function.
+      const capture=clamp(p/.42), process=ease((p-.42)/.23), ready=p>=.65;
+      const depth=t=>Math.pow(Math.sin(Math.PI*clamp(t)),2);
+      const pose=t=>{
+        const d=depth(t), knee=.95*d, hip=1.30*d, lean=.38*d;
+        const ankle=[0,0], k=[Math.sin(knee)*30,-Math.cos(knee)*30];
+        const h=[k[0]-Math.sin(hip)*30,k[1]-Math.cos(hip)*30];
+        const shoulder=[h[0]+Math.sin(lean)*32,h[1]-Math.cos(lean)*32];
+        const head=[shoulder[0]+Math.sin(lean)*12,shoulder[1]-12];
+        const elbow=[shoulder[0]+20*d,shoulder[1]+18*(1-d)];
+        const wrist=[elbow[0]+18*d,elbow[1]+16*(1-d)];
+        return {ankle,k,h,shoulder,head,elbow,wrist};
+      };
+      const scale=Math.min((H-38)/110,W*.13/78), ox=W*.105, oy=H-12;
+      const joints=pose(capture), point=v=>[ox+v[0]*scale,oy+v[1]*scale];
+      text("Squat",ox,18,"#A1A7B3","center");
+      line([[ox-30*scale,oy+3],[ox+36*scale,oy+3]],"#667080");
+      for(const [u,v] of [["ankle","k"],["k","h"],["h","shoulder"],["shoulder","head"],["shoulder","elbow"],["elbow","wrist"]]){
+        line([point(joints[u]),point(joints[v])],"#A8C7FA");
+      }
+      line([point(joints.ankle),point([13,0])],"#A8C7FA");
+      for(const [name,v] of Object.entries(joints)){
+        const [x,y]=point(v);dot(x,y,name==="k"?COLORS[0]:name==="h"?COLORS[1]:name==="shoulder"?COLORS[2]:"#E5E7EB",name==="head"?5*scale:2.5);
+      }
+      const sx=W*.19, sw=W*.24;
+      text("Joint angles",sx,18);
+      const channels=[["Knee",1.9],["Hip",1.68],["Trunk",.38]];
+      channels.forEach(([label,amp],i)=>{
+        const y=43+i*(H-48)/3;
+        text(label,sx,y-9,COLORS[i],"left",11);
+        line([[sx,y+7],[sx+sw,y+7]],"#343943");
+        const count=Math.max(2,Math.floor(capture*100)+1);
+        const pts=Array.from({length:count},(_,j)=>{
+          const t=Math.min(capture,j/100);
+          return [sx+sw*t,y+7-depth(t)*amp*9];
+        });
+        line(pts,COLORS[i]);
+        dot(sx+sw*capture,y+7-depth(capture)*amp*9,COLORS[i],2.5);
+      });
+      processing(W*.47,cy,W*.17,process);
+      const rx=W*.70,rw=W*.25,y=cy;
+      text("Quality score",rx,18);
+      const gradient=ctx.createLinearGradient(rx,0,rx+rw,0);
+      gradient.addColorStop(0,"#D88D91");gradient.addColorStop(.49,"#D88D91");
+      gradient.addColorStop(.51,COLORS[2]);gradient.addColorStop(1,COLORS[2]);
+      ctx.fillStyle=gradient;ctx.fillRect(rx,y,rw,10);
+      for(const v of [0,.5,1])text(String(v),rx+rw*v,y+26,"#A1A7B3","center",12);
+      line([[rx+rw*.5,y-5],[rx+rw*.5,y+14]],"#E5E7EB");
+      if(ready){
+        const score=.82,x=rx+rw*score;
+        line([[x,y-8],[x,y+14]],"#E5E7EB");dot(x,y+5,"#E5E7EB",4);
+        text(score.toFixed(2),x,y-14,COLORS[2],"center",16);
+        text(score>.5?"Correct":"Incorrect",rx+rw/2,y+48,score>.5?COLORS[2]:"#D88D91","center",14);
+      }
+    }else if(task===5){
+      text("Multivariate input",left,18);text("Output sequence",right,18);
       for(let i=0;i<3;i++)trace(left,36+i*(H-48)/3,span,10,i,COLORS[i]);
       processing(W*.38,cy,W*.24,q);
-      if(task===1){
-        const x=right+span*.82, y=cy;
-        const gradient=ctx.createLinearGradient(right,0,right+span,0);
-        gradient.addColorStop(0,COLORS[1]);gradient.addColorStop(.5,COLORS[0]);gradient.addColorStop(1,COLORS[2]);
-        ctx.fillStyle=gradient;ctx.fillRect(right,y,span,10);
-        text("0",right,y+29);text("1",right+span,y+29,"#A1A7B3","right");
-        if(reveal>.1){
-          line([[x,y-8],[x,y+15]],"#E5E7EB");
-          dot(x,y+5,"#E5E7EB",4);
-          text("0.82",x,y-14,COLORS[2],"center",16);
-        }
-      }else{
-        for(let i=0;i<2;i++)trace(right,40+i*(H-55)/2,span,14,i,COLORS[i+2],(t,k)=>wave(t,k+2)*.7+Math.sin(t*6)*.3,reveal);
-      }
+      for(let i=0;i<2;i++)trace(right,40+i*(H-55)/2,span,14,i,COLORS[i+2],(t,k)=>wave(t,k+2)*.7+Math.sin(t*6)*.3,reveal);
     }else if(task===2||task===6){
       text("Time series",left,18);text(task===2?"Pattern clusters":"Compact embeddings",right,18);
       for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2 && q<.75?"#A1A7B3":COLORS[i%3],(t,k)=>wave(t,k)+.12*noise(t,i),.8);
