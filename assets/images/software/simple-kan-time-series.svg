@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="840" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+<title id="title">Simple KAN for Time Series</title><desc id="desc">Conceptual pipeline: time series, Catch22 feature extraction, Kolmogorov–Arnold network with nonlinear edge functions, class prediction.</desc>
+<rect width="640" height="420" rx="20" fill="#22252c"/>
+<g font-family="system-ui,sans-serif" text-anchor="middle" fill="#e5e7eb">
+<text x="320" y="46" font-size="29" font-weight="700" fill="#a8c7fa">Simple KAN for Time Series</text>
+<text x="320" y="76" font-size="17" fill="#b8b0e8">Feature-based classification</text>
+<g stroke="#515866" stroke-width="1" fill="none"><path d="M24 145H150 M24 185H150 M24 225H150 M24 265H150 M45 125V280 M85 125V280 M125 125V280"/></g>
+<path d="M24 212 Q34 210 42 182 T60 175 T78 231 T96 244 T114 170 T132 164 T150 211" fill="none" stroke="#a8c7fa" stroke-width="4" stroke-linecap="round"/>
+<g stroke="#a1a7b3" stroke-width="2.5" fill="none"><path d="M158 205H184 l-8 -7 m8 7 -8 7 M278 205H307 l-8 -7 m8 7 -8 7 M499 205H529 l-8 -7 m8 7 -8 7"/></g>
+<rect x="191" y="127" width="82" height="156" rx="12" fill="#343943" stroke="#515866"/>
+<g fill="#b8b0e8"><rect x="207" y="150" width="32" height="9" rx="3"/><rect x="207" y="169" width="49" height="9" rx="3"/><rect x="207" y="188" width="22" height="9" rx="3"/><rect x="207" y="207" width="42" height="9" rx="3"/><rect x="207" y="226" width="29" height="9" rx="3"/><rect x="207" y="245" width="46" height="9" rx="3"/></g>
+<g stroke="#7789ad" stroke-width="2" fill="none" opacity=".8"><path d="M326 145 C351 120 358 201 390 175 M326 145 C356 145 358 240 390 245 M326 205 C355 170 359 205 390 175 M326 205 C354 255 360 210 390 245 M326 265 C350 220 362 170 390 175 M326 265 C350 285 363 225 390 245 M390 175 C422 145 438 185 470 160 M390 175 C422 215 438 210 470 250 M390 245 C422 225 438 140 470 160 M390 245 C422 270 438 225 470 250"/></g>
+<g fill="#22252c" stroke="#a8c7fa" stroke-width="3"><circle cx="326" cy="145" r="9"/><circle cx="326" cy="205" r="9"/><circle cx="326" cy="265" r="9"/><circle cx="390" cy="175" r="10"/><circle cx="390" cy="245" r="10"/><circle cx="470" cy="160" r="10"/><circle cx="470" cy="250" r="10"/></g>
+<g fill="#343943" stroke="#b8b0e8" stroke-width="1.4"><rect x="345" y="126" width="28" height="24" rx="4"/><rect x="409" y="213" width="28" height="24" rx="4"/></g>
+<g fill="none" stroke="#b8b0e8" stroke-width="2"><path d="M349 143 Q355 125 361 138 T369 132 M413 231 Q419 215 425 226 T433 219"/></g>
+<g fill="#515866"><rect x="540" y="157" width="72" height="22" rx="5"/><rect x="540" y="195" width="72" height="22" rx="5"/><rect x="540" y="233" width="72" height="22" rx="5"/></g><rect x="540" y="195" width="72" height="22" rx="5" fill="#a8c7fa"/>
+<g font-size="15" font-weight="600"><text x="576" y="173">A</text><text x="576" y="211" fill="#191b20">B</text><text x="576" y="249">C</text></g>
+<g font-size="19" font-weight="600"><text x="87" y="317">Time series</text><text x="232" y="317">Catch22</text><text x="398" y="317">KAN</text><text x="576" y="317">Class</text></g>
+<g font-size="14" fill="#a1a7b3"><text x="232" y="340">22 features</text><text x="398" y="340">Learnable edge functions</text><text x="576" y="340">Prediction</text></g>
+<text x="320" y="389" font-size="14" fill="#a1a7b3">Conceptual architecture · not to scale</text>
+</g></svg>

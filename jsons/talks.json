@@ -1,0 +1,84 @@
+{
+  "talks": [
+    {
+      "date": "2026-06",
+      "topic": "Deep Learning for Time Series Analysis with Application on Human Motion",
+      "invited_by_workplace": "Institut Camille Jordan et le ModMad",
+      "invited_by_workplace_link": "https://www.univ-st-etienne.fr/fr/icj.html",
+      "city": "Saint-Étienne",
+      "country": "France",
+      "content": "Keynote at the <a href=\"https://www.univ-st-etienne.fr/fr/modmad/agenda-actualites/actualites-2025-2026/time-series-analysis-and-deep-learning.html\">Time series analysis and deep learning workshop</a>.",
+      "slides": "talks/2026/06-St-Etienne-DLTS/DL4TSC_TSER_Rehab.pdf"
+    },
+    {
+      "date": "2026-04",
+      "topic": "Time Series Machine Learning / Deep Learning with aeon",
+      "invited_by_workplace": "Capgemini",
+      "invited_by_workplace_link": "https://www.capgemini.com/",
+      "slides": "talks/2026/04-Capgemini/aeon-presentation.pdf"
+    },
+    {
+      "date": "2025-11",
+      "topic": "Deep Learning for Time Series Classification",
+      "invited_by_workplace": "IRIMAS",
+      "invited_by_workplace_link": "https://www.irimas.uha.fr/",
+      "city": "Mulhouse",
+      "country": "France",
+      "content": "Annual IRIMAS seminar.",
+      "slides": "talks/2025/11-irimas/presentation.pdf"
+    },
+    {
+      "date": "2025-10-14",
+      "topic": "Time Series Machine Learning with aeon",
+      "invited_by_workplace": "Inria",
+      "invited_by_workplace_link": "https://www.inria.fr/",
+      "city": "Paris",
+      "country": "France",
+      "content": "P16 annual meetup.",
+      "slides": "talks/2025/10-p16-annual/presentation.pdf",
+      "video": "https://www.youtube.com/watch?v=AXEiQlvI6_o&t=1096s"
+    },
+    {
+      "date": "2024-05",
+      "topic": "Deep Learning for Time Series Classification",
+      "invited_by_workplace": "Air Liquide",
+      "city": "Paris",
+      "country": "France",
+      "invited_by_workplace_link": "https://www.airliquide.com/",
+      "slides": "talks/2024/05-AirLiquide/DL4TSC.pdf"
+    },
+    {
+      "date": "2024-01",
+      "topic": "LITE for Time Series Classification",
+      "invited_by_workplace": "EGC 2024",
+      "city": "Dijon",
+      "country": "France",
+      "invited_by_workplace_link": "https://iutdijon.u-bourgogne.fr/egc2024/",
+      "content": "Presentation of the work published at DSAA 2023. <a href=\"https://maxime-devanne.com/publis/ismail-fawaz_dsaa2023.pdf\">Paper</a>."
+    },
+    {
+      "date": "2023-11",
+      "invited_by": "Dr. Patrick Schäfer",
+      "invited_by_website": "https://www2.informatik.hu-berlin.de/~schaefpa/",
+      "invited_by_workplace": "Humboldt-University",
+      "invited_by_workplace_link": "https://www.hu-berlin.de/de",
+      "city": "Berlin",
+      "country": "Germany",
+      "topic": "Deep Learning for Time Series Analysis",
+      "image_source": "assets/images/events/Patrick_Schafer_2023_11/pic0.png",
+      "content": "The purpose of my visit to Dr. Patrick Schäfer's workplace was to give a talk on Deep Learning for Time Series Analysis, especially in the field of Classification and what I contributed in this field to evolve it ever since <a href=\"https://link.springer.com/article/10.1007/s10618-020-00710-y\">InceptionTime</a> got published in 2020. These contributions consist on both the hand-crafted convolution filters that produced <a href=\"https://ieeexplore.ieee.org/abstract/document/10020496\">H-InceptionTime</a> and the efficient deep learning model <a href=\"https://ieeexplore.ieee.org/abstract/document/10302569\">LITETime</a>."
+    },
+    {
+      "date": "2023-06",
+      "invited_by": "Prof. Geoff Webb",
+      "invited_by_website": "https://www.google.com/search?channel=fs&client=ubuntu&q=geoff+webb",
+      "invited_by_workplace": "Monash University",
+      "invited_by_workplace_link": "https://www.monash.edu/",
+      "city": "Melbourne",
+      "country": "Australia",
+      "topic": "Time Series Analysis",
+      "image_source": "assets/images/events/Melbourne_visit_2023_07/bitmap.png",
+      "content": "During my visit to Prof. Geoff Webb's at the Monash University, I got the opportunity to meet all his research group and we discussed on many topics while I presented my PhD thesis work as well as my colleagues' work. During my stay we worked on a paper for Time Series Averaging and evaluated it usnig Clustering. The paper titled \"<a href=\"https://germain-forestier.info/publis/aaltd2023.pdf\">ShapeDBA: Generating Effective Time Series Prototypes using ShapeDTW Barycenter Averaging</a>\" got then accepted at the <a href=\"https://ecml-aaltd.github.io/aaltd2023/\">AALTD</a> workshop of the <a href=\"https://2023.ecmlpkdd.org/\">ECML/PKDD</a> conference in 2023."
+    }
+  ]
+}

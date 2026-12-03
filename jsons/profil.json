@@ -1,30 +1,37 @@
 {
-	"name": "Dr. Ali El Hadi Ismail Fawaz",
-	"title": "Data Scientest - Associate Professor in Computer Science @ <a href=\"https://www.uha.fr/en/index.html\" style=\"color: black;\">UHA</a> - <a href=\"https://www.ensisa.uha.fr/\" style=\"color: black;\">ENSISA</a> - <a href=\"https://msd-irimas.github.io/\" style=\"color: black;\">MSD-IRIMAS</a>",
-	"abstract": "I am an Associate Professor in Computer Science at the <a href=\"https://www.uha.fr/fr/index.html\">Universite de Haute-Alsace</a>, lecturer at <a href=\"https://www.ensisa.uha.fr/\">ENSISA</a> and researcher at <a href=\"http://www.irimas.uha.fr\">IRIMAS institute</a> in the <a href=\"https://msd-irimas.github.io/\">MSD team</a>, specializing in time series analysis. My research explores time series machine learning, focusing on tasks such as classification, regression, clustering, and generation, with a particular specialty in deep learning. The applications of my work span human motion sequences, remote sensing, and medical domains. <br> Author of the <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification</a> webpage in collaboration with <a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> and the <a href=\"https://msd-irimas.github.io/\">MSD team</a>. Core developer in the Python open source package<a href=\"\"> aeon-toolkit</a> for time series machine learning, leading and maintaining the deep learning modules.",
-	"image" : "imgs/my_profile_pic.png",
-	"keywords": ["Data Science", "Time Series", "Pattern Recognition", "Machine Learning", "Deep Learning", "Human Motion Generation", "Generative Models", "Time Series Classification"],
-	"contact": 
-	{
-		"employer": "IRIMAS / Univ. Haute Alsace",
-		"street": "12 rue des frères Lumière",
-		"city": "68200 Mulhouse, France",
-		"email": "ali-el-hadi[dot]ismail-fawaz[at]uha[dot]fr",
-		"phone": ""	
-	},
-	"links":
-	{
-		"linkedin": "https://www.linkedin.com/in/ali-el-hadi-ismail-fawaz/",
-		"twitter": "https://x.com/AHIsmailFawaz",
-		"github": "https://github.com/hadifawaz1999",
-		"hackerrank" : "https://www.hackerrank.com/AHIF1999",
-		"kaggle" : "https://www.kaggle.com/alielhadiismailfawaz",
-		"webofscience": "https://www.webofscience.com/wos/author/record/61109192",
-		"researchgate" : "https://www.researchgate.net/profile/Ali-Ismail-Fawaz",
-		"scholar" : "https://scholar.google.com/citations?user=ELd4mo0AAAAJ&hl=en",
-		"orcid" : "https://orcid.org/0000-0001-5385-3339",
-		"arxiv" : "https://arxiv.org/a/ismailfawaz_a_1.html",
-		"dblp" : "https://dblp.org/pid/339/8220.html",
-		"hal" : "https://cv.hal.science/ali-ismail-fawaz"
-	}
+  "name": "Dr. Ali El Hadi Ismail Fawaz",
+  "title": "Data Scientist - Associate Professor in Computer Science @ <a href=\"https://www.uha.fr/en/index.html\" style=\"color: black;\">UHA</a> - <a href=\"https://www.ensisa.uha.fr/\" style=\"color: black;\">ENSISA</a> - <a href=\"https://msd-irimas.github.io/\" style=\"color: black;\">MSD-IRIMAS</a>",
+  "abstract": "<p>I am an <strong>Associate Professor (Maître de conférences) in Computer Science</strong> at the <a href=\"https://www.uha.fr/\">Université de Haute-Alsace (UHA)</a>, France. I teach at <a href=\"https://www.ensisa.uha.fr/\">ENSISA</a>, the university’s engineering school, and conduct my research within the <a href=\"https://msd-irimas.github.io/\">MSD team</a> of the <a href=\"https://www.irimas.uha.fr/\">IRIMAS research institute</a>.</p>\n<p>My academic background is in electrical and telecommunications engineering, having graduated from the <a href=\"https://www.ul.edu.lb/\">Lebanese University</a> in 2022. I also obtained a Master’s degree from <a href=\"https://www.telecom-paris.fr/\">Télécom Paris</a> and the <a href=\"https://www.ip-paris.fr/\">Institut Polytechnique de Paris</a> in 2022, followed by a PhD in Computer Science from the Université de Haute-Alsace in 2025. My <a href=\"https://theses.hal.science/tel-05164981/document\">doctoral research</a> focused on deep learning for time series analysis, with applications to human motion, and was awarded the <strong>2025 UHA PhD Thesis Prize</strong>.</p>\n<p>My <a href=\"research.html\">research</a> focuses on <strong>machine learning for time series</strong>, with a particular interest in deep learning architectures, representation learning and generative models. I work on a variety of learning tasks, including classification, regression, clustering and generation, with applications ranging from human motion analysis to healthcare and remote sensing.</p>\n<p>Alongside my research, I <a href=\"teaching/\">teach</a> computer science, algorithms, artificial intelligence and machine learning at both engineering and Master’s levels. I am particularly interested in developing interactive educational tools that make complex computer science concepts more accessible to students.</p>\n<p>I am also an active contributor to <a href=\"software.html\">open-source software</a> and a core developer of <a href=\"https://github.com/aeon-toolkit/aeon\">aeon</a>, a Python toolkit for time series machine learning, where I contribute to the development and maintenance of its deep learning modules. I believe that open-source software, reproducible research and accessible educational resources are essential to advancing scientific knowledge. I also co-author the <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification</a> webpage.</p>\n<p>Outside academia, I am a big fan of pop culture, movies and comic books, particularly the Marvel universe. Sometimes, these interests even find their way into my computer science projects — because apparently, even <a href=\"blogs/mmr/\">comic books</a> are not safe from my enthusiasm for data analysis!</p>",
+  "image": "assets/images/profile/my_profile_pic.png",
+  "keywords": [
+    "Data Science",
+    "Time Series",
+    "Pattern Recognition",
+    "Machine Learning",
+    "Deep Learning",
+    "Human Motion Generation",
+    "Generative Models",
+    "Time Series Classification"
+  ],
+  "contact": {
+    "employer": "IRIMAS / Univ. Haute Alsace",
+    "street": "12 rue des frères Lumière",
+    "city": "68200 Mulhouse, France",
+    "email": "ali-el-hadi[dot]ismail-fawaz[at]uha[dot]fr",
+    "phone": ""
+  },
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/ali-el-hadi-ismail-fawaz/",
+    "twitter": "https://x.com/AHIsmailFawaz",
+    "github": "https://github.com/hadifawaz1999",
+    "hackerrank": "https://www.hackerrank.com/AHIF1999",
+    "kaggle": "https://www.kaggle.com/alielhadiismailfawaz",
+    "webofscience": "https://www.webofscience.com/wos/author/record/61109192",
+    "researchgate": "https://www.researchgate.net/profile/Ali-Ismail-Fawaz",
+    "scholar": "https://scholar.google.com/citations?user=ELd4mo0AAAAJ&hl=en",
+    "orcid": "https://orcid.org/0000-0001-5385-3339",
+    "arxiv": "https://arxiv.org/a/ismailfawaz_a_1.html",
+    "dblp": "https://dblp.org/pid/339/8220.html",
+    "hal": "https://cv.hal.science/ali-ismail-fawaz"
+  }
 }

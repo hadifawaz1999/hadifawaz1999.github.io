@@ -1,0 +1,214 @@
+{
+  "projects": [
+    {
+      "id": "aeon",
+      "title": "aeon-toolkit",
+      "role": "Core developer",
+      "description": "Open-source Python toolkit for time series machine learning. My contributions include deep learning modules, distance measures, transformations, testing and documentation.",
+      "repository": "https://github.com/aeon-toolkit/aeon",
+      "documentation": "https://www.aeon-toolkit.org/en/stable/",
+      "tags": [
+        "Python",
+        "Time Series",
+        "Machine Learning",
+        "Open Source"
+      ],
+      "maintainer": [
+        {
+          "date": "2025-now",
+          "content": "Maintainer of the <a href=\"https://github.com/aeon-toolkit/aeon/tree/main/aeon/transformations/collection/self_supervised\">Self Supervised Learning</a> transformation sub-module."
+        },
+        {
+          "date": "2023-now",
+          "content": "Maintainer of the <a href=\"https://github.com/aeon-toolkit/aeon/tree/main/aeon/networks\">Networks module</a> in aeon and all of three Deep Learning sub-modules for <a href=\"https://github.com/aeon-toolkit/aeon/tree/main/aeon/classification/deep_learning\">Classification</a> / <a href=\"https://github.com/aeon-toolkit/aeon/tree/main/aeon/regression/deep_learning\">Regression</a> / <a href=\"https://github.com/aeon-toolkit/aeon/tree/main/aeon/clustering/deep_learning\">Clustering</a>."
+        },
+        {
+          "date": "2023-now",
+          "content": "Maintaining the <a href=\"https://github.com/aeon-toolkit/aeon/tree/main/aeon/transformations/collection/convolution_based/rocketGPU\">ROCKET GPU</a> implementations in the transformation module."
+        },
+        {
+          "date": "2023-now",
+          "content": "Maintaining the <a href=\"https://github.com/aeon-toolkit/aeon/blob/main/aeon/distances/_shape_dtw.py\">ShapeDTW similarity measure</a> in the distances module."
+        }
+      ],
+      "mentor": [
+        {
+          "date": "2025",
+          "content": "Mentoring with Tony Bagnall and Matthew Middlehurs: <a href=\"https://github.com/lucifer4073\">Balgopal Moharana</a> on a project that focuses on implementing deep learning based models for time series forecasting. More details about the GSoC project <a href=\"https://summerofcode.withgoogle.com/programs/2025/projects/arjEn266\">here</a>."
+        },
+        {
+          "date": "2024",
+          "content": "Mentoring with Tony Bagnall and Matthew Middlehurst: <a href=\"https://github.com/aadya940\">Aadya Chinubhai</a> on a project that focuses on implementing deep learning based models for time series clustering. More details about the GSoC project <a href=\"https://summerofcode.withgoogle.com/programs/2024/projects/Hvd0DfkD\">here</a> and detailed weekly updated Medium blogs <a href=\"https://medium.com/@aadyachinubhai\">here</a>."
+        }
+      ],
+      "tutorial": [
+        {
+          "date": "2025-10",
+          "content": "Tutorial on <a href=\"https://aeon-tutorials.github.io/DSAA-2025/\">Time Series Classification with Imperfect Data</a> at the <a href=\"https://dsaa.ieee.org/2025/\">IEEE DSAA 2025</a> conference where <a href=\"https://germain-forestier.info/\">Germain Forestier</a> presented our work on the deep learning side.",
+          "source_image": "assets/images/events/aeon_tutorial_dsaa2025/Germain-presenting.png"
+        },
+        {
+          "date": "2025-09",
+          "content": "Myself and aeon core developers presented a Demo on <a href=\"https://aeon-tutorials.github.io/ECML-Demo-2025/\">Time Series Machine Learning with aeon</a> at the ECML/PKDD 2025 conference. For more information check out the <a href=\"https://ecmlpkdd-storage.s3.eu-central-1.amazonaws.com/preprints/2025/demos/preprint_ecml_pkdd_2025_demos_1674.pdf\">associated paper</a>.",
+          "source_image": "assets/images/events/aeon_demo_ecml2025/gala.png"
+        },
+        {
+          "date": "2024-09",
+          "content": "Myself (<a href=\"assets/images/events/aeon_tutorial_ecml2024/me_presenting.png\">Photo</a>) and the rest of aeon's core developers (<a href=\"assets/images/events/aeon_tutorial_ecml2024/group_photo_2.jpeg\">Photo</a>) presented a <a href=\"https://aeon-tutorials.github.io/ECML-2024/\">tutorial on time series machine learning</a> at the <a href=\"https://ecmlpkdd.org/2024/\">ECML/PKDD 2024</a> conference. I presented the section of deep learning based methods for time series analysis. We the presenters got an award for having a session with big attendance (<a href=\"assets/images/events/aeon_tutorial_ecml2024/award.jpeg\">Photo</a>). For more information check out the <a href=\"https://hpi.de/oldsite/fileadmin/user_upload/fachgebiete/naumann/publications/PDFs/2024_bagnall_introduction.pdf\">associated paper</a>.<br>Co-presenters: <a href=\"https://www.aeon-toolkit.org/en/stable/\"> the rest of aeon's core developers</a>. <a href=\"https://github.com/aeon-toolkit/aeon-tutorials/blob/main/ECML-2024/Slides/part7_deep_learning.pdf\">Slides</a> · <a href=\"https://github.com/aeon-toolkit/aeon-tutorials/blob/main/ECML-2024/Notebooks/part7_deep_learning_based.ipynb\">Notebook</a>.",
+          "source_image": "assets/images/events/aeon_tutorial_ecml2024/group_photo.jpeg"
+        },
+        {
+          "date": "2024-08",
+          "content": "Myself (<a href=\"assets/images/events/aeon_tutorial_kdd2024/me_presenting.jpeg\">Photo</a>), the rest of aeon's core developers, and Germain Forestier (<a href=\"assets/images/events/aeon_tutorial_kdd2024/me_and_germain.jpeg\">Photo</a>) presented a <a href=\"https://aeon-tutorials.github.io/KDD-2024/\">tutorial on time series classification and extrinsic regression</a> at the <a href=\"https://kdd2024.kdd.org/\">SIG-KDD 2024</a> conference. I presented the section of dictionary based methods for time series classification.<br>For more information check out the <a href=\"https://www.researchgate.net/profile/Matthew-Middlehurst/publication/383420971_A_Hands-on_Introduction_to_Time_Series_Classification_and_Regression/links/66d09b02bd201736675f98cf/A-Hands-on-Introduction-to-Time-Series-Classification-and-Regression.pdf\">associated paper</a>.<br>Co-presenters: <a href=\"https://www.aeon-toolkit.org/en/stable/\"> the rest of aeon's core developers</a>, <a href=\"https://germain-forestier.info/\">Germain Forestier</a> and <a href=\"https://i.giwebb.com/\">Geoff Webb</a>. <a href=\"https://github.com/aeon-tutorials/KDD-2024/blob/main/Slides/part6_dictionary_based.pdf\">Slides</a> · <a href=\"https://github.com/aeon-tutorials/KDD-2024/blob/main/Notebooks/part6_dictionary_based.ipynb\">Notebook</a>.",
+          "source_image": "assets/images/events/aeon_tutorial_kdd2024/group_photo.jpeg"
+        }
+      ],
+      "image_source": "https://raw.githubusercontent.com/aeon-toolkit/aeon/main/docs/images/logo/aeon-logo-blue-2-transparent.png",
+      "image_alt": "aeon toolkit logo"
+    },
+    {
+      "id": "docker-tutorial",
+      "title": "Docker Tutorial for GPU Acceleration",
+      "description": "A practical tutorial on Docker containers and GPU acceleration, including NVIDIA container tooling and TensorFlow.",
+      "repository": "https://github.com/MSD-IRIMAS/docker-tutorial",
+      "tags": [
+        "Docker",
+        "GPU Acceleration",
+        "Tutorial"
+      ],
+      "image_source": "https://raw.githubusercontent.com/docker/docs/main/static/assets/images/logo-docker-main.png",
+      "image_alt": "Docker logo"
+    },
+    {
+      "id": "Simple-KAN-4-Time-Series",
+      "title": "Simple KAN for Time Series",
+      "description": "A feature-based time series classifier using Kolmogorov–Arnold Networks (KANs).",
+      "repository": "https://github.com/MSD-IRIMAS/Simple-KAN-4-Time-Series",
+      "tags": [
+        "Python",
+        "KAN",
+        "Time Series Classification"
+      ],
+      "image_source": "assets/images/software/simple-kan-time-series.svg",
+      "image_alt": "Time series to Catch22 features to KAN classifier"
+    },
+    {
+      "id": "filter1D_visualization",
+      "title": "1D Convolutional Filter Visualization",
+      "description": "Visualizations of one-dimensional convolutional filter spaces for time series analysis.",
+      "repository": "https://github.com/MSD-IRIMAS/filter1D_visualization",
+      "tags": [
+        "Python",
+        "CNN",
+        "Time Series"
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/filter1D_visualization/main/imgs/example_image.png",
+      "image_alt": "Visualization of 1D convolutional filters"
+    },
+    {
+      "id": "DeepRehabPile",
+      "title": "DeepRehabPile",
+      "description": "A standardized benchmark for skeleton-based rehabilitation assessment using deep learning.",
+      "repository": "https://github.com/MSD-IRIMAS/DeepRehabPile",
+      "documentation": "https://msd-irimas.github.io/pages/DeepRehabPile/",
+      "tags": [
+        "Python",
+        "Human Motion",
+        "Rehabilitation"
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/DeepRehabPile/main/static/num-params-plot.png",
+      "image_alt": "DeepRehabPile model parameter comparison"
+    },
+    {
+      "id": "Augmenting-TSC-Elastic-Averaging",
+      "title": "Augmenting TSC with Elastic Averaging",
+      "description": "Time series data augmentation using weighted elastic barycenter averaging.",
+      "repository": "https://github.com/MSD-IRIMAS/Augmenting-TSC-Elastic-Averaging",
+      "tags": [
+        "Python",
+        "Data Augmentation",
+        "DTW"
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/Augmenting-TSC-Elastic-Averaging/main/imgs/ecg200-dba.png",
+      "image_alt": "Elastic barycenter averaging on ECG200"
+    },
+    {
+      "id": "Multi_Comparison_Matrix",
+      "title": "Multi Comparison Matrix",
+      "description": "A long-term approach to benchmark evaluations and comparisons.",
+      "repository": "https://github.com/MSD-IRIMAS/Multi_Comparison_Matrix",
+      "tags": [
+        "Python",
+        "Benchmarking",
+        "Evaluation"
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/Multi_Comparison_Matrix/main/heatmap.png",
+      "image_alt": "Multi comparison matrix heatmap"
+    },
+    {
+      "id": "Elastic_Warping_Vis",
+      "title": "Elastic Warping Visualization",
+      "description": "Visualizations of elastic warping and dynamic time warping for time series.",
+      "repository": "https://github.com/MSD-IRIMAS/Elastic_Warping_Vis",
+      "tags": [
+        "Python",
+        "DTW",
+        "Visualization"
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/Elastic_Warping_Vis/main/exps/dtw-vis/ECGFiveDays/dtw.gif",
+      "image_alt": "Animated dynamic time warping on ECGFiveDays"
+    },
+    {
+      "id": "dnn-4-of",
+      "title": "Deep Learning for Optic Fiber",
+      "description": "The aim of this project is to teach a Deep Learning model to remove non-linearity produced by an Optic Fiber when in a Communication System. This project is done for the Deep Learning class in my master year 2 <a href=\"https://micas.telecom-paris.fr/\">MICAS</a> in collaboration with my partner <a href=\"https://www.linkedin.com/in/valentin-gorse-433309149/?originalSubdomain=fr\">Valentin Gorse</a>.",
+      "image_source": "assets/images/software/dnn-optic.png",
+      "tags": [
+        "Deep Learning",
+        "Optical Communications"
+      ],
+      "type": "Academic project",
+      "repository": "https://github.com/hadifawaz1999/dnn-4-of",
+      "image_alt": "dnn optic fiber"
+    },
+    {
+      "id": "dtw-gui",
+      "title": "Dynamic Time Warping (DTW) Illustration",
+      "description": "Check out how the <a href=\"https://rtavenar.github.io/blog/dtw.html\">Dynamic Time Warping (DTW)</a> algorithm whithout applying a warping window tries to find an optimal path to allign 2 Time Series of the SmoothSubspace dataset of the <a href=\"https://www.cs.ucr.edu/~eamonn/time_series_data_2018/\">UCR Archive</a>.",
+      "image_source": "assets/images/software/DTW_GUI.gif",
+      "tags": [
+        "Time Series",
+        "DTW"
+      ],
+      "type": "Personal project",
+      "repository": "https://github.com/hadifawaz1999/DTW_GUI",
+      "image_alt": "dtw"
+    },
+    {
+      "id": "dtw-gui-warped",
+      "title": "Dynamic Time Warping (DTW) with Warping Window Illustration",
+      "description": "Check out how the <a href=\"https://rtavenar.github.io/blog/dtw.html\">Dynamic Time Warping (DTW)</a> algorithm when applying a warping window tries to find an optimal path to allign 2 Time Series of the SmoothSubspace dataset of the <a href=\"https://www.cs.ucr.edu/~eamonn/time_series_data_2018/\">UCR Archive</a>.",
+      "image_source": "assets/images/software/DTW_GUI_warped.gif",
+      "tags": [
+        "Time Series",
+        "Constrained DTW"
+      ],
+      "type": "Personal project",
+      "repository": "https://github.com/hadifawaz1999/DTW_GUI",
+      "image_alt": "dtw warped"
+    },
+    {
+      "id": "soft-dtw-draw",
+      "title": "Soft-DTW Barycentering Illustration",
+      "description": "Check out how the <a href=\"https://rtavenar.github.io/blog/softdtw.html\">Soft Dynamic Time Warping (Soft-DTW)</a> algorithm's barrycenter results on the Coffe Time Series dataset of the <a href=\"https://www.cs.ucr.edu/~eamonn/time_series_data_2018/\">UCR Archive</a>.",
+      "image_source": "assets/images/software/soft_dtw.gif",
+      "tags": [
+        "Time Series",
+        "Soft-DTW"
+      ],
+      "type": "Personal project",
+      "repository": "https://github.com/hadifawaz1999/Soft_dtw_draw",
+      "image_alt": "soft dtw"
+    }
+  ]
+}

@@ -1,41 +1,62 @@
 <!doctype html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Blogs | Ali Ismail-Fawaz</title>
-    <link rel="stylesheet" href="./style.css" />
-</head>
-
-<body>
-    <main class="page">
-        <header class="hero">
-            <p class="eyebrow">Blog Library</p>
-            <h1>Interactive blogs, demos & notes</h1>
-            <p>
-                A collection of visual explanations, research demos, and technical articles by <br />
-                <a href="https://github.com/hadifawaz1999">Ali Ismail-Fawaz</a>.
-            </p>
-        </header>
-
-        <section class="toolbar">
-            <div>
-                <strong id="blogCount">0</strong>
-                <span>blogs available</span>
-            </div>
-
-            <input id="searchInput" type="search" placeholder="Search blogs..." aria-label="Search blogs" />
-        </section>
-
-        <section id="blogGrid" class="blog-grid" aria-label="Blog list"></section>
-
-        <p id="emptyState" class="empty-state" hidden>
-            No blogs found.
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <base href="../" />
+    <title>Interactive Blogs | Ali Ismail-Fawaz</title>
+    <meta name="description" content="Interactive explanations and visual experiments in machine learning, data visualization and computer science." />
+    <link rel="canonical" href="https://ai-fawaz.fr/blogs/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Ali Ismail-Fawaz" />
+    <meta property="og:title" content="Interactive Blogs | Ali Ismail-Fawaz" />
+    <meta property="og:description" content="Interactive explanations and visual experiments in machine learning, data visualization and computer science." />
+    <meta property="og:url" content="https://ai-fawaz.fr/blogs/" />
+    <meta property="og:image" content="https://ai-fawaz.fr/assets/images/profile/my_profile_pic.png" />
+    <meta property="og:image:alt" content="Portrait of Ali Ismail-Fawaz" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Interactive Blogs | Ali Ismail-Fawaz" />
+    <meta name="twitter:description" content="Interactive explanations and visual experiments in machine learning, data visualization and computer science." />
+    <meta name="twitter:image" content="https://ai-fawaz.fr/assets/images/profile/my_profile_pic.png" />
+    <link rel="stylesheet" href="assets/css/site.css?v=25" />
+    <script type="module" src="assets/js/blog-catalogue.js"></script>
+    <link rel="icon" type="image/png" href="assets/images/branding/logo.png" />
+  </head>
+  <body data-page="blogs">
+    <header class="header" id="site-header"></header>
+    <div class="layout">
+      <aside id="profile" aria-label="Profile"></aside>
+      <main>
+        <h1 class="page-title">Blogs</h1>
+        <p>
+          Interactive visual explanations, research demos and technical
+          articles.
         </p>
-    </main>
-
-    <script src="./app.js"></script>
-</body>
-
+        <section id="blog-featured-section">
+          <h2>Featured blog</h2>
+          <div id="blog-featured"></div>
+        </section>
+        <section>
+          <h2>Explore the blog library</h2>
+          <div class="blog-catalogue-controls">
+            <label
+              >Search
+              <input
+                id="blog-search"
+                type="search"
+                placeholder="Search blogs…" /></label
+            ><label
+              >Category
+              <select id="blog-category">
+                <option value="">All categories</option>
+              </select></label
+            ><button id="blog-reset" type="button">Reset</button>
+          </div>
+          <p id="blog-count" class="blog-catalogue-meta" aria-live="polite"></p>
+          <div id="blog-catalogue"></div>
+        </section>
+      </main>
+    </div>
+    <footer id="site-footer"></footer>
+  </body>
 </html>
