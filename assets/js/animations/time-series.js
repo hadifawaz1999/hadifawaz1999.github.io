@@ -70,15 +70,17 @@ export function initTimeSeries() {
       text("Input sequence",left,18);text("Class probabilities",right,18);
       trace(left,cy,span,30,0,COLORS[0]);
       processing(W*.38,cy,W*.24,q);
-      const probs=[.12,.73,.15], base=H-35, bw=span/5;
-      for(let i=0;i<3;i++){
-        const x=right+span*(i+.5)/3, h=(H-65)*probs[i]*reveal;
-        ctx.fillStyle=i===1&&reveal>.95?COLORS[2]:COLORS[i];
+      const probs=[.86,.06,.03,.05];
+      const labels=["Normal","AFib","Brady","Tachy"];
+      const base=H-35, bw=span/7;
+      for(let i=0;i<4;i++){
+        const x=right+span*(i+.5)/4, h=(H-65)*probs[i]*reveal;
+        ctx.fillStyle=i===0&&reveal>.95?COLORS[2]:COLORS[i];
         ctx.fillRect(x-bw/2,base-h,bw,h);
-        text(["A","B","C"][i],x,base+15,"#A1A7B3","center",12);
-        if(reveal>.1)text(Math.round(probs[i]*100)+"%",x,base-h-5,COLORS[i],"center",12);
+        text(labels[i],x,base+15,"#A1A7B3","center",12);
+        if(reveal>.1)text(Math.round(probs[i]*100)+"%",x,base-h-5,i===0?COLORS[2]:COLORS[i],"center",12);
       }
-      if(reveal>.95)text("Winner: B",right+span/2,H-3,COLORS[2],"center",13);
+      if(reveal>.95)text("Normal sinus rhythm",right+span/2,H-3,COLORS[2],"center",13);
     }else if(task===1||task===5){
       text("Multivariate input",left,18);text(task===1?"Normalized prediction":"Output sequence",right,18);
       for(let i=0;i<3;i++)trace(left,36+i*(H-48)/3,span,10,i,COLORS[i]);
