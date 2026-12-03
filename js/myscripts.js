@@ -185,33 +185,6 @@ $(document).ready(function () {
 	});
 });
 
-// Function to load aeon activities from json
-
-$(document).ready(function () {
-	$.getJSON("jsons/aeon.json", function (data) {
-		// maintainer
-		for (var i = 0; i < data.maintainer.length; i++){
-			$("#aeon-maintainer").append('<li>'+ data.maintainer[i].date + ' <span>•</span> ' + data.maintainer[i].content)
-		}
-
-		// mentor
-		for (var i = 0; i < data.mentor.length; i++){
-			$("#aeon-mentor").append('<li>'+ data.mentor[i].date + ' <span>•</span> ' + data.mentor[i].content)
-		}
-
-		// tutorial
-		for (var i = 0; i < data.tutorial.length; i++){
-			$("#aeon-tutorial").append('<li class=\"display: list-item;\" style=\"list-style: none; margin: 10px 0;\"><div id=\"wrapper\"><img src='+
-				data.tutorial[i].source_image + ' class=\"center-img\">'+
-				'<div class=\"center-txt\">'+
-				data.tutorial[i].date+
-				' <span>•</span> '+ 
-				data.tutorial[i].content+
-				'</div></div></li>')
-		}
-	});
-});
-
 // Function to load presentations from json
 $(document).ready(function () {
 	$.getJSON("jsons/presentations.json", function (data) {
@@ -281,31 +254,6 @@ $(document).ready(function () {
 	});
 });
 
-
-// Function to load demos from json
-$(document).ready(function () {
-	$.getJSON("jsons/portfolio.json", function (data) {
-		// for (var i=0; i<data.demos.length; i++){
-		// 	$("#demos-content").append('<div"><h4 class="vertical-title-bar">' + data.demos[i].title + '</h4></div>');
-		// 	$("#demos-content").append('<p class="text-justify">' + data.demos[i].description + '</p>');
-		// 	div_demo = 'row_demo' + i;
-		// 	$("#demos-content").append('<div id="' + div_demo + '" class="row justify-content-center align-items-center"></div');
-		// 	$('#'+div_demo).append('<div class="col-md-5"><iframe loading="lazy" width="294" height="220" src="' + data.demos[i].video_src + '" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>');
-		// 	if (data.demos[i].img_legend  != '') {
-		// 		$('#'+div_demo).append('<div class="col-md-5"><img width="300rem" src="' + data.demos[i].img_legend + '"></div>');
-		// 	}
-		// 	$("#demos-content").append('<br><br>');
-		// }
-		for (var i = 0; i < data.projects.length; i++) {
-			// if(i%2 == 0){
-			// }
-			$("#portfolio-content").append('<div><h4 class="vertical-title-bar subsections sec-title text-center">' + data.projects[i].title + '</h4>');
-			$("#portfolio-content").append('<img src=' + data.projects[i].image_source + ' class="portfolio-image">');
-			$('#portfolio-content').append('<a href=' + data.projects[i].link + '> [Project Link]</a>')
-			$("#portfolio-content").append('<p class="text-justify">' + data.projects[i].description + '</p></div>');
-		}
-	});
-});
 
 // Function for smooth scroll on links
 $(document).ready(function () {

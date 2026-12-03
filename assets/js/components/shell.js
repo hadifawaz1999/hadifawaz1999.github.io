@@ -8,7 +8,7 @@ export function renderShell() {
     ["research", "Research", "research.html"],
     ["publications", "Publications", "publications.html"],
     ["teaching", "Teaching", "teaching/"],
-    ["software", "Software", "legacy.html#portfolio"],
+    ["software", "Software", "software.html"],
     ["blogs", "Blogs", "blogs/"],
     ["about", "About", "legacy.html#bio"],
   ]) {
