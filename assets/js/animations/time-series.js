@@ -137,10 +137,43 @@ export function initTimeSeries() {
         text(score>.5?"Correct":"Incorrect",rx+rw/2,y+48,score>.5?COLORS[2]:"#D88D91","center",14);
       }
     }else if(task===5){
-      text("EMG · muscle activity",left,18);text("Joint motion",right,18);
-      for(let i=0;i<3;i++)trace(left,36+i*(H-48)/3,span,10,i,COLORS[i]);
-      processing(W*.38,cy,W*.24,q);
-      for(let i=0;i<2;i++)trace(right,40+i*(H-55)/2,span,14,i,COLORS[i+2],(t,k)=>wave(t,k+2)*.7+Math.sin(t*6)*.3,reveal);
+      const t=clamp((p-.04)/.86), lag=.035, out=Math.max(0,t-lag);
+      const grip=u=>.5-.5*Math.cos(4*Math.PI*u);
+      const eeg=(u,k)=> (.35+.45*grip(u))*Math.sin(u*(115+k*31)+k)+.24*Math.sin(u*(239+k*17))+ .14*noise(u,k);
+      text("EEG · brain activity",left,18);
+      text("Robotic hand control",W*.67,18);
+      function stream(x,y,w,amp,k,fn,end,color){
+        const n=Math.max(1,Math.floor(end*180));
+        const pts=Array.from({length:n+1},(_,j)=>{
+          const u=end-.65+.65*j/n;
+          return [x+w*j/n,y-amp*fn(u,k)];
+        });
+        line(pts,color);
+        dot(x+w,pts[pts.length-1][1],color,2);
+      }
+      for(let k=0;k<3;k++)stream(left,36+k*(H-48)/3,W*.28,9,k,eeg,t,COLORS[k]);
+      processing(W*.38,cy,W*.22,Math.min(1,t/.12));
+      const hx=W*.85,hy=H*.65,sc=Math.min(W*.15/90,(H-36)/95);
+      const pt=(x,y)=>[hx+x*sc,hy+y*sc];
+      const palm=[[-22,0],[-24,-30],[20,-30],[24,0],[-22,0]];
+      line(palm.map(v=>pt(...v)),"#A8C7FA");
+      line([pt(-12,0),pt(-12,19),pt(12,19),pt(12,0)],"#667080");
+      const g=grip(out);
+      for(let k=0;k<4;k++){
+        let x=-18+k*12,y=-30;
+        const lengths=[18+(k===1?5:0),14,10];
+        for(let j=0;j<3;j++){
+          const angle=g*(.75+j*.60)+(k-1.5)*.07;
+          const nx=x+Math.sin(angle)*lengths[j],ny=y-Math.cos(angle)*lengths[j];
+          line([pt(x,y),pt(nx,ny)],COLORS[2]);dot(...pt(x,y),"#E5E7EB",2);
+          x=nx;y=ny;
+        }
+        dot(...pt(x,y),COLORS[2],2);
+      }
+      const thumb=[pt(-23,-8),pt(-38,-19),pt(-40+g*20,-34+g*12)];
+      line(thumb,COLORS[2]);thumb.forEach(v=>dot(...v,"#E5E7EB",2));
+      stream(W*.66,H-14,W*.12,9,0,u=>2*grip(u)-1,out,COLORS[2]);
+      text("Grip",W*.66,H-29,COLORS[2],"left",11);
     }else if(task===2||task===6){
       text(task===2?"EEG · patient recordings":"Wearable sensor signals",left,18);text(task===2?"Patient clusters":"Compact embeddings",right,18);
       for(let i=0;i<5;i++)trace(left,33+i*(H-40)/5,span,6,i%3,task===2 && q<.75?"#A1A7B3":COLORS[i%3],(t,k)=>task===2 ? (.35+.18*Math.sin(t*9+i))*Math.sin(t*(48+k*24)+i)+.22*Math.sin(t*(95+k*15)+i)+.16*noise(t,i)+.15*Math.sin(t*13+i) : wave(t,k)+.12*noise(t,i),.8);
