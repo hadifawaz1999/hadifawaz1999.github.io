@@ -212,30 +212,6 @@ $(document).ready(function () {
 	});
 });
 
-// Function to load teaching from json
-$(document).ready(function () {
-	$.getJSON("jsons/teaching.json", function (data) {
-		// institutions
-		for (var i = 0; i < data.institutions.length; i++) {
-			school_string = data.institutions[i].school;
-			if (data.institutions[i].link != '') {
-				school_string = '<a href="' + data.institutions[i].link + '" target="blank_">' + school_string + '</a>';
-			}
-			if (data.institutions[i].info != '') {
-				school_string = school_string + ' (' + data.institutions[i].info + ')';
-			}
-			$("#institutions").append('<li><B>' + data.institutions[i].date + ':</B> ' + school_string + ', ' + data.institutions[i].department + '.</li>');
-		}
-
-		// courses
-		for (var i = 0; i < data.courses.length; i++) {
-			index_list = (i % 3) + 1;
-			list_id = '#courses' + index_list;
-			$(list_id).append('<li>' + data.courses[i] + '</li>');
-		}
-	});
-});
-
 // Function to load presentations from json
 $(document).ready(function () {
 	$.getJSON("jsons/presentations.json", function (data) {

@@ -1,0 +1,77 @@
+{
+  "courses": [
+    {
+      "title": "Algorithm and Data Structures",
+      "level": "ENSISA · 1st year",
+      "url": "https://hadifawaz1999.github.io/Algo-SD--1A-Info/",
+      "description": "Sorting, searching, graph algorithms, algorithm design and complexity.",
+      "icon": "algorithm"
+    },
+    {
+      "title": "Artificial Intelligence – Reinforcement Learning",
+      "level": "ENSISA · 2nd year",
+      "url": "https://hadifawaz1999.github.io/Artificial-Intelligence-Reinforcement-Learning--2A-Info/",
+      "description": "Search, knowledge representation, reasoning, planning and reinforcement learning.",
+      "icon": "brain"
+    },
+    {
+      "title": "Advanced Deep Learning",
+      "level": "ENSISA · 3rd year",
+      "url": "https://hadifawaz1999.github.io/Advanced-Deep-Learning--3A-Info/",
+      "description": "Representation learning, generative models, foundation models and large language models.",
+      "icon": "network"
+    },
+    {
+      "title": "Open Source Development",
+      "level": "ENSISA · 3rd year",
+      "url": "https://hadifawaz1999.github.io/Open-Source-Development--3A-Info/",
+      "description": "Git, open-source collaboration and project management.",
+      "icon": "code"
+    },
+    {
+      "title": "Statistical and Machine Learning",
+      "level": "FST · Master 2 · IM / IMDS / MIAGE",
+      "url": "https://hadifawaz1999.github.io/Statistical-and-Machine-Learning-course---M2-IM-IMDS-MIAGE/",
+      "description": "Learning theory, PAC and APAC learnability, regression and support vector machines.",
+      "icon": "chart"
+    }
+  ],
+  "apps": [
+    {
+      "title": "ImageSpace",
+      "description": "Image embeddings, nearest neighbours and clustering.",
+      "url": "https://image-space.aif-apps.fr",
+      "icon": "network"
+    },
+    {
+      "title": "Connect Four",
+      "description": "Adversarial search and game-tree exploration.",
+      "url": "https://connect4.aif-apps.fr",
+      "icon": "algorithm"
+    },
+    {
+      "title": "TrafficRL",
+      "description": "Reinforcement learning for traffic light control.",
+      "url": "https://trafficrl.aif-apps.fr",
+      "icon": "chart"
+    },
+    {
+      "title": "RAG Visual Lab",
+      "description": "Explore document retrieval and language model generation.",
+      "url": "https://chatbot.aif-apps.fr",
+      "icon": "brain"
+    }
+  ],
+  "institutions": [
+    {
+      "name": "École Nationale Supérieure d’Ingénieurs Sud-Alsace (ENSISA)",
+      "url": "https://www.ensisa.uha.fr/",
+      "description": "Computer Science and Networking · Engineering years 1, 2 and 3"
+    },
+    {
+      "name": "Faculté des Sciences et Technologies (FST)",
+      "url": "https://www.fst.uha.fr/",
+      "description": "Master 2 · IM, IMDS and MIAGE"
+    }
+  ]
+}
