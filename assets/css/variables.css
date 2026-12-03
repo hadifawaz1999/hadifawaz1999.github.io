@@ -1,0 +1,8 @@
+:root {
+ color-scheme: dark;
+ --color-bg:#191B20; --color-surface:#22252C; --color-border:#343943;
+ --color-text:#E5E7EB; --color-muted:#A1A7B3;
+ --color-highlight:#A8C7FA; --color-link:#B8B0E8; --color-link-hover:#DDD6FE;
+ --font-body:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ --font-heading:Georgia,serif;
+}
