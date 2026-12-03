@@ -139,7 +139,7 @@ function record(e) {
   }
   const details = element("details"),
     summary = element("summary", "BibTeX"),
-    pre = element("pre", window.bibtexParse.toBibtex([e], false)),
+    pre = element("pre", window.bibtexParse.toBibtex([{ ...e, entryTags: Object.fromEntries(Object.entries(t).filter(([key]) => !['slides', 'image_source', 'webpage'].includes(key.toLowerCase()))) }], false)),
     copy = element("button", "Copy BibTeX");
   summary.prepend(icon("bibtex"));
   copy.prepend(icon("copy"));
