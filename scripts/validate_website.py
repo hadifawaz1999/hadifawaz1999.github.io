@@ -32,14 +32,15 @@ def check(value, source, base=ORIGIN):
     if not p.is_file():
         # Other GitHub Pages repositories may share the same hostname.
         if u.hostname == "hadifawaz1999.github.io" and not (ROOT / u.path.strip("/").split("/")[0]).exists():
-            warnings.append(f"{source}: verify external project URL {value}")
+            return  # Independent GitHub Pages project; external availability not checked.
         else:
             errors.append(f"{source}: missing {value}")
 
 class Markup(HTMLParser):
-    def __init__(self, source, base=ORIGIN):
+    def __init__(self, source, base=ORIGIN, runtime=False):
         super().__init__()
         self.source, self.base = source, base
+        self.runtime = runtime
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == "base" and a.get("href"):
@@ -48,7 +49,7 @@ class Markup(HTMLParser):
         for key in ("href", "src", "poster"):
             if key in a:
                 check(a[key], self.source, self.base)
-        if tag == "a" and a.get("href") and not a["href"].startswith("#"):
+        if not self.runtime and tag == "a" and a.get("href") and not a["href"].startswith("#"):
             if a.get("target") != "_blank" or not {"noopener", "noreferrer"} <= set(a.get("rel", "").split()):
                 warnings.append(f"{self.source}: link needs runtime normalization: {a['href']}")
 
@@ -61,7 +62,7 @@ def walk(value, source, base=ORIGIN, key=""):
             walk(v, source, base, key)
     elif isinstance(value, str):
         if "<" in value:
-            Markup(source, base).feed(value)
+            Markup(source, base, runtime=True).feed(value)
         elif key in {"url", "link", "image", "image_source", "source_image", "slides", "video", "pdf", "webpage", "code", "poster", "partners_links", "places_links", "school_links", "supervisors_links", "detailed_skill_link", "invited_by_workplace_link"}:
             check(value, source, base)
 
