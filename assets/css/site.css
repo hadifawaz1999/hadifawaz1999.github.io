@@ -1,4 +1,4 @@
-@import url("https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css");
-@import url("./variables.css?v=9");
-@import url("./layout.css?v=9");
-@import url("./components.css?v=9");
+@import url("../../css/academicons.min.css?v=10");
+@import url("./variables.css?v=10");
+@import url("./layout.css?v=10");
+@import url("./components.css?v=10");
