@@ -29,7 +29,6 @@ export function renderShell() {
   initTimeSeries();
   const footer = document.querySelector("#site-footer");
   footer.append(
-    "Ali Ismail-Fawaz · Université de Haute-Alsace · ",
-    link("Previous website", "legacy.html"),
+    "Ali Ismail-Fawaz · Université de Haute-Alsace",
   );
 }
