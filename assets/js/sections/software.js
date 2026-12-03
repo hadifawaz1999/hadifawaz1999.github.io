@@ -16,6 +16,9 @@ export async function renderOpenSource(){
     body.append(rich(element('p'),p.description),tags(p.tags),links(p.repository,p.documentation));
     feature.append(body);
     section.append(feature);
+    const details=element('div',null,'software-contribution-details');
+    details.id='contributions-'+p.id;
+    details.hidden=true;
     for(const [key,title] of [['maintainer','Module maintenance'],['mentor','Google Summer of Code mentoring'],['tutorial','Tutorials and demonstrations']]){
       if(!p[key]?.length)continue;
       const group=element('div',null,'software-subgroup');
@@ -41,7 +44,20 @@ export async function renderOpenSource(){
         }
         group.append(list);
       }
-      section.append(group);
+      details.append(group);
+    }
+    if(details.childElementCount){
+      const toggle=element('button','View community contributions','software-contribution-toggle');
+      toggle.type='button';
+      toggle.setAttribute('aria-expanded','false');
+      toggle.setAttribute('aria-controls',details.id);
+      toggle.addEventListener('click',()=>{
+        details.hidden=!details.hidden;
+        toggle.setAttribute('aria-expanded',String(!details.hidden));
+        toggle.textContent=details.hidden?'View community contributions':'Hide community contributions';
+      });
+      body.append(toggle);
+      section.append(details);
     }
     root.append(section);
   }

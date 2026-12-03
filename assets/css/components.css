@@ -698,3 +698,5 @@ body:has(.image-lightbox[open]) {
 .software-open-project{margin:20px 0 26px}.software-open-project .software-subgroup h4{color:#A8C7FA;font-size:17px;margin:16px 0 10px}
 
 .software-feature-with-image{display:flex;align-items:center;gap:20px}.software-feature .software-body{flex:1;min-width:0}.software-feature-with-image h3{font-size:21px}@media(max-width:760px){.software-feature-with-image{flex-direction:column;align-items:stretch}.software-feature-with-image .publication-thumbnail{align-self:center}}
+
+.software-contribution-toggle{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #515866;border-radius:6px;background:transparent;color:#a8c7fa;font:inherit;font-size:13px;font-weight:600;cursor:pointer}.software-contribution-toggle::after{content:'+';font-size:17px;line-height:1}.software-contribution-toggle[aria-expanded=true]::after{content:'−'}.software-contribution-toggle:hover{background:#343943;border-color:#a8c7fa}.software-contribution-toggle:focus-visible{outline:2px solid #a8c7fa;outline-offset:3px}.software-contribution-details[hidden]{display:none}
