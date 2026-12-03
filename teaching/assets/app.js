@@ -3,13 +3,13 @@
     config: {},
     types: {},
     units: [],
-    stats: {}
+    stats: {},
   };
 
   const { config, types, units, stats } = data;
   let activeFilter = "ALL";
 
-  const $ = selector => document.querySelector(selector);
+  const $ = (selector) => document.querySelector(selector);
 
   const setText = (selector, value) => {
     const element = $(selector);
@@ -22,26 +22,35 @@
   const escapeHtml = (value = "") =>
     String(value).replace(
       /[&<>"']/g,
-      character => ({
-        "&": "&amp;",
-        "<": "&lt;",
-        ">": "&gt;",
-        '"': "&quot;",
-        "'": "&#039;"
-      })[character]
+      (character) =>
+        ({
+          "&": "&amp;",
+          "<": "&lt;",
+          ">": "&gt;",
+          '"': "&quot;",
+          "'": "&#039;",
+        })[character],
     );
 
-  document.title =
-    `${config.title || "Course"} — Course Material`;
+  document.title = `${config.title || "Course"} — Course Material`;
 
   setText("#brand-title", config.title || "My Courses");
   setText("#course-title", config.title || "My Courses");
   setText("#course-subtitle", config.subtitle || "");
   setText("#course-author", config.author || "Ali El Hadi ISMAIL FAWAZ");
   setText("#footer-author", config.author || "Ali El Hadi ISMAIL FAWAZ");
-  setText("#course-description", config.description || "List of my courses and their materials.");
-  setText("#course-audience", config.audience || "Students at the Université de Haut-Alsace");
-  setText("#course-institution", config.institution || "Université de Haut-Alsace");
+  setText(
+    "#course-description",
+    config.description || "List of my courses and their materials.",
+  );
+  setText(
+    "#course-audience",
+    config.audience || "Students at the Université de Haut-Alsace",
+  );
+  setText(
+    "#course-institution",
+    config.institution || "Université de Haut-Alsace",
+  );
   setText("#footer-copy", config.footer || "");
   setText("#year", new Date().getFullYear());
 
@@ -60,36 +69,31 @@
   }
 
   const selectedTheme =
-    localStorage.getItem("course-theme")
-    || config.defaultTheme
-    || "dark";
+    localStorage.getItem("course-theme") || config.defaultTheme || "dark";
 
   document.documentElement.dataset.theme = selectedTheme;
 
   $("#theme-toggle")?.addEventListener("click", () => {
     const nextTheme =
-      document.documentElement.dataset.theme === "dark"
-        ? "light"
-        : "dark";
+      document.documentElement.dataset.theme === "dark" ? "light" : "dark";
 
     document.documentElement.dataset.theme = nextTheme;
     localStorage.setItem("course-theme", nextTheme);
   });
 
-  const presentTypes =
-    [...new Set(units.map(unit => unit.type))];
+  const presentTypes = [...new Set(units.map((unit) => unit.type))];
 
   const filterOptions = [
     {
       key: "ALL",
-      label: `All ${units.length}`
+      label: `All ${units.length}`,
     },
-    ...presentTypes.map(key => ({
+    ...presentTypes.map((key) => ({
       key,
       label:
-        `${types[key]?.label || key} `
-        + units.filter(unit => unit.type === key).length
-    }))
+        `${types[key]?.label || key} ` +
+        units.filter((unit) => unit.type === key).length,
+    })),
   ];
 
   const filters = $("#filters");
@@ -97,8 +101,7 @@
   filterOptions.forEach(({ key, label }) => {
     const button = document.createElement("button");
 
-    button.className =
-      `filter-button${key === "ALL" ? " active" : ""}`;
+    button.className = `filter-button${key === "ALL" ? " active" : ""}`;
 
     button.type = "button";
     button.dataset.filter = key;
@@ -107,14 +110,9 @@
     button.addEventListener("click", () => {
       activeFilter = key;
 
-      document
-        .querySelectorAll(".filter-button")
-        .forEach(item => {
-          item.classList.toggle(
-            "active",
-            item.dataset.filter === key
-          );
-        });
+      document.querySelectorAll(".filter-button").forEach((item) => {
+        item.classList.toggle("active", item.dataset.filter === key);
+      });
 
       render();
     });
@@ -126,22 +124,19 @@
     const visibleTopics = topics.slice(0, 4);
     const remaining = topics.length - visibleTopics.length;
 
-    const tags = visibleTopics.map(topic => (
-      `<span class="tag">${escapeHtml(topic)}</span>`
-    ));
+    const tags = visibleTopics.map(
+      (topic) => `<span class="tag">${escapeHtml(topic)}</span>`,
+    );
 
     if (remaining > 0) {
-      tags.push(
-        `<span class="tag tag-more">+${remaining}</span>`
-      );
+      tags.push(`<span class="tag tag-more">+${remaining}</span>`);
     }
 
     return tags.join("");
   }
 
   function card(unit) {
-    const typeLabel =
-      types[unit.type]?.singular || unit.type;
+    const typeLabel = types[unit.type]?.singular || unit.type;
 
     const subtitle = unit.subtitle
       ? `<p class="card-subtitle">${escapeHtml(unit.subtitle)}</p>`
@@ -195,41 +190,31 @@
   }
 
   function render() {
-    const query =
-      $("#search")?.value.trim().toLowerCase() || "";
+    const query = $("#search")?.value.trim().toLowerCase() || "";
 
-    const filteredUnits = units.filter(unit => {
-      const matchesType =
-        activeFilter === "ALL"
-        || unit.type === activeFilter;
+    const filteredUnits = units.filter((unit) => {
+      const matchesType = activeFilter === "ALL" || unit.type === activeFilter;
 
       const searchableText = [
         unit.title,
         unit.subtitle,
         unit.description,
         unit.type,
-        ...(unit.topics || [])
+        ...(unit.topics || []),
       ]
         .join(" ")
         .toLowerCase();
 
-      return (
-        matchesType
-        && (!query || searchableText.includes(query))
-      );
+      return matchesType && (!query || searchableText.includes(query));
     });
 
     const grid = $("#course-grid");
 
     if (grid) {
-      grid.innerHTML =
-        filteredUnits.map(card).join("");
+      grid.innerHTML = filteredUnits.map(card).join("");
     }
 
-    $("#empty-state")?.classList.toggle(
-      "hidden",
-      filteredUnits.length > 0
-    );
+    $("#empty-state")?.classList.toggle("hidden", filteredUnits.length > 0);
   }
 
   $("#search")?.addEventListener("input", render);
