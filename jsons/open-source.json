@@ -62,7 +62,9 @@
           "content": "Myself (<a href=\"images/events/aeon_tutorial_kdd2024/me_presenting.jpeg\">Photo</a>), the rest of aeon's core developers, and Germain Forestier (<a href=\"images/events/aeon_tutorial_kdd2024/me_and_germain.jpeg\">Photo</a>) presented a <a href=\"https://aeon-tutorials.github.io/KDD-2024/\">tutorial on time series classification and extrinsic regression</a> at the <a href=\"https://kdd2024.kdd.org/\">SIG-KDD 2024</a> conference. I presented the section of dictionary based methods for time series classification.<br>For more information check out the <a href=\"https://www.researchgate.net/profile/Matthew-Middlehurst/publication/383420971_A_Hands-on_Introduction_to_Time_Series_Classification_and_Regression/links/66d09b02bd201736675f98cf/A-Hands-on-Introduction-to-Time-Series-Classification-and-Regression.pdf\">associated paper</a>.",
           "source_image": "images/events/aeon_tutorial_kdd2024/group_photo.jpeg"
         }
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/aeon-toolkit/aeon/main/docs/images/logo/aeon-logo-blue-2-transparent.png",
+      "image_alt": "aeon toolkit logo"
     },
     {
       "id": "docker-tutorial",
@@ -95,7 +97,9 @@
         "Python",
         "CNN",
         "Time Series"
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/filter1D_visualization/main/imgs/example_image.png",
+      "image_alt": "Visualization of 1D convolutional filters"
     },
     {
       "id": "DeepRehabPile",
@@ -107,7 +111,9 @@
         "Python",
         "Human Motion",
         "Rehabilitation"
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/DeepRehabPile/main/static/num-params-plot.png",
+      "image_alt": "DeepRehabPile model parameter comparison"
     },
     {
       "id": "Augmenting-TSC-Elastic-Averaging",
@@ -118,7 +124,9 @@
         "Python",
         "Data Augmentation",
         "DTW"
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/Augmenting-TSC-Elastic-Averaging/main/imgs/ecg200-dba.png",
+      "image_alt": "Elastic barycenter averaging on ECG200"
     },
     {
       "id": "Multi_Comparison_Matrix",
@@ -129,7 +137,9 @@
         "Python",
         "Benchmarking",
         "Evaluation"
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/Multi_Comparison_Matrix/main/heatmap.png",
+      "image_alt": "Multi comparison matrix heatmap"
     },
     {
       "id": "Elastic_Warping_Vis",
@@ -140,7 +150,9 @@
         "Python",
         "DTW",
         "Visualization"
-      ]
+      ],
+      "image_source": "https://raw.githubusercontent.com/MSD-IRIMAS/Elastic_Warping_Vis/main/exps/dtw-vis/ECGFiveDays/dtw.gif",
+      "image_alt": "Animated dynamic time warping on ECGFiveDays"
     },
     {
       "id": "dnn-4-of",
