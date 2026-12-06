@@ -1,110 +1,109 @@
 {
-	"current":[
-		{
-			"name": "TERMINUS",
-			"link": "#",
-			"date": "2026-",
-			"topic": "Domain Foundation Models For Time Series Classification",
-			"partners": ["Germain Forestier", "Maxime Devanne", "Cyril Meyer", "Jonathan Weber"],
-			"partners_links": ["https://germain-forestier.info/", "https://maxime-devanne.com/", "https://cyrilmeyer.eu/", "https://www.jonathan-weber.eu/"],
-			"role": "Partner/Member",
-			"fundings": "ANR PRME"
-		},
-		{
-			"name": "ELAN",
-			"link": "https://anr.fr/ProjetIA-17-NCUN-0014",
-			"date": "2018-",
-			"topic": "Eveil à la Liberté et à l'Autonomie dans un monde Numérique",
-			"partners": "",
-			"partners_links": "",
-			"role": "Partner/Member",
-			"fundings": "ANR - France 2030"
-		},
-		{
-			"name": "P16",
-			"link": "https://p16.inria.fr/fr/software/",
-			"date": "2024-",
-			"topic": "Communs numérique pour une IA souvraine",
-			"partners": ["INRIA","Probabl","MAPIE","Corese","Skrub","Scikit-learn","tslearn","aeon"],
-			"partners_links": ["https://www.inria.fr/fr","https://probabl.ai/about", "https://mapie.readthedocs.io/en/stable/","https://project.inria.fr/corese/","https://skrub-data.org/stable/","https://scikit-learn.org/stable/","https://tslearn.readthedocs.io/en/stable/","https://www.aeon-toolkit.org/en/stable/"],
-			"role": "Partner/Member",
-			"fundings": "INRIA - France 2030"
-		},
-		{
-			"name": "M2-BDA",
-			"link": "https://anr.fr/Projet-ANR-24-CE23-1130",
-			"date": "2024-",
-			"topic": "Multi-Modal Big Data Analytics: knowledge distillation and deep learning for actionable insights",
-			"partners": ["LIVE", "ITES", "LIPADE","DATA TERRA"],
-			"partners_links": ["https://live.unistra.fr/", "https://ites.unistra.fr/", "https://lipade.mi.parisdescartes.fr/?lang=fr","https://www.data-terra.org/"],
-			"role": "Member",
-			"fundings": "ANR"
-		},
-		{
-			"name": "DELEGATION",
-			"link": "https://maxime-devanne.com/delegation/",
-			"date": "2022-",
-			"topic": "Deep learning for generating human motion",
-			"partners": ["MICC", "CHRU of Brest", "CRM"],
-			"partners_links": ["https://www.micc.unifi.it/people/stefano-berretti/", "https://www.chu-brest.fr/fr", "https://www.arfp.asso.fr"],
-			"role": "Member",
-			"fundings": "ANR (JCJC instrument)"
-		}
-	],
-	"past":[
-		{
-			"name": "DeepRehab",
-			"link": "",
-			"date": "2020-2021",
-			"topic": "Deep learning for rehabilitation motion assessment",
-			"partners": ["IRIMAS"],
-			"partners_links": ["https://www.irimas.uha.fr/"],
-			"role": "Coordinator",
-			"fundings": "Université Haute-Alsace"
-		},
-		{
-			"name": "AMUSAAL",
-			"link": "",
-			"date": "2018-19",
-			"topic": "Activity recognition in ambient assisted living",
-			"partners": ["IMT Atlantique"],
-			"partners_links": ["https://departements.telecom-bretagne.eu/info/recherche/ihsev/"],
-			"role": "Member",
-			"fundings": "Région Bretagne (SAD)"
-		},
-		{
-			"name": "KERAAL",
-			"link": "http://keraal.enstb.org/",
-			"date": "2016-19",
-			"topic": "Robot coach for assisted rehabilitation",
-			"partners": ["IMT Atlantique"],
-			"partners_links": ["https://departements.telecom-bretagne.eu/info/recherche/ihsev/"],
-			"role": "Member",
-			"fundings": "ECHORD++, FP7"
-		},
-		{
-			"name": "MAGNUM",
-			"link": "",
-			"date": "2015",
-			"topic": "Analysis of consumer behavior in stores",
-			"employer": "Université de Lille",
-			"employer-link": "http://www.cristal.univ-lille.fr/??rubrique29&eid=33",
-			"partners": ["Université de Lille"],
-			"partners_links": ["http://www.cristal.univ-lille.fr/??rubrique29&eid=33"],
-			"role": "Member",
-			"fundings": "FUI"
-		},
-		{
-			"name": "MSI",
-			"link": "",
-			"date": "2015",
-			"topic": "Modeling of social intentions",
-			"partners": ["Université de Lille", "SCALab"],
-			"partners_links": ["http://www.cristal.univ-lille.fr/??rubrique29&eid=33", "https://www.scalab.cnrs.fr/index.php/fr/"],
-			"role": "Member",
-			"fundings": "CNRS"
-		}
-	]
+  "current": [
+	{
+		"name": "S2ST",
+		"link": "#",
+		"date": "2026-",
+		"topic": "Series-to-Series Transformation",
+		"partners": [
+			"Maxime Devanne",
+			"Germain Forestier"
+		],
+		"partners_links": [
+			"https://maxime-devanne.com/",
+			"https://germain-forestier.info/"
+		],
+		"role": "PI",
+		"fundings": "IRIMAS - Université Haute-Alsace"
+	},
+    {
+      "name": "TERMINUS",
+      "link": "https://msd-irimas.github.io/projects/terminus/",
+      "date": "2026-",
+      "topic": "Domain Foundation Models For Time Series Classification",
+      "partners": [
+        "Germain Forestier",
+        "Maxime Devanne",
+        "Cyril Meyer",
+        "Jonathan Weber"
+      ],
+      "partners_links": [
+        "https://germain-forestier.info/",
+        "https://maxime-devanne.com/",
+        "https://cyrilmeyer.eu/",
+        "https://www.jonathan-weber.eu/"
+      ],
+      "role": "Partner/Member",
+      "fundings": "ANR PRME"
+    },
+    {
+      "name": "ELAN",
+      "link": "https://anr.fr/ProjetIA-17-NCUN-0014",
+      "date": "2018-",
+      "topic": "Eveil à la Liberté et à l'Autonomie dans un monde Numérique",
+      "partners": "",
+      "partners_links": "",
+      "role": "Partner/Member",
+      "fundings": "ANR - France 2030"
+    },
+    {
+      "name": "P16",
+      "link": "https://p16.inria.fr/fr/software/",
+      "date": "2024-",
+      "topic": "Communs numérique pour une IA souvraine",
+      "partners": [
+        "INRIA",
+        "Probabl",
+        "MAPIE",
+        "Corese",
+        "Skrub",
+        "Scikit-learn",
+        "tslearn",
+        "aeon"
+      ],
+      "partners_links": [
+        "https://www.inria.fr/fr",
+        "https://probabl.ai/about",
+        "https://mapie.readthedocs.io/en/stable/",
+        "https://project.inria.fr/corese/",
+        "https://skrub-data.org/stable/",
+        "https://scikit-learn.org/stable/",
+        "https://tslearn.readthedocs.io/en/stable/",
+        "https://www.aeon-toolkit.org/en/stable/"
+      ],
+      "role": "Partner/Member",
+      "fundings": "INRIA - France 2030"
+    },
+    {
+      "name": "M2-BDA",
+      "link": "https://anr.fr/Projet-ANR-24-CE23-1130",
+      "date": "2024-",
+      "topic": "Multi-Modal Big Data Analytics: knowledge distillation and deep learning for actionable insights",
+      "partners": ["LIVE", "ITES", "LIPADE", "DATA TERRA"],
+      "partners_links": [
+        "https://live.unistra.fr/",
+        "https://ites.unistra.fr/",
+        "https://lipade.mi.parisdescartes.fr/?lang=fr",
+        "https://www.data-terra.org/"
+      ],
+      "role": "Member",
+      "fundings": "ANR"
+    }
+  ],
+  "past": [
+    {
+      "name": "DELEGATION",
+      "link": "https://maxime-devanne.com/delegation/",
+      "date": "2022-",
+      "topic": "Deep learning for generating human motion",
+      "partners": ["MICC", "CHRU of Brest", "CRM"],
+      "partners_links": [
+        "https://www.micc.unifi.it/people/stefano-berretti/",
+        "https://www.chu-brest.fr/fr",
+        "https://www.arfp.asso.fr"
+      ],
+      "role": "Member",
+      "fundings": "ANR (JCJC instrument)"
+    }
+  ]
 }
-
-

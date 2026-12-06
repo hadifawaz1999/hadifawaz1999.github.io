@@ -1,127 +1,150 @@
 {
-	"phd":[
-		{
-			"name": "Elias Mouaheb",
-			"link": "https://www.linkedin.com/in/elias-mouaheb-398075254/",
-			"date": "2026-",
-			"position" : "PhD student",
-			"topic": "Contextualized evaluation and frugality of Large Language Models",
-			"project": "NCU-ELAN",
-			"partners": ["Germain Forestier", "Christophe Cudel", "Jonathan Weber"],
-			"partners_links": ["https://germain-forestier.info", "https://fr.linkedin.com/in/christophe-cudel-a9470415", "https://www.jonathan-weber.eu/"]
-		},
-		{
-			"name": "Victor Thiebaut",
-			"link": "https://www.linkedin.com/in/victor-thiebaut-0a0551261/",
-			"date": "2025-",
-			"position" : "PhD student",
-			"topic": "Development of Efficient Deep Learning Methods for Multi-Modal and Multi-Scale Earth Observation Data",
-			"project": "M2-BDA",
-			"partners": ["Germain Forestier", "Cyril Meyer", "Romain Wegner", "Anne Puissant"],
-			"partners_links": ["https://germain-forestier.info", "https://cyrilmeyer.eu/", "https://romainwenger.fr/", "https://live.unistra.fr/live/annuaire/puissant-anne"]
-		}
-	],
-	"graduated":[
-	],
-	"postdoc":[
-		
-	],
-	"engineers":[
-		{
-			"name": "Yoan Lespessailles",
-			"link": "https://www.linkedin.com/in/yoan-l/",
-			"date": "2026",
-			"position" : "Engineer",
-			"topic": "Developing an application for data annotation",
-			"project": "",
-			"partners": ["Cyril Meyer"],
-			"partners_links": ["https://cyrilmeyer.eu/"]
-		},
-		{
-			"name": "Maxime Gangneux",
-			"link": "https://www.linkedin.com/in/maxime-gangneux-8a334b328/",
-			"date": "2025-",
-			"position" : "Engineer",
-			"topic": "Development of the UHA <a href=\"https://www.goelan.uha.fr/\">GOELAN</a> chat-bot",
-			"project": "NCU-ELAN",
-			"partners": ["Elias Mouaheb", "Christophe Cudel"],
-			"partners_links": ["https://www.linkedin.com/in/elias-mouaheb-398075254/", "https://fr.linkedin.com/in/christophe-cudel-a9470415"]
-		},
-		{
-			"name": "Julien Muller",
-			"link": "https://www.linkedin.com/in/julien-muller-a03897346/",
-			"date": "2025-",
-			"position" : "Engineer",
-			"topic": "Development of the UHA <a href=\"https://www.goelan.uha.fr/\">GOELAN</a> chat-bot",
-			"project": "NCU-ELAN",
-			"partners": ["Elias Mouaheb", "Christophe Cudel"],
-			"partners_links": ["https://www.linkedin.com/in/elias-mouaheb-398075254/", "https://fr.linkedin.com/in/christophe-cudel-a9470415"]
-		}
-	],
-	"master":[
-		{
-			"name": "Chaymae Dihaji",
-			"link": "https://www.linkedin.com/in/chaymae-dihaji/",
-			"date": "2026",
-			"position" : "Master student",
-			"topic": "Textual annotation of skeleton-based rehabilitation sequences",
-			"project": "DELEGATION",
-			"partners": ["Germain Forestier", "Maxime Devanne", "Jonathan Weber"],
-			"partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://www.jonathan-weber.eu/"]
-		},
-		{
-			"name": "Pauline Blavy",
-			"link": "https://www.linkedin.com/in/pauline-blavy/",
-			"date": "2026",
-			"position" : "Master student",
-			"topic": "Domain Foundation Models for Time Series Classification",
-			"project": "TERMINUS",
-			"partners": ["Germain Forestier", "Maxime Devanne", "Cyril Meyer"],
-			"partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://cyrilmeyer.eu/"]
-		}
-	],
-	"past_master":[
-		{
-			"name": "Victor Thiebaut",
-			"link": "https://www.linkedin.com/in/victor-thiebaut-0a0551261/",
-			"date": "2025",
-			"position" : "Master student",
-			"topic": "Development of Efficient Deep Learning Methods for Multi-Modal and Multi-Scale Earth Observation Data",
-			"project": "M2-BDA",
-			"partners": ["Germain Forestier", "Maxime Devanne", "Jonathan Weber"],
-			"partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://www.jonathan-weber.eu/"]
-		},
-		{
-			"name": "Oumaima Badi",
-			"link": "https://www.linkedin.com/in/oumaima-badi-837060237/",
-			"date": "2024",
-			"position" : "Master student",
-			"topic": "Deep Learning for time series classification",
-			"project": "MSD",
-			"partners": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
-			"partners_links": ["https://maxime-devanne.com/", "https://www.jonathan-weber.eu/", "https://germain-forestier.info/"]
-		},
-		{
-			"name": "Hadjar Aroua Ferrar",
-			"link": "https://github.com/iivvy",
-			"date": "2024",
-			"position" : "Master student",
-			"topic": "Deep Learning for skeleton based human motion generation",
-			"project": "DELEGATION",
-			"partners": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
-			"partners_links": ["https://maxime-devanne.com/", "https://www.jonathan-weber.eu/", "https://germain-forestier.info/"]
-		},
-		{
-			"name": "Abir Benaissa",
-			"link": "https://github.com/abirbenaissa",
-			"date": "2023",
-			"position" : "Master student",
-			"topic": "Deep Learning for skeleton based human motion generation",
-			"project": "DELEGATION",
-			"partners": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
-			"partners_links": ["https://maxime-devanne.com/", "https://www.jonathan-weber.eu/", "https://germain-forestier.info/"]
-		}
-	]
+    "phd": [{
+            "name": "Pauline Blavy",
+            "link": "https://www.linkedin.com/in/pauline-blavy/",
+            "date": "2026-",
+            "position": "PhD student",
+            "topic": "Domain Foundation Models for Time Series Classification",
+            "project": "TERMINUS",
+            "partners": ["Germain Forestier", "Maxime Devanne", "Cyril Meyer"],
+            "partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://cyrilmeyer.eu/"]
+        },
+        {
+            "name": "Elias Mouaheb",
+            "link": "https://www.linkedin.com/in/elias-mouaheb-398075254/",
+            "date": "2026-",
+            "position": "PhD student",
+            "topic": "Contextualized evaluation and frugality of Large Language Models",
+            "project": "NCU-ELAN",
+            "partners": ["Germain Forestier", "Christophe Cudel", "Jonathan Weber"],
+            "partners_links": ["https://germain-forestier.info", "https://fr.linkedin.com/in/christophe-cudel-a9470415", "https://www.jonathan-weber.eu/"]
+        },
+        {
+            "name": "Victor Thiebaut",
+            "link": "https://www.linkedin.com/in/victor-thiebaut-0a0551261/",
+            "date": "2025-",
+            "position": "PhD student",
+            "topic": "Development of Efficient Deep Learning Methods for Multi-Modal and Multi-Scale Earth Observation Data",
+            "project": "M2-BDA",
+            "partners": ["Germain Forestier", "Cyril Meyer", "Romain Wegner", "Anne Puissant"],
+            "partners_links": ["https://germain-forestier.info", "https://cyrilmeyer.eu/", "https://romainwenger.fr/", "https://live.unistra.fr/live/annuaire/puissant-anne"]
+        }
+    ],
+    "graduated": [],
+    "postdoc": [
+
+    ],
+    "engineers": [{
+            "name": "Melvyn Pirolley",
+            "link": "https://www.linkedin.com/in/melvyn-pirolley-861b881a8/",
+            "date": "2026-",
+            "position": "Engineer",
+            "topic": "Development of the <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> Python library for time series machine learning.",
+            "project": "P16",
+            "partners": ["Germain Forestier"],
+            "partners_links": ["https://germain-forestier.info/"]
+        },
+        {
+            "name": "Maxime Gangneux",
+            "link": "https://www.linkedin.com/in/maxime-gangneux-8a334b328/",
+            "date": "2025-",
+            "position": "Engineer",
+            "topic": "Development of the UHA <a href=\"https://www.goelan.uha.fr/\">GOELAN</a> chat-bot",
+            "project": "NCU-ELAN",
+            "partners": ["Elias Mouaheb", "Christophe Cudel"],
+            "partners_links": ["https://www.linkedin.com/in/elias-mouaheb-398075254/", "https://fr.linkedin.com/in/christophe-cudel-a9470415"]
+        },
+        {
+            "name": "Julien Muller",
+            "link": "https://www.linkedin.com/in/julien-muller-a03897346/",
+            "date": "2025-",
+            "position": "Engineer",
+            "topic": "Development of the UHA <a href=\"https://www.goelan.uha.fr/\">GOELAN</a> chat-bot",
+            "project": "NCU-ELAN",
+            "partners": ["Elias Mouaheb", "Christophe Cudel"],
+            "partners_links": ["https://www.linkedin.com/in/elias-mouaheb-398075254/", "https://fr.linkedin.com/in/christophe-cudel-a9470415"]
+        }
+    ],
+    "past_engineers": [{
+        "name": "Yoan Lespessailles",
+        "link": "https://www.linkedin.com/in/yoan-l/",
+        "date": "2026",
+        "position": "Engineer",
+        "topic": "Developing an application for data annotation",
+        "project": "",
+        "partners": ["Cyril Meyer"],
+        "partners_links": ["https://cyrilmeyer.eu/"]
+    }],
+    "master": [],
+    "past_master": [{
+            "name": "Rahaf Kobaissi",
+            "link": "https://www.linkedin.com/in/rahaf-kobaissi/",
+            "date": "2026",
+            "position": "Master student",
+            "topic": "Machine Learning for Series-to-Series Transformation",
+            "project": "S2ST",
+            "partners": ["Maxime Devanne", "Germain Forestier"],
+            "partners_links": ["https://maxime-devanne.com/", "https://germain-forestier.info/"]
+        },
+        {
+            "name": "Chaymae Dihaji",
+            "link": "https://www.linkedin.com/in/chaymae-dihaji/",
+            "date": "2026",
+            "position": "Master student",
+            "topic": "Textual annotation of skeleton-based rehabilitation sequences",
+            "project": "DELEGATION",
+            "partners": ["Germain Forestier", "Maxime Devanne", "Jonathan Weber"],
+            "partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://www.jonathan-weber.eu/"]
+        },
+        {
+            "name": "Pauline Blavy",
+            "link": "https://www.linkedin.com/in/pauline-blavy/",
+            "date": "2026",
+            "position": "Master student",
+            "topic": "Domain Foundation Models for Time Series Classification",
+            "project": "TERMINUS",
+            "partners": ["Germain Forestier", "Maxime Devanne", "Cyril Meyer"],
+            "partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://cyrilmeyer.eu/"]
+        },
+        {
+            "name": "Victor Thiebaut",
+            "link": "https://www.linkedin.com/in/victor-thiebaut-0a0551261/",
+            "date": "2025",
+            "position": "Master student",
+            "topic": "Development of Efficient Deep Learning Methods for Multi-Modal and Multi-Scale Earth Observation Data",
+            "project": "M2-BDA",
+            "partners": ["Germain Forestier", "Maxime Devanne", "Jonathan Weber"],
+            "partners_links": ["https://germain-forestier.info", "https://maxime-devanne.com/", "https://www.jonathan-weber.eu/"]
+        },
+        {
+            "name": "Oumaima Badi",
+            "link": "https://www.linkedin.com/in/oumaima-badi-837060237/",
+            "date": "2024",
+            "position": "Master student",
+            "topic": "Deep Learning for time series classification",
+            "project": "MSD",
+            "partners": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
+            "partners_links": ["https://maxime-devanne.com/", "https://www.jonathan-weber.eu/", "https://germain-forestier.info/"]
+        },
+        {
+            "name": "Hadjar Aroua Ferrar",
+            "link": "https://github.com/iivvy",
+            "date": "2024",
+            "position": "Master student",
+            "topic": "Deep Learning for skeleton based human motion generation",
+            "project": "DELEGATION",
+            "partners": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
+            "partners_links": ["https://maxime-devanne.com/", "https://www.jonathan-weber.eu/", "https://germain-forestier.info/"]
+        },
+        {
+            "name": "Abir Benaissa",
+            "link": "https://github.com/abirbenaissa",
+            "date": "2023",
+            "position": "Master student",
+            "topic": "Deep Learning for skeleton based human motion generation",
+            "project": "DELEGATION",
+            "partners": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
+            "partners_links": ["https://maxime-devanne.com/", "https://www.jonathan-weber.eu/", "https://germain-forestier.info/"]
+        }
+    ]
 }
-
-

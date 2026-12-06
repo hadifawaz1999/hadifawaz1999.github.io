@@ -1,294 +1,320 @@
 {
-	"news":[
-		{
-			"date": "2026-06",
-			"content": "I won the 2025 best PhD thesis award at the <a href=\"https://www.uha.fr/en/index.html\">Université de Haute-Alsace</a> ! My thesis titled \"Deep Learning for Time Series Analysis with Application on Human Motion\" was defended in January 2025 and is now available on <a href=\"https://theses.hal.science/tel-05164981/document\">arxiv</a>."
-		},
-		{
-			"date": "2026-06",
-			"content": "In Saint-Etienne to give a keynote at the <a href=\"https://www.univ-st-etienne.fr/fr/modmad/agenda-actualites/actualites-2025-2026/time-series-analysis-and-deep-learning.html\">Time series analysis and deep learning</a> workshop organized at <a href=\"https://www.univ-st-etienne.fr/fr/icj.html\">Institut Camille Jordan et le ModMad</a> ! The talk is titled \"Deep Learning for Time Series Analysis with Application on Human Motion\" and the slides are available <a href=\"talks/2026/06-St-Etienne-DLTS/DL4TSC_TSER_Rehab.pdf\">here</a>."
-		},
-		{
-			"date": "2026-05",
-			"content": "<a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> presenting our paper at <a href=\"https://fg2026.ieee-biometrics.org/\">IEEE FG 2026</a> for a <a href=\"https://msd-irimas.github.io/pages/DeepRehabPile/\">new benchmark on skeleton-based rehabilitation assessment !</a>"
-		},
-		{
-			"date": "2026-05",
-			"content": "One paper on Satelite Images Time Series accepted at the national French conference <a href=\"https://caprfiap2026.sciencesconf.org/\">RFIAP 2026</a>"
-		},
-		{
-			"date": "2026-04",
-			"content": "A new benchmark archive for Multivariate Time Series Classification called <a href=\"https://arxiv.org/pdf/2603.20352\">MULTIVERSE</a> !"
-		},
-		{
-			"date": "2026-04",
-			"content": "<a href=\"https://www.linkedin.com/in/yoan-l/\">Yoan Lespessailles</a> joined our team for an internship developing a data annotation tool. Welcome !"
-		},
-		{
-			"date": "2026-04",
-			"content": "One conference paper accepted at <a href=\"\">FG 2026</a> on benchmarking deep learning models for rehabilitation assessment"
-		},
-		{
-			"date": "2026-03",
-			"content": "One paper accepted in <a href=\"https://2026.ieeeigarss.org/\">IGARSS 2026</a> where we present a new Satellite Image Time Series dataset for land cover classification!"
-		},
-		{
-			"date": "2026-02",
-			"content": "<a href=\"https://www.linkedin.com/in/pauline-blavy/\">Pauline Blavy</a> new intern in our team working on the TERMINUS project on domain foundation models for time series classification !"
-		},
-		{
-			"date": "2026-01",
-			"content": "<a href=\"https://msd-irimas.github.io/\">Elias Mouaheb</a> started his PhD in our team on evaluating LLMs in the frame of the NCU-ELAN project, welcome !"
-		},
-		{
-			"date": "2025-12",
-			"content": "One paper accepted at the <a href=\"https://icaart.scitevents.org/\">ICAART 2026</a> on pruning CNNs for Time Series Classification!"
-		},
-		{
-			"date": "2025-11",
-			"content": "Giving a talk at the annual <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a> seminar on Deep Learning for Time Series Classification"
-		},
-		{
-			"date": "2025-11",
-			"content": "<a href=\"https://doi.org/10.1109/IJCNN64981.2025.11228372\">Paper in IJCNN 2025 proceedings</a> on ensemble diversity for time series classification !"
-		},
-		{
-			"date": "2025-10",
-			"content": "Master's internship position on <a href=\"https://maxime-devanne.com/jobs/internship_position_delegation_generation_rehab_2026.pdf\">deep generative models for rehabilitation exercises</a>"
-		},
-		{
-			"date": "2025-10",
-			"content": "At Paris to present <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> at the <a href=\"https://p16.inria.fr/fr/\">P16 annual meetup</a>"
-		},
-		{
-			"date": "2025-09",
-			"content": "I am now the scientific coordinator of the <a href=\"https://www.goelan.uha.fr/html/learn_more.html\">GOELAN</a> project, part of <a href=\"https://anr.fr/ProjetIA-17-NCUN-0014\">NCU-ELAN</a>"
-		},
-		{
-			"date": "2025-09",
-			"content": "Presenting a <a href=\"https://aeon-tutorials.github.io/ECML-Demo-2025/\">demo</a> at <a href=\"https://ecmlpkdd.org/2025/\">ECML-PKDD 2025</a> on time series machine learning with <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a>."
-		},
-		{
-			"date": "2025-09",
-			"content": "In Prto participating at <a href=\"https://ecmlpkdd.org/2025/\">ECML-PKDD 2025</a> and presenting at the <a href=\"https://ecml-aaltd.github.io/aaltd2025/program.html\">AALTD workshop</a>."
-		},
-		{
-			"date": "2025-09",
-			"content": "I started a new position as Associate Professor at the <a href=\"https://www.uha.fr/en/index.html\">Université de Haute-Alsace</a> !"
-		},
-		{
-			"date": "2025-08",
-			"content": "A new medium blog about <a href=\"https://medium.com/@aeon.toolkit/forecasting-horizons-da426b7a6c24\">forecasting horizons</a> in collaboration with <a href=\"https://timeseriesclassification.com/\">Tony Bagnal</a> for this year's <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon</a> GSoC."
-		},
-		{
-			"date": "2025-08",
-			"content": "Two workshop papers now available on the <a href=\"https://ecml-aaltd.github.io/aaltd2025/program.html\">AALTD workshop webpage</a>. See you in ECML !"
-		},
-		{
-			"date": "2025-07",
-			"content": "<a href=\"https://github.com/MSD-IRIMAS/docker-tutorial\">A new tutorial on github</a> for using <a href=\"https://www.docker.com/\">Docker</a> with <a href=\"https://www.tensorflow.org/\">tensorflow</a> for GPU acceleration."
-		},
-		{
-			"date": "2025-07",
-			"content": "New paper on arxiv proposing <a href=\"https://msd-irimas.github.io/pages/DeepRehabPile/\">a new benchmark archive for skeleton-based human rehabilitation assessment</a>"
-		},
-		{
-			"date": "2025-06",
-			"content": "Two full length papers on time series analysis accepted at the <a href=\"https://ecml-aaltd.github.io/aaltd2025/\">AALTD</a> workshop at <a href=\"https://ecmlpkdd.org/2025/\">ECML-PKDD 2025</a>"
-		},
-		{
-			"date": "2025-05",
-			"content": "A <a href=\"https://summerofcode.withgoogle.com/programs/2025/projects/arjEn266\">Google Summer of Code project</a> is accepted ! Topic: Deep Learning for Time Series Forecasting with <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon</a>"
-		},
-		{
-			"date": "2025-04",
-			"content": "One paper accepted at <a href=\"https://2025.ijcnn.org/\">IJCNN 2025</a> about diversity in deep learning ensembles for time series classification !"
-		},
-		{
-			"date": "2025-03",
-			"content": "Participating in the <a href=\"https://anr.fr/Projet-ANR-24-CE23-1130\">ANR M2-BDA</a> Kickoff event focused on geoscience data for environmental monitoring."
-		},
-		{
-			"date": "2025-02",
-			"content": "My thesis manuscript is now on arxiv ! <a href=\"https://arxiv.org/abs/2502.19364\">\"Deep Learning For Time Series Analysis With Application On Human Motion\"</a>"
-		},
-		{
-			"date": "2025-01",
-			"content": "In Strasbourg attending the French conference <a href=\"https://www.egc2025.cnrs.fr/\">EGC 2025</a>"
-		},
-		{
-			"date": "2025-01",
-			"content": "Succesfully defended my PhD titled Deep Learning for Time Series Analysis with Application on Human Motion !"
-		},
-		{
-			"date": "2024-12",
-			"content": "Look into the LITE: One journal paper accepted in <a href=\"https://doi.org/10.1007/s41060-024-00708-5\">JDSA</a> on multivariate time series classification"
-		},
-		{
-			"date": "2024-10",
-			"content": "One paper done by my intern <a href=\"https://www.linkedin.com/in/oumaima-badi-837060237/\">Oumaima Badi</a>, titled \"COCALITE: A Hybrid Model COmbining CAtch22 and LITE for Time Series Classification\" got accepted at the <a href=\"https://bigdataieee.org/\">2024 IEEE International conference on Big Data</a>"
-		},
-		{
-			"date": "2024-09",
-			"content": "Presenting at <a href=\"https://ecml-aaltd.github.io/aaltd2024/\">AALTD workshop in conjunction with ECML/PKDD</a> my paper title <a href=\"https://ecml-aaltd.github.io/aaltd2024/articles/Fawaz_AALTD24.pdf\">Weighted Average of Human Motion Sequences for Improving Rehabilitation Assessment</a>"
-		},
-		{
-			"date": "2024-09",
-			"content": "In Vilnius Lithuania, presenting a <a href=\"https://aeon-tutorials.github.io/ECML-2024/\">tutorial on time series machine learning</a> at <a href=\"https://ecmlpkdd.org/2024/\">ECML/PKDD 2024</a> with <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> core developers. We the presenters got an award for having a session with big attendance (<a href=\"assets/images/events/aeon_tutorial_ecml2024/award.jpeg\" class=\"image-link\"><i class=\"fas fa-camera\"></i> <img class=\"image-preview\" src=\"assets/images/events/aeon_tutorial_ecml2024/award.jpeg\"></a>)."
-		},
-		{
-			"date": "2024-08",
-			"content": "In Barcelona Spain, presenting a <a href=\"https://aeon-tutorials.github.io/KDD-2024/\">tutorial on time series classification and extrinsic regression</a> at <a href=\"https://kdd2024.kdd.org/\">SIG-KDD 2024</a> with <a href=\"https://germain-forestier.info/\">Prof. Germain Forestier</a>, <a href=\"https://i.giwebb.com/\">Prof. Geoff Webb</a>, and <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> core developers."
-		},
-		{
-			"date": "2024-06",
-			"content": "At <a href=\"http://www.micc.unifi.it/\"> MICC University of Florence</a> Italy visiting <a href=\"http://www.micc.unifi.it/berretti/\">Dr. Stefano Berretti</a> to discuss about the topic of Human Motion Generation."
-		},
-		{
-			"date": "2024-05",
-			"content": "A new <a href=\"https://github.com/MSD-IRIMAS/Augmenting-TSC-Elastic-Averaging\">open source python code</a> for generating synthetic time series data weighted elastic averaging."
-		},
-		{
-			"date": "2024-05",
-			"content": "A new <a href=\"https://github.com/MSD-IRIMAS/Simple-KAN-4-Time-Series\">open source python code</a> for using <a href=\"https://arxiv.org/abs/2404.19756\">Kolmogorov-Arnold Networks</a> in Time Series Classification."
-		},
-		{
-			"date": "2024-05",
-			"content": "A new paper on arxiv on the <a href=\"https://maxime-devanne.com/delegation/\">DELEGATION project</a> presenting a <a href=\"https://arxiv.org/abs/2405.07680\">a unified evaluation framework for human motion generative models</a>."
-		},
-		{
-			"date": "2024-05",
-			"content": "In Taipei Taiwan to present my <a href=\"https://doi.org/10.1007/978-981-97-2650-9_10\">Foundation Models paper for Time Series Classification</a> in the <a href=\"https://monashts.github.io/International-Workshop-on-Temporal-Analytics/\">IWTA</a> <a href=\"https://pakdd2024.org/\">@PAKDD2024</a>."
-		},
-		{
-			"date": "2024-04",
-			"content": "My paper titled \"A Supervised Variational Auto-Encoder for Human Motion Generation using Convolutional Neural Networks\" got accepted at the <a href=\"https://brain.korea.ac.kr/icprai2024/\">4th International Conference on Pattern Recognition and Artificial Intelligence</a>."
-		},
-		{
-			"date" : "2024-02",
-			"content" : "My paper titled <a href=\"https://arxiv.org/abs/2311.14534\">Finding Foundation Models for Time Series Classification with a PreText Task</a> has been accepted at the <a href=\"https://monashts.github.io/International-Workshop-on-Temporal-Analytics/\">2024 International Workshop on Temporal Analytics (IWTA)</a> at the <a href=\"https://pakdd2024.org/\">2024 Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD)</a>"
-		},
-		{
-			"date" : "2024-01",
-			"content" : "A dedicated webpage on <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification</a>, authors: myself and <a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> with contribution from the <a href=\"https://msd-irimas.github.io/\">MSD team</a>"
-		},
-		{
-			"date" : "2024-01",
-			"content" : "At <a href=\"https://iutdijon.u-bourgogne.fr/egc2024/\">EGC 2024</a> to give a talk about LITE for Time Series Classification, <a href=\"https://maxime-devanne.com/publis/ismail-fawaz_dsaa2023.pdf\">paper</a> already published in <a href=\"https://conferences.sigappfr.org/dsaa2023/\">DSAA 2023</a>."
-		},
-		{
-			"date" : "2024-01",
-			"content" : "At <a href=\"https://iutdijon.u-bourgogne.fr/egc2024/\">EGC 2024</a> to do a tutorial on Deep Learning for Time Series Classification using <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> for the <a href=\"https://iutdijon.u-bourgogne.fr/egc2024/ecole-e-egc/\">é-EGC</a>"
-		},
-		{
-			"date" : "2023-11",
-			"content" : "New paper on arxiv on <a href=\"https://arxiv.org/abs/2311.14534\">Deep Foundation Models for Time Series Classification</a> !"
-		},
+    "news": [{
+            "date": "2026-11",
+            "content": "<a href=\"https://www.linkedin.com/in/pauline-blavy/\">Pauline Blavy</a> in Paris to present the <a href=\"https://ai-fawaz.fr/publis/arxiv/Terminus/paper.pdf\">TERMINUS</a> project at the <a href=\"https://ai-for-industry.fr/\">Transfer Learning and Time Series Foundation Models</a> workshop."
+        },
+        {
+            "date": "2026-11",
+            "content": "<a href=\"https://www.linkedin.com/in/elias-mouaheb-398075254/\">Elias Mouaheb</a> at <a href=\"https://www.fhnw.ch/plattformen/urai-symposium-2026/\">URAI 2026</a> presenting his work on <a href=\"https://ai-fawaz.fr/publis/National_Conferences/URAI2026/paper.pdf\">Rethinking LLM-as-a-Judge: Biases and Limitations in Evaluating Chain-of-Thought Outputs</a>."
+        },
+        {
+            "date": "2026-10",
+            "content": "<a href=\"https://www.linkedin.com/in/arivelosoa-mirindra/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bj2fHnPzoRsOw2DyfKpkrow%3D%3D\">Arivelosoa Mirindra ANDRIANOTRONONIFOKO</a> just started her bachelor research internship in our team on EEG classification."
+        },
+        {
+            "date": "2026-10",
+            "content": "<a href=\"https://www.linkedin.com/in/pauline-blavy/\">Pauline Blavy</a> just started her PhD on domain foundation models for time series, within the <a href=\"https://msd-irimas.github.io/projects/terminus/\">TERMINUS</a> project"
+        },
+        {
+            "date": "2026-09",
+            "content": "At <a href=\"https://adbis26.sciencesconf.org/\">ADBIS 2026</a> presenting a tutorial titled <a href=\"https://aeon-tutorials.github.io/ADBIS-2026/\">Deep Learning for Time Series Classification and Regression with aeon</a>"
+        },
+        {
+            "date": "2026-08",
+            "content": "<a href=\"https://www.linkedin.com/in/victor-thiebaut-0a0551261/\">Victor Thiebaut</a> presenting our new <a href=\"https://hal.science/hal-05882871v1/file/igarss2026.pdf\">satelite image time series classification dataset</a> at the <a href=\"https://2026.ieeeigarss.org/\">IGARSS 2026</a> conference."
+        },
+        {
+            "date": "2026-07",
+            "content": "One paper accepted at <a href=\"https://euvip2026.github.io/\">EUVIP 2026</a> on <a href=\"https://arxiv.org/pdf/2602.12744\">pruning CNNs for Time Series Classification</a> !"
+        },
+        {
+            "date": "2026-07",
+            "content": "Three papers accepted at <a href=\"https://ecml-aaltd.github.io/aaltd2026/\">AALTD workshop at ECML-PKDD 2026</a> on time series analysis !"
+        },
+        {
+            "date": "2026-06",
+            "content": "I won the 2025 best PhD thesis award at the <a href=\"https://www.uha.fr/en/index.html\">Université de Haute-Alsace</a> ! My thesis titled \"Deep Learning for Time Series Analysis with Application on Human Motion\" was defended in January 2025 and is now available on <a href=\"https://theses.hal.science/tel-05164981/document\">arxiv</a>."
+        },
+        {
+            "date": "2026-06",
+            "content": "In Saint-Etienne to give a keynote at the <a href=\"https://www.univ-st-etienne.fr/fr/modmad/agenda-actualites/actualites-2025-2026/time-series-analysis-and-deep-learning.html\">Time series analysis and deep learning</a> workshop organized at <a href=\"https://www.univ-st-etienne.fr/fr/icj.html\">Institut Camille Jordan et le ModMad</a> ! The talk is titled \"Deep Learning for Time Series Analysis with Application on Human Motion\" and the slides are available <a href=\"talks/2026/06-St-Etienne-DLTS/DL4TSC_TSER_Rehab.pdf\">here</a>."
+        },
+        {
+            "date": "2026-05",
+            "content": "<a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> presenting our paper at <a href=\"https://fg2026.ieee-biometrics.org/\">IEEE FG 2026</a> for a <a href=\"https://msd-irimas.github.io/pages/DeepRehabPile/\">new benchmark on skeleton-based rehabilitation assessment !</a>"
+        },
+        {
+            "date": "2026-05",
+            "content": "One paper on Satelite Images Time Series accepted at the national French conference <a href=\"https://caprfiap2026.sciencesconf.org/\">RFIAP 2026</a>"
+        },
+        {
+            "date": "2026-04",
+            "content": "A new benchmark archive for Multivariate Time Series Classification called <a href=\"https://arxiv.org/pdf/2603.20352\">MULTIVERSE</a> !"
+        },
+        {
+            "date": "2026-04",
+            "content": "<a href=\"https://www.linkedin.com/in/yoan-l/\">Yoan Lespessailles</a> joined our team for an internship developing a data annotation tool. Welcome !"
+        },
+        {
+            "date": "2026-04",
+            "content": "One conference paper accepted at <a href=\"\">FG 2026</a> on benchmarking deep learning models for rehabilitation assessment"
+        },
+        {
+            "date": "2026-03",
+            "content": "One paper accepted in <a href=\"https://2026.ieeeigarss.org/\">IGARSS 2026</a> where we present a new Satellite Image Time Series dataset for land cover classification!"
+        },
+        {
+            "date": "2026-02",
+            "content": "<a href=\"https://www.linkedin.com/in/pauline-blavy/\">Pauline Blavy</a> new intern in our team working on the TERMINUS project on domain foundation models for time series classification !"
+        },
+        {
+            "date": "2026-01",
+            "content": "<a href=\"https://msd-irimas.github.io/\">Elias Mouaheb</a> started his PhD in our team on evaluating LLMs in the frame of the NCU-ELAN project, welcome !"
+        },
+        {
+            "date": "2025-12",
+            "content": "One paper accepted at the <a href=\"https://icaart.scitevents.org/\">ICAART 2026</a> on pruning CNNs for Time Series Classification!"
+        },
+        {
+            "date": "2025-11",
+            "content": "Giving a talk at the annual <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a> seminar on Deep Learning for Time Series Classification"
+        },
+        {
+            "date": "2025-11",
+            "content": "<a href=\"https://doi.org/10.1109/IJCNN64981.2025.11228372\">Paper in IJCNN 2025 proceedings</a> on ensemble diversity for time series classification !"
+        },
+        {
+            "date": "2025-10",
+            "content": "Master's internship position on <a href=\"https://maxime-devanne.com/jobs/internship_position_delegation_generation_rehab_2026.pdf\">deep generative models for rehabilitation exercises</a>"
+        },
+        {
+            "date": "2025-10",
+            "content": "At Paris to present <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> at the <a href=\"https://p16.inria.fr/fr/\">P16 annual meetup</a>"
+        },
+        {
+            "date": "2025-09",
+            "content": "I am now the scientific coordinator of the <a href=\"https://www.goelan.uha.fr/html/learn_more.html\">GOELAN</a> project, part of <a href=\"https://anr.fr/ProjetIA-17-NCUN-0014\">NCU-ELAN</a>"
+        },
+        {
+            "date": "2025-09",
+            "content": "Presenting a <a href=\"https://aeon-tutorials.github.io/ECML-Demo-2025/\">demo</a> at <a href=\"https://ecmlpkdd.org/2025/\">ECML-PKDD 2025</a> on time series machine learning with <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a>."
+        },
+        {
+            "date": "2025-09",
+            "content": "In Prto participating at <a href=\"https://ecmlpkdd.org/2025/\">ECML-PKDD 2025</a> and presenting at the <a href=\"https://ecml-aaltd.github.io/aaltd2025/program.html\">AALTD workshop</a>."
+        },
+        {
+            "date": "2025-09",
+            "content": "I started a new position as Associate Professor at the <a href=\"https://www.uha.fr/en/index.html\">Université de Haute-Alsace</a> !"
+        },
+        {
+            "date": "2025-08",
+            "content": "A new medium blog about <a href=\"https://medium.com/@aeon.toolkit/forecasting-horizons-da426b7a6c24\">forecasting horizons</a> in collaboration with <a href=\"https://timeseriesclassification.com/\">Tony Bagnal</a> for this year's <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon</a> GSoC."
+        },
+        {
+            "date": "2025-08",
+            "content": "Two workshop papers now available on the <a href=\"https://ecml-aaltd.github.io/aaltd2025/program.html\">AALTD workshop webpage</a>. See you in ECML !"
+        },
+        {
+            "date": "2025-07",
+            "content": "<a href=\"https://github.com/MSD-IRIMAS/docker-tutorial\">A new tutorial on github</a> for using <a href=\"https://www.docker.com/\">Docker</a> with <a href=\"https://www.tensorflow.org/\">tensorflow</a> for GPU acceleration."
+        },
+        {
+            "date": "2025-07",
+            "content": "New paper on arxiv proposing <a href=\"https://msd-irimas.github.io/pages/DeepRehabPile/\">a new benchmark archive for skeleton-based human rehabilitation assessment</a>"
+        },
+        {
+            "date": "2025-06",
+            "content": "Two full length papers on time series analysis accepted at the <a href=\"https://ecml-aaltd.github.io/aaltd2025/\">AALTD</a> workshop at <a href=\"https://ecmlpkdd.org/2025/\">ECML-PKDD 2025</a>"
+        },
+        {
+            "date": "2025-05",
+            "content": "A <a href=\"https://summerofcode.withgoogle.com/programs/2025/projects/arjEn266\">Google Summer of Code project</a> is accepted ! Topic: Deep Learning for Time Series Forecasting with <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon</a>"
+        },
+        {
+            "date": "2025-04",
+            "content": "One paper accepted at <a href=\"https://2025.ijcnn.org/\">IJCNN 2025</a> about diversity in deep learning ensembles for time series classification !"
+        },
+        {
+            "date": "2025-03",
+            "content": "Participating in the <a href=\"https://anr.fr/Projet-ANR-24-CE23-1130\">ANR M2-BDA</a> Kickoff event focused on geoscience data for environmental monitoring."
+        },
+        {
+            "date": "2025-02",
+            "content": "My thesis manuscript is now on arxiv ! <a href=\"https://arxiv.org/abs/2502.19364\">\"Deep Learning For Time Series Analysis With Application On Human Motion\"</a>"
+        },
+        {
+            "date": "2025-01",
+            "content": "In Strasbourg attending the French conference <a href=\"https://www.egc2025.cnrs.fr/\">EGC 2025</a>"
+        },
+        {
+            "date": "2025-01",
+            "content": "Succesfully defended my PhD titled Deep Learning for Time Series Analysis with Application on Human Motion !"
+        },
+        {
+            "date": "2024-12",
+            "content": "Look into the LITE: One journal paper accepted in <a href=\"https://doi.org/10.1007/s41060-024-00708-5\">JDSA</a> on multivariate time series classification"
+        },
+        {
+            "date": "2024-10",
+            "content": "One paper done by my intern <a href=\"https://www.linkedin.com/in/oumaima-badi-837060237/\">Oumaima Badi</a>, titled \"COCALITE: A Hybrid Model COmbining CAtch22 and LITE for Time Series Classification\" got accepted at the <a href=\"https://bigdataieee.org/\">2024 IEEE International conference on Big Data</a>"
+        },
+        {
+            "date": "2024-09",
+            "content": "Presenting at <a href=\"https://ecml-aaltd.github.io/aaltd2024/\">AALTD workshop in conjunction with ECML/PKDD</a> my paper title <a href=\"https://ecml-aaltd.github.io/aaltd2024/articles/Fawaz_AALTD24.pdf\">Weighted Average of Human Motion Sequences for Improving Rehabilitation Assessment</a>"
+        },
+        {
+            "date": "2024-09",
+            "content": "In Vilnius Lithuania, presenting a <a href=\"https://aeon-tutorials.github.io/ECML-2024/\">tutorial on time series machine learning</a> at <a href=\"https://ecmlpkdd.org/2024/\">ECML/PKDD 2024</a> with <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> core developers. We the presenters got an award for having a session with big attendance (<a href=\"assets/images/events/aeon_tutorial_ecml2024/award.jpeg\" class=\"image-link\"><i class=\"fas fa-camera\"></i> <img class=\"image-preview\" src=\"assets/images/events/aeon_tutorial_ecml2024/award.jpeg\"></a>)."
+        },
+        {
+            "date": "2024-08",
+            "content": "In Barcelona Spain, presenting a <a href=\"https://aeon-tutorials.github.io/KDD-2024/\">tutorial on time series classification and extrinsic regression</a> at <a href=\"https://kdd2024.kdd.org/\">SIG-KDD 2024</a> with <a href=\"https://germain-forestier.info/\">Prof. Germain Forestier</a>, <a href=\"https://i.giwebb.com/\">Prof. Geoff Webb</a>, and <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> core developers."
+        },
+        {
+            "date": "2024-06",
+            "content": "At <a href=\"http://www.micc.unifi.it/\"> MICC University of Florence</a> Italy visiting <a href=\"http://www.micc.unifi.it/berretti/\">Dr. Stefano Berretti</a> to discuss about the topic of Human Motion Generation."
+        },
+        {
+            "date": "2024-05",
+            "content": "A new <a href=\"https://github.com/MSD-IRIMAS/Augmenting-TSC-Elastic-Averaging\">open source python code</a> for generating synthetic time series data weighted elastic averaging."
+        },
+        {
+            "date": "2024-05",
+            "content": "A new <a href=\"https://github.com/MSD-IRIMAS/Simple-KAN-4-Time-Series\">open source python code</a> for using <a href=\"https://arxiv.org/abs/2404.19756\">Kolmogorov-Arnold Networks</a> in Time Series Classification."
+        },
+        {
+            "date": "2024-05",
+            "content": "A new paper on arxiv on the <a href=\"https://maxime-devanne.com/delegation/\">DELEGATION project</a> presenting a <a href=\"https://arxiv.org/abs/2405.07680\">a unified evaluation framework for human motion generative models</a>."
+        },
+        {
+            "date": "2024-05",
+            "content": "In Taipei Taiwan to present my <a href=\"https://doi.org/10.1007/978-981-97-2650-9_10\">Foundation Models paper for Time Series Classification</a> in the <a href=\"https://monashts.github.io/International-Workshop-on-Temporal-Analytics/\">IWTA</a> <a href=\"https://pakdd2024.org/\">@PAKDD2024</a>."
+        },
+        {
+            "date": "2024-04",
+            "content": "My paper titled \"A Supervised Variational Auto-Encoder for Human Motion Generation using Convolutional Neural Networks\" got accepted at the <a href=\"https://brain.korea.ac.kr/icprai2024/\">4th International Conference on Pattern Recognition and Artificial Intelligence</a>."
+        },
+        {
+            "date": "2024-02",
+            "content": "My paper titled <a href=\"https://arxiv.org/abs/2311.14534\">Finding Foundation Models for Time Series Classification with a PreText Task</a> has been accepted at the <a href=\"https://monashts.github.io/International-Workshop-on-Temporal-Analytics/\">2024 International Workshop on Temporal Analytics (IWTA)</a> at the <a href=\"https://pakdd2024.org/\">2024 Pacific-Asia Conference on Knowledge Discovery and Data Mining (PAKDD)</a>"
+        },
+        {
+            "date": "2024-01",
+            "content": "A dedicated webpage on <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification</a>, authors: myself and <a href=\"https://maxime-devanne.com/\">Maxime Devanne</a> with contribution from the <a href=\"https://msd-irimas.github.io/\">MSD team</a>"
+        },
+        {
+            "date": "2024-01",
+            "content": "At <a href=\"https://iutdijon.u-bourgogne.fr/egc2024/\">EGC 2024</a> to give a talk about LITE for Time Series Classification, <a href=\"https://maxime-devanne.com/publis/ismail-fawaz_dsaa2023.pdf\">paper</a> already published in <a href=\"https://conferences.sigappfr.org/dsaa2023/\">DSAA 2023</a>."
+        },
+        {
+            "date": "2024-01",
+            "content": "At <a href=\"https://iutdijon.u-bourgogne.fr/egc2024/\">EGC 2024</a> to do a tutorial on Deep Learning for Time Series Classification using <a href=\"https://www.aeon-toolkit.org/en/stable/\">aeon-toolkit</a> for the <a href=\"https://iutdijon.u-bourgogne.fr/egc2024/ecole-e-egc/\">é-EGC</a>"
+        },
+        {
+            "date": "2023-11",
+            "content": "New paper on arxiv on <a href=\"https://arxiv.org/abs/2311.14534\">Deep Foundation Models for Time Series Classification</a> !"
+        },
 
-		{
-			"date" : "2023-11",
-			"content" : "You can now use <a href=\"https://github.com/aeon-toolkit/aeon\">aeon-toolkit</a> to train <a href=\"https://github.com/MSD-IRIMAS/LITE\">LITETime</a> on your own data!"
-		},
+        {
+            "date": "2023-11",
+            "content": "You can now use <a href=\"https://github.com/aeon-toolkit/aeon\">aeon-toolkit</a> to train <a href=\"https://github.com/MSD-IRIMAS/LITE\">LITETime</a> on your own data!"
+        },
 
-		{
-			"date" : "2023-10",
-			"content" : "In Thesalonikit Greece to present my paper titled \"<a href=\"https://germain-forestier.info/publis/dsaa2023.pdf\">LITE: Light Inception with boosTing tEchniques for Time Series Classification</a>\" at <a href=\"https://conferences.sigappfr.org/dsaa2023/\">the 10th IEEE International Conference on Data Science and Advanced Analytics (DSAA)</a>"
-		},
+        {
+            "date": "2023-10",
+            "content": "In Thesalonikit Greece to present my paper titled \"<a href=\"https://germain-forestier.info/publis/dsaa2023.pdf\">LITE: Light Inception with boosTing tEchniques for Time Series Classification</a>\" at <a href=\"https://conferences.sigappfr.org/dsaa2023/\">the 10th IEEE International Conference on Data Science and Advanced Analytics (DSAA)</a>"
+        },
 
-		{
-			"date" : "2023-09",
-			"content" : "My <a href=\"https://arxiv.org/abs/2309.16353\">ShapeDBA </a> paper is now up on arxiv !"
-		},
+        {
+            "date": "2023-09",
+            "content": "My <a href=\"https://arxiv.org/abs/2309.16353\">ShapeDBA </a> paper is now up on arxiv !"
+        },
 
-		{
-			"date" : "2023-09",
-			"content" : "In Turin Italy to present my paper titled \"<a href=\"https://arxiv.org/abs/2309.16353\">ShapeDBA: Generating Effective Time Series Prototypes using ShapeDTW Barycenter Averaging</a>\" at the <a href=\"https://ecml-aaltd.github.io/aaltd2023/\">8th Workshop on Advanced Analytics and Learning on Temporal Data (AALTD)</a>"
-		},
+        {
+            "date": "2023-09",
+            "content": "In Turin Italy to present my paper titled \"<a href=\"https://arxiv.org/abs/2309.16353\">ShapeDBA: Generating Effective Time Series Prototypes using ShapeDTW Barycenter Averaging</a>\" at the <a href=\"https://ecml-aaltd.github.io/aaltd2023/\">8th Workshop on Advanced Analytics and Learning on Temporal Data (AALTD)</a>"
+        },
 
-		{
-			"date" : "2023-07",
-			"content" : "My paper titled \"<a href=\"https://germain-forestier.info/publis/dsaa2023.pdf\">LITE: Light Inception with boosTing tEchniques for Time Series Classification</a>\" was accepted at <a href=\"https://conferences.sigappfr.org/dsaa2023/\">the 10th IEEE International Conference on Data Science and Advanced Analytics (DSAA)</a> in the <a href=\"https://dsaa2023.inesctec.pt/\">Learning from Temporal Data (LearnTeD)</a> special session track."
-		},
+        {
+            "date": "2023-07",
+            "content": "My paper titled \"<a href=\"https://germain-forestier.info/publis/dsaa2023.pdf\">LITE: Light Inception with boosTing tEchniques for Time Series Classification</a>\" was accepted at <a href=\"https://conferences.sigappfr.org/dsaa2023/\">the 10th IEEE International Conference on Data Science and Advanced Analytics (DSAA)</a> in the <a href=\"https://dsaa2023.inesctec.pt/\">Learning from Temporal Data (LearnTeD)</a> special session track."
+        },
 
-		{
-			"date" : "2023-07",
-			"content" : "My paper titled \"<a href=\"https://germain-forestier.info/publis/aaltd2023.pdf\">ShapeDBA: Generating Effective Time Series Prototypes using ShapeDTW Barycenter Averaging\"</a> was accepted at the <a href=\"https://ecml-aaltd.github.io/aaltd2023/\">8th Workshop on Advanced Analytics and Learning on Temporal Data (AALTD)</a> in conjuction with <a href=\"https://2023.ecmlpkdd.org/\">the next European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML/PKDD)</a>."
-		},
+        {
+            "date": "2023-07",
+            "content": "My paper titled \"<a href=\"https://germain-forestier.info/publis/aaltd2023.pdf\">ShapeDBA: Generating Effective Time Series Prototypes using ShapeDTW Barycenter Averaging\"</a> was accepted at the <a href=\"https://ecml-aaltd.github.io/aaltd2023/\">8th Workshop on Advanced Analytics and Learning on Temporal Data (AALTD)</a> in conjuction with <a href=\"https://2023.ecmlpkdd.org/\">the next European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML/PKDD)</a>."
+        },
 
-		{
-			"date" : "2023-06",
-			"content" : "New paper on arxiv titled <a href=\"https://arxiv.org/abs/2305.11921\">An Approach to Multiple Comparison Benchmark Evaluations that is Stable Under Manipulation of the Comparate Set</a> presenting a new stable approach for benchmarking comparison between classifiers/regressors/forecaster/etc."
-		},
+        {
+            "date": "2023-06",
+            "content": "New paper on arxiv titled <a href=\"https://arxiv.org/abs/2305.11921\">An Approach to Multiple Comparison Benchmark Evaluations that is Stable Under Manipulation of the Comparate Set</a> presenting a new stable approach for benchmarking comparison between classifiers/regressors/forecaster/etc."
+        },
 
-		{
-			"date" : "2023-06",
-			"content" : "In Melbourne Australia, invited by <a href=\"https://research.monash.edu/en/persons/geoff-webb\">Prof. Geoff Webb</a> to <a href=\"https://www.monash.edu/\">Monash University</a> in order to discuss on the topic of Time Series Analysis."
-		},
+        {
+            "date": "2023-06",
+            "content": "In Melbourne Australia, invited by <a href=\"https://research.monash.edu/en/persons/geoff-webb\">Prof. Geoff Webb</a> to <a href=\"https://www.monash.edu/\">Monash University</a> in order to discuss on the topic of Time Series Analysis."
+        },
 
-		{
-			"date" : "2023-05",
-			"content" : "I was elected as a council member of the IRIMAS laboratory."
-		},
+        {
+            "date": "2023-05",
+            "content": "I was elected as a council member of the IRIMAS laboratory."
+        },
 
-		{
-			"date" : "2023-04",
-			"content" : "I am now a core developer in <a href=\"https://github.com/aeon-toolkit/aeon\">aeon-toolkit</a> ! A python package for time series machine learning."
-		},
+        {
+            "date": "2023-04",
+            "content": "I am now a core developer in <a href=\"https://github.com/aeon-toolkit/aeon\">aeon-toolkit</a> ! A python package for time series machine learning."
+        },
 
-		{
-			"date" : "2023-02",
-			"content" : "In Lisbon Portugal to present my paper titled \"Enhancing Time Series Classification with Self-Supervised Learning\" at the <a href=\"https://icaart.scitevents.org/\">15th Internation Conference on Agents and Artificial Intelligence (ICAART 20223)</a>."
-		},
+        {
+            "date": "2023-02",
+            "content": "In Lisbon Portugal to present my paper titled \"Enhancing Time Series Classification with Self-Supervised Learning\" at the <a href=\"https://icaart.scitevents.org/\">15th Internation Conference on Agents and Artificial Intelligence (ICAART 20223)</a>."
+        },
 
-		{
-			"date" : "2022-12",
-			"content" : "In Osaka Japan to present <a href=\"https://ieeexplore.ieee.org/document/10020496\">my paper</a> at the <a href=\"http://bigdataieee.org/BigData2022/\">IEEE Internation Conference on Big Data</a>."
-		},
+        {
+            "date": "2022-12",
+            "content": "In Osaka Japan to present <a href=\"https://ieeexplore.ieee.org/document/10020496\">my paper</a> at the <a href=\"http://bigdataieee.org/BigData2022/\">IEEE Internation Conference on Big Data</a>."
+        },
 
-		{
-			"date" : "2022-12",
-			"content" : "My paper titled <a href=\"#\">Enhancing Time Series Classification with Self-Supervised Learning</a> is accepted at the <a href=\"https://icaart.scitevents.org/\">2023 Internation Conference on Agents and Artificial Intelligence (ICAART 20223)</a> !"
-		},
+        {
+            "date": "2022-12",
+            "content": "My paper titled <a href=\"#\">Enhancing Time Series Classification with Self-Supervised Learning</a> is accepted at the <a href=\"https://icaart.scitevents.org/\">2023 Internation Conference on Agents and Artificial Intelligence (ICAART 20223)</a> !"
+        },
 
-		{
-			"date" : "2022-10",
-			"content" : "My paper titled <a href=\"http://maxime-devanne.com/pages/HCCF-4-tsc/\">Deep Learning For Time Series Classification Using New Hand-Crafted Convolution Filters</a> is accepted at the <a href=\"https://bigdataieee.org/BigData2022/\">2022 IEEE Conference on Big Data</a> !"
-		},
+        {
+            "date": "2022-10",
+            "content": "My paper titled <a href=\"http://maxime-devanne.com/pages/HCCF-4-tsc/\">Deep Learning For Time Series Classification Using New Hand-Crafted Convolution Filters</a> is accepted at the <a href=\"https://bigdataieee.org/BigData2022/\">2022 IEEE Conference on Big Data</a> !"
+        },
 
-		{
-			"date" : "2022-10",
-			"content" : "I started my PhD on the <a href=\"http://maxime-devanne.com/delegation/\">DELEGATION</a> project at <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a>, <a href=\"https://www.uha.fr/en/index.html\">UHA</a> under the supervision of <a href=\"http://maxime-devanne.com/\">Dr. Maxime DEVANNE</a>, <a href=\"https://www.jonathan-weber.eu/\">Dr. Jonathan WEBER</a> and <a href=\"https://germain-forestier.info/\">Prof. Germain FORESTIER</a>."
-		},
+        {
+            "date": "2022-10",
+            "content": "I started my PhD on the <a href=\"http://maxime-devanne.com/delegation/\">DELEGATION</a> project at <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a>, <a href=\"https://www.uha.fr/en/index.html\">UHA</a> under the supervision of <a href=\"http://maxime-devanne.com/\">Dr. Maxime DEVANNE</a>, <a href=\"https://www.jonathan-weber.eu/\">Dr. Jonathan WEBER</a> and <a href=\"https://germain-forestier.info/\">Prof. Germain FORESTIER</a>."
+        },
 
-		{
-			"date" : "2022-09",
-			"content" : "I graduated from <a href=\"https://www.telecom-paris.fr/\">Telecom Paris</a>, <a href=\"https://www.ip-paris.fr/\">Institut Polytechnique de Paris</a> with my Masters program <a href=\"https://micas.telecom-paris.fr/\">MICAS</a> with highest honors."
-		},
+        {
+            "date": "2022-09",
+            "content": "I graduated from <a href=\"https://www.telecom-paris.fr/\">Telecom Paris</a>, <a href=\"https://www.ip-paris.fr/\">Institut Polytechnique de Paris</a> with my Masters program <a href=\"https://micas.telecom-paris.fr/\">MICAS</a> with highest honors."
+        },
 
-		{
-			"date" : "2022-09",
-			"content" : "I graduated from the Lebanese University Faculty of Engineering with a Bachelor Degree in Telecommunication and Electrical Engineering."
-		},
+        {
+            "date": "2022-09",
+            "content": "I graduated from the Lebanese University Faculty of Engineering with a Bachelor Degree in Telecommunication and Electrical Engineering."
+        },
 
-		{
-			"date" : "2022-03",
-			"content" : "Started my Master's internship at <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a>, <a href=\"https://www.uha.fr/fr/index.html\">UHA</a> about Time Series Analysis with Depp Learning models."
-		},
+        {
+            "date": "2022-03",
+            "content": "Started my Master's internship at <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a>, <a href=\"https://www.uha.fr/fr/index.html\">UHA</a> about Time Series Analysis with Depp Learning models."
+        },
 
-		{
-			"date" : "2021-09",
-			"content" : "Started my Master year 2 at <a href=\"https://www.telecom-paris.fr/\">Telecom Paris</a>, <a href=\"https://www.ip-paris.fr/\">Institur Polytechnique de Paris</a> in the <a href=\"https://micas.telecom-paris.fr/\">MICAS</a>: Machine Learning, Communication and Security program."
-		},
+        {
+            "date": "2021-09",
+            "content": "Started my Master year 2 at <a href=\"https://www.telecom-paris.fr/\">Telecom Paris</a>, <a href=\"https://www.ip-paris.fr/\">Institur Polytechnique de Paris</a> in the <a href=\"https://micas.telecom-paris.fr/\">MICAS</a>: Machine Learning, Communication and Security program."
+        },
 
-		{
-			"date" : "2019-09",
-			"content" : "Started an internsip with <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a>, <a href=\"https://www.uha.fr/fr/index.html\">UHA</a> about Deep Learning models for Time Series Classification."
-		}
+        {
+            "date": "2019-09",
+            "content": "Started an internsip with <a href=\"https://www.irimas.uha.fr/\">IRIMAS</a>, <a href=\"https://www.uha.fr/fr/index.html\">UHA</a> about Deep Learning models for Time Series Classification."
+        }
 
-	]
+    ]
 }
-
-
-
-
-

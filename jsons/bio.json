@@ -1,141 +1,193 @@
 {
+  "responsibilities": [
+    {
+      "date": "2025-now",
+      "title": "Scientific Coordinator of the <a href=\"https://www.goelan.uha.fr/\">GOELAN chat bot</a> as part of the <a href=\"https://anr.fr/ProjetIA-17-NCUN-0014\">NCU-ELAN</a> project",
+      "place": "<a href=\"https://www.uha.fr/en/index.html\">UHA</a>"
+    },
+    {
+      "date": "2024-now",
+      "title": "Co-Author and administrator of the <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification webpage </a>",
+      "place": "<a href=\"https://msd-irimas.github.io/\">MSD-IRIMAS team</a>"
+    },
+    {
+      "date": "2023-now",
+      "title": "Core Developer",
+      "place": "open source python package <a href=\"https://github.com/aeon-toolkit/aeon\">aeon-tookit</a>"
+    },
 
-	"responsibilities":[
-		{
-			"date": "2025-now",
-			"title": "Scientific Coordinator of the <a href=\"https://www.goelan.uha.fr/\">GOELAN chat bot</a> as part of the <a href=\"https://anr.fr/ProjetIA-17-NCUN-0014\">NCU-ELAN</a> project",
-			"place": "<a href=\"https://www.uha.fr/en/index.html\">UHA</a>"
-		},
-		{
-			"date" : "2024-now",
-			"title" : "Co-Author and administrator of the <a href=\"https://msd-irimas.github.io/pages/dl4tsc/\">Deep Learning for Time Series Classification webpage </a>",
-			"place" : "<a href=\"https://msd-irimas.github.io/\">MSD-IRIMAS team</a>"
-		},
-		{
-			"date" : "2023-now",
-			"title" : "Core Developer",
-			"place" : "open source python package <a href=\"https://github.com/aeon-toolkit/aeon\">aeon-tookit</a>"
-		},
+    {
+      "date": "2023-2025",
+      "title": "Council Member",
+      "place": "<a href=\"https://www.irimas.uha.fr\">IRIMAS</a> research institute representing the PhD students of the Computer Science Department"
+    }
+  ],
 
-		{
-			"date" : "2023-2025",
-			"title" : "Council Member",
-			"place" : "<a href=\"https://www.irimas.uha.fr\">IRIMAS</a> research institute representing the PhD students of the Computer Science Department"
-		}
-	],
+  "education": [
+    {
+      "date": "2025",
+      "degree": "PhD in Computer Science",
+      "school": ["Université de Haute-Alsace"],
+      "school_links": ["https://www.uha.fr/fr/index.html"],
+      "content": "Deep Learning for Time Series Analysis with Application on Human Motion. <a href=\"https://theses.hal.science/tel-05164981/document\">[manuscript pdf]</a>"
+    },
+    {
+      "date": "2022",
+      "degree": "Master in Science, <a href=\"https://micas.telecom-paris.fr/\">MICAS</a> program with highest honours",
+      "school": ["Telecom Paris", "Institut Polytechinque de Paris"],
+      "school_links": [
+        "https://www.telecom-paris.fr/",
+        "https://www.ip-paris.fr/"
+      ],
+      "content": "Graduated with highest honours"
+    },
+    {
+      "date": "2022",
+      "degree": "Bachelor Degree in Engineering",
+      "school": ["Lebanese University", "Faculty of Engineering"],
+      "school_links": ["https://www.ul.edu.lb/", "http://www.ulfg.ul.edu.lb/"],
+      "content": "Bachelor Degree in Electrical and Telecommunication Engineering, Graduated with honours"
+    },
+    {
+      "date": "2017",
+      "degree": "Bac Degree in General Science",
+      "school": ["Collège des Pères Antonins"],
+      "school_links": ["http://www.cpantonins.edu.lb/"],
+      "content": "General Science, Graduated with honours"
+    }
+  ],
+  "subreviewer": [
+    "Journal (2022-2023), <a href=\"https://www.springer.com/journal/10618\">DMKD</a> Data Mining and Knowledge Discovery",
+    "Journal (2022), <a href=\"https://www.sciencedirect.com/journal/knowledge-based-systems\">Knowledge-based Systems</a>",
+    "Journal, (2022-2023), <a href=\"https://www.springer.com/journal/10994\">Machine Learning</a>",
+    "Journal, (2022-2023), <a href=\"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69\">IEEE TKDE</a> Transactions on Knowledge and Data Engineering",
+    "Journal, (2022), <a href=\"https://www.springer.com/journal/11548\">IJCARS</a> International Journal of Computer Assisted Radiology and Surgery",
+    "Journal, (2023), <a href=\"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369\">TAFFC</a> Transactions on Affective Computing",
+    "<a href=\"https://www.siam.org/conferences/cm/conference/sdm24\">SDM</a> (2024) SIAM International Conference on Data Mining",
+    "<a href=\"https://ictai.computer.org/2022/\">IEEE ICTAI</a> (2022) International Conference on Tools with Artificial Intelligence",
+    "<a href=\"https://2022.ecmlpkdd.org/\">ECML-PKDD</a> (2022-2023) European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
+    "<a href=\"https://vldb.org/2022/\">PVLDB</a> (2022) International Conference on Very Large Databases",
+    "<a href=\"https://2023.cbms-conference.org/\">IEEE ICBMS</a> (2023) International Symposium on Computer-Based Medical Systems",
+    "<a href=\"https://biomedicalimaging.org/2022/\">ISBI</a> (2022) IEEE International Symposium on Biomedical Imaging",
+    "<a href=\"https://conferences.miccai.org/2023/en/\">MICCAI</a> (2023) International Conference on Medical Image Computing and Computer Assisted Intervention",
+    "<a href=\"https://kdd.org/kdd2023/\">SIG-KDD</a> (2023) ACM SIGKDD CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING"
+  ],
+  "reviewer": [
+    "Journal (2026-now) <a href=\"https://dl.acm.org/journal/csur\">ACM Computing Surveys</a>",
+    "Journal (2025-now) <a href=\"https://www.sciencedirect.com/journal/pattern-recognition\">Pattern Recognition</a>",
+    "Journal (2025-now) <a href=\"https://www.sciencedirect.com/journal/neural-networks\">Neural Networks</a>",
+    "Journal (2024-now) <a href=\"https://link.springer.com/journal/10994\">Machine Learning</a>",
+    "Journal (2024-now) <a href=\"https://dl.acm.org/journal/TKDD\">ACM Transactions on Knowledge Discovery from Data</a>",
+    "Journal (2024-now) <a href=\"https://cis.ieee.org/publications/ieee-transactions-on-artificial-intelligence\">IEEE Transactions on Artificial Intelligence</a>",
+    "Journal (2024-now) <a href=\"https://dl.acm.org/journal/tomm\"> ACM Transactions on Multimedia Computing, Communications and Applications</a>",
+    "ECML-PKDD (2025-now): European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
+    "IEEE FG (2024-now): International Conference on Automatic Face and Gesture",
+    "LFA (2023-now): Workshop on Learning with Few or without Annotated face, body and gesture data. In junction with the IEEE FG",
+    "AALTD (2023-now): Workshop on Advanced Analytics and Learning on Temporal Data. In junction with ECML-PKDD"
+  ],
+  "skills": [
+    {
+      "skill": "Languages",
+      "detailed_skill": ["Arabic", "French", "English"],
+      "detailed_skill_link": []
+    },
 
-	"education":[
-		{
-			"date": "2025",
-			"degree": "PhD in Computer Science",
-			"school": ["Université de Haute-Alsace"],
-			"school_links": ["https://www.uha.fr/fr/index.html"],
-			"content": "Deep Learning for Time Series Analysis with Application on Human Motion. <a href=\"https://theses.hal.science/tel-05164981/document\">[manuscript pdf]</a>"
-		},
-		{
-			"date" : "2022",
-			"degree" : "Master in Science, <a href=\"https://micas.telecom-paris.fr/\">MICAS</a> program with highest honours",
-			"school" : ["Telecom Paris","Institut Polytechinque de Paris"],
-			"school_links" : ["https://www.telecom-paris.fr/","https://www.ip-paris.fr/"],
-			"content" : "Graduated with highest honours"
-		},
-		{
-			"date": "2022",
-			"degree": "Bachelor Degree in Engineering",
-			"school": ["Lebanese University", "Faculty of Engineering"],
-			"school_links": ["https://www.ul.edu.lb/", "http://www.ulfg.ul.edu.lb/"],
-			"content": "Bachelor Degree in Electrical and Telecommunication Engineering, Graduated with honours"
-		},
-		{
-			"date": "2017",
-			"degree": "Bac Degree in General Science",
-			"school": ["Collège des Pères Antonins"],
-			"school_links": ["http://www.cpantonins.edu.lb/"],
-			"content": "General Science, Graduated with honours"
-		}
-	],
-	"subreviewer":[
+    {
+      "skill": "Programming",
+      "detailed_skill": [
+        "Python",
+        "C++",
+        "C",
+        "JavaScript",
+        "Java",
+        "HTML",
+        "CSS",
+        "Linux",
+        "Latex",
+        "MS-SQL"
+      ],
+      "detailed_skill_link": []
+    },
 
-		"Journal (2022-2023), <a href=\"https://www.springer.com/journal/10618\">DMKD</a> Data Mining and Knowledge Discovery",
-		"Journal (2022), <a href=\"https://www.sciencedirect.com/journal/knowledge-based-systems\">Knowledge-based Systems</a>",
-		"Journal, (2022-2023), <a href=\"https://www.springer.com/journal/10994\">Machine Learning</a>",
-		"Journal, (2022-2023), <a href=\"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=69\">IEEE TKDE</a> Transactions on Knowledge and Data Engineering",
-		"Journal, (2022), <a href=\"https://www.springer.com/journal/11548\">IJCARS</a> International Journal of Computer Assisted Radiology and Surgery",
-		"Journal, (2023), <a href=\"https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5165369\">TAFFC</a> Transactions on Affective Computing",
-		"<a href=\"https://www.siam.org/conferences/cm/conference/sdm24\">SDM</a> (2024) SIAM International Conference on Data Mining",
-		"<a href=\"https://ictai.computer.org/2022/\">IEEE ICTAI</a> (2022) International Conference on Tools with Artificial Intelligence",
-		"<a href=\"https://2022.ecmlpkdd.org/\">ECML-PKDD</a> (2022-2023) European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
-		"<a href=\"https://vldb.org/2022/\">PVLDB</a> (2022) International Conference on Very Large Databases",
-		"<a href=\"https://2023.cbms-conference.org/\">IEEE ICBMS</a> (2023) International Symposium on Computer-Based Medical Systems",
-		"<a href=\"https://biomedicalimaging.org/2022/\">ISBI</a> (2022) IEEE International Symposium on Biomedical Imaging",
-		"<a href=\"https://conferences.miccai.org/2023/en/\">MICCAI</a> (2023) International Conference on Medical Image Computing and Computer Assisted Intervention",
-		"<a href=\"https://kdd.org/kdd2023/\">SIG-KDD</a> (2023) ACM SIGKDD CONFERENCE ON KNOWLEDGE DISCOVERY AND DATA MINING"
-	],
-	"reviewer":[
-		"Journal (2026-now) <a href=\"https://dl.acm.org/journal/csur\">ACM Computing Surveys</a>",
-		"Journal (2025-now) <a href=\"https://www.sciencedirect.com/journal/pattern-recognition\">Pattern Recognition</a>",
-		"Journal (2025-now) <a href=\"https://www.sciencedirect.com/journal/neural-networks\">Neural Networks</a>",
-		"Journal (2024-now) <a href=\"https://link.springer.com/journal/10994\">Machine Learning</a>",
-		"Journal (2024-now) <a href=\"https://dl.acm.org/journal/TKDD\">ACM Transactions on Knowledge Discovery from Data</a>",
-		"Journal (2024-now) <a href=\"https://cis.ieee.org/publications/ieee-transactions-on-artificial-intelligence\">IEEE Transactions on Artificial Intelligence</a>",
-		"Journal (2024-now) <a href=\"https://dl.acm.org/journal/tomm\"> ACM Transactions on Multimedia Computing, Communications and Applications</a>",
-		"ECML-PKDD (2025-now): European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases",
-		"IEEE FG (2024-now): International Conference on Automatic Face and Gesture",
-		"LFA (2023-now): Workshop on Learning with Few or without Annotated face, body and gesture data. In junction with the IEEE FG",
-		"AALTD (2023-now): Workshop on Advanced Analytics and Learning on Temporal Data. In junction with ECML-PKDD"
-	],
-	"skills":[
+    {
+      "skill": "Python Frameworks",
+      "detailed_skill": [
+        "Tensorflow",
+        "Keras",
+        "PyTorch",
+		"Transformers",
+        "Numpy",
+		"Django",
+		"Flask",
+		"FastAPI",
+        "Scikit-Learn",
+        "Matplotlib",
+        "Pandas",
+        "aeon",
+		"tslearn"
+      ],
+      "detailed_skill_link": [
+        "https://www.tensorflow.org/",
+        "https://keras.io/",
+        "https://pytorch.org/",
+		"https://huggingface.co/docs/transformers/fr/index",
+        "https://numpy.org/",
+		"https://www.djangoproject.com/",
+		"https://flask.palletsprojects.com/en/stable/",
+		"https://fastapi.tiangolo.com/",
+        "https://scikit-learn.org/stable/",
+        "https://matplotlib.org/",
+        "https://pandas.pydata.org/",
+        "https://www.aeon-toolkit.org/en/latest/",
+		"https://tslearn.readthedocs.io/en/stable/"
+      ]
+    },
 
-		{
-			"skill" : "Languages",
-			"detailed_skill" : ["Arabic", "French", "English"],
-			"detailed_skill_link" : []
-		},
-
-		{
-			"skill" : "Programming",
-			"detailed_skill" : ["Python", "C++", "C", "HTML", "CSS", "Linux", "Latex", "MS-SQL"],
-			"detailed_skill_link" : []
-		},
-
-		{
-			"skill" : "Python Frameworks",
-			"detailed_skill" : ["Tensorflow","Keras","Numpy","Scikit-Learn","Matplotlib","Pandas","aeon"],
-			"detailed_skill_link" : ["https://www.tensorflow.org/","https://keras.io/","https://numpy.org/","https://scikit-learn.org/stable/","https://matplotlib.org/","https://pandas.pydata.org/","https://www.aeon-toolkit.org/en/latest/"]
-		},
-
-		{
-			"skill" : "Advanced Tools",
-			"detailed_skill" : ["Hydra","Docker"],
-			"detailed_skill_link" : ["https://hydra.cc/docs/intro/","https://www.docker.com/"]
-		}
-
-	],
-	"experience":[
-
-		{
-			"type" : "Internship",
-			"date" : "2022",
-			"duration" : "6 months",
-			"places" : ["IRIMAS","UHA"],
-			"places_links" : ["https://www.irimas.uha.fr/","https://www.uha.fr/en/index.html"],
-			"about" : "Deep Learning and Machine Learning models for Time Series Analysis & Classification for my Master year 2",
-			"supervisors" : ["Maxime Devanne","Jonathan Weber", "Germain Forestier"],
-			"supervisors_links" : ["https://maxime-devanne.com/","https://www.jonathan-weber.eu/","https://germain-forestier.info/"]
-		},
-		{
-			"type" : "Internship",
-			"date" : "2019",
-			"duration" : "3 months",
-			"places" : ["IRIMAS","UHA"],
-			"places_links" : ["https://www.irimas.uha.fr/","https://www.uha.fr/en/index.html"],
-			"about" : "Deep Learning and Machine Learning models for Time Series Classification",
-			"supervisors" : ["Jonathan Weber", "Germain Forestier"],
-			"supervisors_links" : ["https://www.jonathan-weber.eu/","https://germain-forestier.info/"]
-		}
-
-	]
+    {
+      "skill": "Advanced Tools",
+      "detailed_skill": ["Hydra", "Docker", "Hugging Face", "Git", "Caddy"],
+      "detailed_skill_link": [
+        "https://hydra.cc/docs/intro/",
+        "https://www.docker.com/",
+        "https://huggingface.co/",
+        "https://git-scm.com/",
+		"https://caddyserver.com/"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "type": "Internship",
+      "date": "2022",
+      "duration": "6 months",
+      "places": ["IRIMAS", "UHA"],
+      "places_links": [
+        "https://www.irimas.uha.fr/",
+        "https://www.uha.fr/en/index.html"
+      ],
+      "about": "Deep Learning and Machine Learning models for Time Series Analysis & Classification for my Master year 2",
+      "supervisors": ["Maxime Devanne", "Jonathan Weber", "Germain Forestier"],
+      "supervisors_links": [
+        "https://maxime-devanne.com/",
+        "https://www.jonathan-weber.eu/",
+        "https://germain-forestier.info/"
+      ]
+    },
+    {
+      "type": "Internship",
+      "date": "2019",
+      "duration": "3 months",
+      "places": ["IRIMAS", "UHA"],
+      "places_links": [
+        "https://www.irimas.uha.fr/",
+        "https://www.uha.fr/en/index.html"
+      ],
+      "about": "Deep Learning and Machine Learning models for Time Series Classification",
+      "supervisors": ["Jonathan Weber", "Germain Forestier"],
+      "supervisors_links": [
+        "https://www.jonathan-weber.eu/",
+        "https://germain-forestier.info/"
+      ]
+    }
+  ]
 }
-
-
-

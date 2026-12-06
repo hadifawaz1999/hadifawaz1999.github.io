@@ -46,10 +46,11 @@ export async function renderStudents() {
     root = document.querySelector("#students");
   for (const [key, title] of [
     ["phd", "PhD students"],
+    ["graduated", "Graduated PhD students"],
     ["postdoc", "Postdoctoral researchers"],
     ["engineers", "Research engineers"],
+    ["past_engineers", "Former research engineers"],
     ["master", "Master’s students"],
-    ["graduated", "Graduated PhD students"],
     ["past_master", "Former master’s students"],
   ])
     group(root, title, data[key], (item) => {

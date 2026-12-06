@@ -29,5 +29,6 @@ export async function renderNews() {
     list.scrollIntoView({ block: "nearest" });
     more.focus({ preventScroll: true });
   });
+
   render();
 }
