@@ -17,14 +17,14 @@
 \setlength{\tabcolsep}{0pt}
 \makeatletter
 \renewcommand{\section}[1]{%
-\par\Needspace{6\baselineskip}\addvspace{4pt}%
+\par\addvspace{4pt}%
 {\normalsize\bfseries\color{accent}\MakeUppercase{#1}\par}%
 \nobreak
 {\color{accent}\hrule height .7pt}%
 \nobreak\vskip 2pt\nobreak
 \@afterindentfalse\@afterheading}
 \renewcommand{\subsection}[1]{%
-\par\Needspace{5\baselineskip}\addvspace{3pt}%
+\par\addvspace{3pt}%
 {\bfseries\color{navy}#1\par}%
 \nobreak\@afterindentfalse\@afterheading}
 \makeatother
@@ -38,7 +38,7 @@
 \fi
 \if\relax\detokenize{#3}\relax\else{\fontsize{8.5}{10}\selectfont\color{muted}#3\par}\fi}
 \newcommand{\pubentry}[5]{%
-\par\nobreak\vspace{2pt}\noindent
+\par\vspace{2pt}\noindent
 \begin{minipage}{\linewidth}
 \fontsize{8}{9.3}\selectfont\raggedright
 {\bfseries #2} {\color{accent}(#1)}\par
