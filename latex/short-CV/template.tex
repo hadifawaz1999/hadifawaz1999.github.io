@@ -1,0 +1,43 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.15cm]{geometry}
+\usepackage{fontspec,xcolor,graphicx,paracol,tikz,eso-pic,needspace}
+\setmainfont{Latin Modern Sans}
+\definecolor{navy}{HTML}{183348}
+\definecolor{accent}{HTML}{167D82}
+\definecolor{ink}{HTML}{233342}
+\definecolor{pale}{HTML}{BCE7E5}
+\usepackage[colorlinks=true,urlcolor=accent]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlength{\columnsep}{1.05cm}
+\AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay]
+\fill[navy] (current page.north west) rectangle ([xshift=6.85cm]current page.south west);
+\end{tikzpicture}}
+\newif\ifside
+\renewcommand{\section}[1]{\par\Needspace{3\baselineskip}\vspace{7pt}
+{\large\bfseries\ifside\color{pale}\else\color{accent}\fi\MakeUppercase{#1}}\par
+{\ifside\color{pale}\else\color{accent}\fi\hrule height .65pt}\vspace{3pt}}
+\renewcommand{\subsection}[1]{\par\smallskip{\bfseries #1}\par}
+\newcommand{\cventry}[3]{\par\Needspace{2\baselineskip}\smallskip
+\if\relax\detokenize{#1}\relax\else
+{\footnotesize\ifside\color{pale}\else\color{accent}\fi #1}\par\fi
+{\bfseries #2}\par
+\if\relax\detokenize{#3}\relax\else{\small #3\par}\fi}
+\begin{document}
+\columnratio{0.29}
+\begin{paracol}{2}
+\sidetrue\color{white}\hypersetup{urlcolor=pale}\raggedright
+\begin{center}@@PHOTO@@\end{center}
+\vspace{5pt}
+{\small @@CONTACT@@\par\medskip @@LINKS@@}
+@@SIDEBAR@@
+\switchcolumn
+\sidefalse\color{ink}\hypersetup{urlcolor=accent}\raggedright
+{\fontsize{26}{28}\selectfont\bfseries @@NAME@@}\par
+\vspace{3pt}
+{\large\bfseries\color{accent}@@TITLE@@}\par
+\vspace{5pt}
+@@BODY@@
+\end{paracol}
+\end{document}

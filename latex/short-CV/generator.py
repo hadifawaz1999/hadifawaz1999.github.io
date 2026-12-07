@@ -12,9 +12,9 @@ from pylatexenc.latex2text import LatexNodes2Text
 import bibtexparser
 
 HERE = Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = HERE.parent.parent
 SITE = "https://ai-fawaz.fr/"
-CONFIG = {
+DEFAULT_CONFIG = {
     "sections": {
         "research_interests": True,
         "biography": False,
@@ -69,6 +69,10 @@ CONFIG = {
     "news_limit": 10,
 }
 
+CONFIG = DEFAULT_CONFIG.copy()
+LANG = "en"
+TRANSLATIONS = {}
+
 ESC = {"\\": r"\textbackslash{}", "&": r"\&", "%": r"\%", "$": r"\$",
        "#": r"\#", "_": r"\_", "{": r"\{", "}": r"\}",
        "~": r"\textasciitilde{}", "^": r"\textasciicircum{}"}
@@ -111,6 +115,8 @@ class RichText(HTMLParser):
             self.parts.append(" ")
 
 def rich(value):
+    if isinstance(value, str):
+        value = TRANSLATIONS.get(value, value)
     if isinstance(value, list):
         return ", ".join(rich(v) for v in value)
     parser = RichText()
@@ -134,7 +140,7 @@ def field(label, value):
 
 def section(title, rows):
     body = "".join(rows)
-    return r"\section{" + escape(title) + "}\n" + body if body.strip() else ""
+    return r"\section{" + escape(TRANSLATIONS.get(title, title)) + "}\n" + body if body.strip() else ""
 
 def dated(rows):
     return [entry(r.get("date"), rich(r.get("content"))) for r in rows]
@@ -198,14 +204,15 @@ def generate():
     teaching = load("jsons/teaching-resources.json")
     software = load("jsons/open-source.json")["projects"]
     parts = []
+    sidebar = []
     def add(key, title, rows):
         if CONFIG["sections"][key]:
-            parts.append(section(title, rows))
+            (sidebar if key in ("research_interests", "skills") else parts).append(section(title, rows))
     add("research_interests", "Research interests", [rich(p["keywords"]) + "\n"])
     add("biography", "Biography", [rich(p["abstract"]) + "\n"])
     # The current appointment is in profil.json, not the historical experience list.
     add("experience", "Professional experience", [
-        entry(CONFIG["appointment_date"], rich(p["title"]), rich(p["contact"]["employer"]))
+        entry(CONFIG["appointment_date"], rich(CONFIG["headline"]), rich(p["contact"]["employer"]))
     ] + [entry(r["date"], rich(r["type"]), rich(r["places"]), rich(r.get("duration")),
                desc(r.get("about")), field("Supervisors", r.get("supervisors")) if CONFIG["include_partners"] else "")
          for r in b["experience"]])
@@ -252,19 +259,21 @@ def generate():
         value = p["links"].get(key)
         if isinstance(value, str) and value.startswith(("https://", "http://")):
             profiles.append(link(escape(key.upper() if key == "hal" else key.title()), value))
-    photo = r"\includegraphics[width=2.2cm]{\detokenize{" + str(ROOT / p["image"]) + "}}" if CONFIG["photo"] else ""
+    photo = r"\includegraphics[width=3.0cm]{\detokenize{" + str(ROOT / p["image"]) + "}}" if CONFIG["photo"] else ""
     template = (HERE / "template.tex").read_text(encoding="utf-8")
     values = {"NAME": rich(p["name"]), "TITLE": rich(CONFIG["headline"] or p["title"]),
-              "CONTACT": r" \enspace\textbar\enspace ".join(contact), "LINKS": r" \enspace\textbar\enspace ".join(profiles),
-              "PHOTO": photo, "BODY": "\n".join(parts)}
+              "CONTACT": r"\par ".join(contact), "LINKS": r"\par ".join(profiles),
+              "PHOTO": photo, "BODY": "\n".join(parts), "SIDEBAR": "\n".join(sidebar)}
     return re.sub(r"@@([A-Z]+)@@", lambda m: values[m.group(1)], template)
 
-def main():
+def main(config, lang="en", translations=None):
+    global CONFIG, LANG, TRANSLATIONS
+    CONFIG, LANG, TRANSLATIONS = config, lang, translations or {}
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--tex-only", action="store_true", help="Generate LaTeX without compiling")
     args = parser.parse_args()
-    output = HERE / "build"
-    output.mkdir(exist_ok=True)
+    output = HERE / "build" / LANG
+    output.mkdir(parents=True, exist_ok=True)
     (output / "cv.tex").write_text(generate(), encoding="utf-8")
     print(output / "cv.tex")
     if not args.tex_only:
@@ -273,5 +282,4 @@ def main():
         subprocess.run(["latexmk", "-lualatex", "-interaction=nonstopmode", "-halt-on-error", "cv.tex"], cwd=output, check=True)
         print(output / "cv.pdf")
 
-if __name__ == "__main__":
-    main()
+
