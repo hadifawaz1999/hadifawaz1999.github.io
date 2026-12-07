@@ -207,7 +207,7 @@ def generate():
     sidebar = []
     def add(key, title, rows):
         if CONFIG["sections"][key]:
-            (sidebar if key in ("research_interests", "skills") else parts).append(section(title, rows))
+            (sidebar if key in ("research_interests", "skills", "education", "awards", "software", "certificates") else parts).append(section(title, rows))
     add("research_interests", "Research interests", [rich(p["keywords"]) + "\n"])
     add("biography", "Biography", [rich(p["abstract"]) + "\n"])
     # The current appointment is in profil.json, not the historical experience list.
@@ -259,10 +259,10 @@ def generate():
         value = p["links"].get(key)
         if isinstance(value, str) and value.startswith(("https://", "http://")):
             profiles.append(link(escape(key.upper() if key == "hal" else key.title()), value))
-    photo = r"\includegraphics[width=3.0cm]{\detokenize{" + str(ROOT / p["image"]) + "}}" if CONFIG["photo"] else ""
+    photo = r"\includegraphics[width=2.5cm]{\detokenize{" + str(ROOT / p["image"]) + "}}" if CONFIG["photo"] else ""
     template = (HERE / "template.tex").read_text(encoding="utf-8")
     values = {"NAME": rich(p["name"]), "TITLE": rich(CONFIG["headline"] or p["title"]),
-              "CONTACT": r"\par ".join(contact), "LINKS": r"\par ".join(profiles),
+              "CONTACT": r" \enspace\textbar\enspace ".join(contact), "LINKS": r" \enspace\textbar\enspace ".join(profiles),
               "PHOTO": photo, "BODY": "\n".join(parts), "SIDEBAR": "\n".join(sidebar)}
     return re.sub(r"@@([A-Z]+)@@", lambda m: values[m.group(1)], template)
 

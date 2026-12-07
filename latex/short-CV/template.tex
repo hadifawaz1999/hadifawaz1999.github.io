@@ -1,43 +1,58 @@
 \documentclass[10pt,a4paper]{article}
-\usepackage[margin=1.15cm]{geometry}
-\usepackage{fontspec,xcolor,graphicx,paracol,tikz,eso-pic,needspace}
+\usepackage[top=1cm,bottom=1cm,left=1.15cm,right=1.15cm]{geometry}
+\usepackage{fontspec,xcolor,graphicx,paracol,needspace,tabularx}
 \setmainfont{Latin Modern Sans}
 \definecolor{navy}{HTML}{183348}
 \definecolor{accent}{HTML}{167D82}
 \definecolor{ink}{HTML}{233342}
-\definecolor{pale}{HTML}{BCE7E5}
+\definecolor{muted}{HTML}{526473}
+\definecolor{pale}{HTML}{DCE9EB}
 \usepackage[colorlinks=true,urlcolor=accent]{hyperref}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{2pt}
-\setlength{\columnsep}{1.05cm}
-\AddToShipoutPictureBG{\begin{tikzpicture}[remember picture,overlay]
-\fill[navy] (current page.north west) rectangle ([xshift=6.85cm]current page.south west);
-\end{tikzpicture}}
-\newif\ifside
-\renewcommand{\section}[1]{\par\Needspace{3\baselineskip}\vspace{7pt}
-{\large\bfseries\ifside\color{pale}\else\color{accent}\fi\MakeUppercase{#1}}\par
-{\ifside\color{pale}\else\color{accent}\fi\hrule height .65pt}\vspace{3pt}}
-\renewcommand{\subsection}[1]{\par\smallskip{\bfseries #1}\par}
-\newcommand{\cventry}[3]{\par\Needspace{2\baselineskip}\smallskip
-\if\relax\detokenize{#1}\relax\else
-{\footnotesize\ifside\color{pale}\else\color{accent}\fi #1}\par\fi
+\setlength{\parskip}{1pt}
+\setlength{\columnsep}{0.65cm}
+\setlength{\columnseprule}{0.4pt}
+\def\columnseprulecolor{\color{pale}}
+\setlength{\tabcolsep}{0pt}
+\renewcommand{\section}[1]{\par\Needspace{3\baselineskip}\vspace{6pt}
+{\large\bfseries\color{accent}\MakeUppercase{#1}}\par
+{\color{accent}\hrule height .7pt}\vspace{2pt}}
+\renewcommand{\subsection}[1]{\par\smallskip{\bfseries\color{navy}#1}\par}
+\newcommand{\cventry}[3]{\par\Needspace{2\baselineskip}\vspace{2pt}
+\if\relax\detokenize{#1}\relax
 {\bfseries #2}\par
-\if\relax\detokenize{#3}\relax\else{\small #3\par}\fi}
+\else
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+{\bfseries #2}&\hspace{4pt}{\footnotesize\color{accent}#1}
+\end{tabularx}\par
+\fi
+\if\relax\detokenize{#3}\relax\else{\small\color{muted}#3\par}\fi}
 \begin{document}
-\columnratio{0.29}
+\color{ink}
+\noindent\begingroup\setlength{\fboxsep}{9pt}
+\colorbox{navy}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\color{white}\hypersetup{urlcolor=white}
+\if\relax\detokenize{@@PHOTO@@}\relax
+\begin{minipage}{\linewidth}
+\else
+\begin{minipage}{.79\linewidth}
+\fi
+{\fontsize{25}{28}\selectfont\bfseries @@NAME@@}\par
+\vspace{2pt}{\large @@TITLE@@}\par
+\vspace{4pt}{\small @@CONTACT@@\par @@LINKS@@}
+\end{minipage}%
+\if\relax\detokenize{@@PHOTO@@}\relax\else
+\hfill\begin{minipage}{.19\linewidth}\raggedleft @@PHOTO@@\end{minipage}
+\fi
+\end{minipage}}\endgroup
+\par\vspace{4pt}
+\columnratio{0.42}
 \begin{paracol}{2}
-\sidetrue\color{white}\hypersetup{urlcolor=pale}\raggedright
-\begin{center}@@PHOTO@@\end{center}
-\vspace{5pt}
-{\small @@CONTACT@@\par\medskip @@LINKS@@}
+\raggedright
 @@SIDEBAR@@
 \switchcolumn
-\sidefalse\color{ink}\hypersetup{urlcolor=accent}\raggedright
-{\fontsize{26}{28}\selectfont\bfseries @@NAME@@}\par
-\vspace{3pt}
-{\large\bfseries\color{accent}@@TITLE@@}\par
-\vspace{5pt}
+\raggedright
 @@BODY@@
 \end{paracol}
 \end{document}
