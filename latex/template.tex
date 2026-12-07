@@ -1,0 +1,35 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=1.8cm]{geometry}
+\usepackage{fontspec}
+\usepackage{xcolor,graphicx,needspace,titlesec,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=blue!55!black]{hyperref}
+\setmainfont{Latin Modern Roman}
+\definecolor{accent}{HTML}{25476A}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\titleformat{\section}{\Large\bfseries\color{accent}}{}{0pt}{}[\titlerule]
+\titleformat{\subsection}{\normalsize\bfseries\color{accent}}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[R]{\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\newcommand{\cventry}[3]{%
+  \Needspace{3\baselineskip}%
+  \par\smallskip\noindent
+  \hangindent=2.4cm\hangafter=1
+  \makebox[2.4cm][l]{\small\color{accent}#1}\textbf{#2}\par
+  \if\relax\detokenize{#3}\relax\else
+    {\leftskip=2.4cm\small #3\par}%
+  \fi
+}
+\begin{document}
+\begin{center}
+@@PHOTO@@\par
+{\Huge\bfseries\color{accent} @@NAME@@}\par
+\medskip
+@@TITLE@@\par
+\smallskip
+{\small @@CONTACT@@\par @@LINKS@@}
+\end{center}
+@@BODY@@
+\end{document}
