@@ -1,3 +1,4 @@
+import { openImageLightbox } from "../components/image-lightbox.js";
 import { loadJSON, element, link } from "../core/data.js";
 export async function renderBlogs() {
   const blogs = await loadJSON("blogs/blogs.json");
@@ -30,14 +31,18 @@ function preview(blog, featured = false) {
     featured ? "blog-preview blog-preview-featured" : "blog-preview",
   );
   if (blog.image_source) {
-    const cover = link("", blogURL(blog));
-    cover.className = "blog-preview-cover";
-    cover.setAttribute("aria-label", "Open " + blog.title);
+    const cover = element("button", null, "blog-preview-cover");
+    cover.type = "button";
+    cover.setAttribute("aria-label", "View full-size image for " + blog.title);
     const img = element("img");
     img.src = blog.image_source;
     img.alt = "";
     img.loading = "lazy";
-    cover.append(img);
+    const zoom = element("span", null, "publication-zoom");
+    zoom.setAttribute("aria-hidden", "true");
+    zoom.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6M7 10h6m-3-3v6"/></svg>';
+    cover.append(img, zoom);
+    cover.addEventListener("click", () => openImageLightbox(img.src, blog.title));
     row.append(cover);
     img.addEventListener("error", () => cover.remove());
   }

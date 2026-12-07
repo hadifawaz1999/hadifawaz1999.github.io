@@ -1,12 +1,20 @@
 [
   {
+    "title": "ECG + 3D Heart Synchronization",
+    "slug": "ecg-heart-sync-3d",
+    "description": "Interactive 3D visualization of the human heart synchronized with an ECG signal, illustrating the relationship between electrical activity and cardiac motion in real time.",
+    "categories": ["Data Visualization", "Medical AI", "3D Visualization"],
+    "date": "2026-12-07",
+    "author": "Ali Ismail-Fawaz",
+    "url": "./ecg-3d/",
+    "featured": true,
+    "image_source": "blogs/images/ecg-3d.svg"
+  },
+  {
     "title": "Parallel Pixel Lab",
     "slug": "cpu-vs-gpu",
     "description": "An interactive playground for exploring image processing, RGB color representation, and parallel computing through visual comparisons of CPU and GPU architectures.",
-    "categories": [
-      "Parallel Computing",
-      "Image Processing"
-    ],
+    "categories": ["Parallel Computing", "Image Processing"],
     "date": "2026-11-25",
     "author": "Ali Ismail-Fawaz",
     "url": "./cpu-vs-gpu/",
@@ -17,24 +25,18 @@
     "title": "Discriminative vs Generative Models",
     "slug": "disc-vs-gen",
     "description": "Understanding the fundamental differences between discriminative and generative machine learning models.",
-    "categories": [
-      "Machine Learning",
-      "Probability"
-    ],
+    "categories": ["Machine Learning", "Probability"],
     "date": "2026-06-20",
     "author": "Ali Ismail-Fawaz",
     "url": "./disc-vs-gen/",
     "featured": true,
-    "image_source": "blogs/disc-vs-gen/experiment_outputs/figures/02-generative-model.png"
+    "image_source": "blogs/images/disc-vs-gen.svg"
   },
   {
-    "title": "ECG + Heart Synchronization",
+    "title": "ECG + 2D Heart Synchronization",
     "slug": "ecg-heart-sync",
-    "description": "Interactive visualization showing how ECG waveform phases synchronize with atrial and ventricular contraction.",
-    "categories": [
-      "Data Visualization",
-      "Medical AI"
-    ],
+    "description": "Interactive 2D visualization showing how ECG waveform phases synchronize with atrial and ventricular contraction using an animated schematic of the human heart.",
+    "categories": ["Data Visualization", "Medical AI", "2D Visualization"],
     "date": "2026-02-03",
     "author": "Ali Ismail-Fawaz",
     "url": "./ecg/",
@@ -45,10 +47,7 @@
     "title": "Marvel Comic Books Dataset",
     "slug": "marvel-comic-books-dataset",
     "description": "An interactive visualization of the Marvel comic books dataset, showcasing character appearances and relationships.",
-    "categories": [
-      "Data Visualization",
-      "Comics"
-    ],
+    "categories": ["Data Visualization", "Comics"],
     "date": "2025-12-21",
     "author": "Ali Ismail-Fawaz",
     "url": "./mmr/",
