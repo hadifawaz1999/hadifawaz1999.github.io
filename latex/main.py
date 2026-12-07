@@ -265,8 +265,8 @@ def main():
     print(output / "cv.tex")
     if not args.tex_only:
         if not shutil.which("latexmk"):
-            parser.error("Install latexmk and XeLaTeX, or use --tex-only")
-        subprocess.run(["latexmk", "-xelatex", "-interaction=nonstopmode", "-halt-on-error", "cv.tex"], cwd=output, check=True)
+            parser.error("Install latexmk and LuaLaTeX, or use --tex-only")
+        subprocess.run(["latexmk", "-lualatex", "-interaction=nonstopmode", "-halt-on-error", "cv.tex"], cwd=output, check=True)
         print(output / "cv.pdf")
 
 if __name__ == "__main__":

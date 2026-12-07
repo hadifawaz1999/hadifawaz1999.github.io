@@ -5,7 +5,7 @@ Uses the website JSON and BibTeX directly; no duplicated CV database.
 On Ubuntu:
 
 ```bash
-sudo apt install latexmk texlive-xetex texlive-latex-extra lmodern
+sudo apt install latexmk texlive-luatex texlive-latex-extra lmodern
 cd latex
 python3 -m venv .venv
 source .venv/bin/activate
