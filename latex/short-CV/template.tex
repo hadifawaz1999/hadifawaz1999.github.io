@@ -1,6 +1,6 @@
 \documentclass[10pt,a4paper]{article}
 \usepackage[top=1cm,bottom=1cm,left=1.15cm,right=1.15cm]{geometry}
-\usepackage{fontspec,xcolor,graphicx,paracol,needspace,tabularx}
+\usepackage{fontspec,xcolor,graphicx,multicol,needspace,tabularx}
 \setmainfont{Latin Modern Sans}
 \definecolor{navy}{HTML}{183348}
 \definecolor{accent}{HTML}{167D82}
@@ -15,8 +15,8 @@
 \setlength{\columnseprule}{0.4pt}
 \def\columnseprulecolor{\color{pale}}
 \setlength{\tabcolsep}{0pt}
-\renewcommand{\section}[1]{\par\Needspace{3\baselineskip}\vspace{6pt}
-{\large\bfseries\color{accent}\MakeUppercase{#1}}\par
+\renewcommand{\section}[1]{\par\Needspace{3\baselineskip}\vspace{4pt}
+{\normalsize\bfseries\color{accent}\MakeUppercase{#1}}\par
 {\color{accent}\hrule height .7pt}\vspace{2pt}}
 \renewcommand{\subsection}[1]{\par\smallskip{\bfseries\color{navy}#1}\par}
 \newcommand{\cventry}[3]{\par\Needspace{2\baselineskip}\vspace{2pt}
@@ -27,7 +27,15 @@
 {\bfseries #2}&\hspace{4pt}{\footnotesize\color{accent}#1}
 \end{tabularx}\par
 \fi
-\if\relax\detokenize{#3}\relax\else{\small\color{muted}#3\par}\fi}
+\if\relax\detokenize{#3}\relax\else{\fontsize{8.5}{10}\selectfont\color{muted}#3\par}\fi}
+\newcommand{\pubentry}[5]{%
+\par\vspace{2pt}\noindent
+\begin{minipage}{\linewidth}
+\fontsize{8}{9.3}\selectfont\raggedright
+{\bfseries #2} {\color{accent}(#1)}\par
+{\color{muted}#3\par
+\textit{#4}}\if\relax\detokenize{#5}\relax\else\enspace #5\fi\par
+\end{minipage}\par}
 \begin{document}
 \color{ink}
 \noindent\begingroup\setlength{\fboxsep}{9pt}

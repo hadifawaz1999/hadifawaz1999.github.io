@@ -190,7 +190,7 @@ def publications():
                         links.append(link(label, e[key]))
                 if e.get("doi"):
                     links.append(link("DOI", "https://doi.org/" + e["doi"]))
-            rows.append(entry(year, clean(e.get("title", e["ID"])), ", ".join(authors), venue, " | ".join(links)))
+            rows.append(r"\pubentry{" + clean(year) + "}{" + clean(e.get("title", e["ID"])) + "}{" + ", ".join(authors) + "}{" + venue + "}{" + " | ".join(links) + "}\n")
         if rows:
             result.append(r"\subsection{" + escape(group) + "}\n" + "".join(rows))
     return result
@@ -204,10 +204,10 @@ def generate():
     teaching = load("jsons/teaching-resources.json")
     software = load("jsons/open-source.json")["projects"]
     parts = []
-    sidebar = []
+    publication_parts = []
     def add(key, title, rows):
         if CONFIG["sections"][key]:
-            (sidebar if key in ("research_interests", "skills", "education", "awards", "software", "certificates") else parts).append(section(title, rows))
+            (publication_parts if key == "publications" else parts).append(section(title, rows))
     add("research_interests", "Research interests", [rich(p["keywords"]) + "\n"])
     add("biography", "Biography", [rich(p["abstract"]) + "\n"])
     # The current appointment is in profil.json, not the historical experience list.
@@ -263,7 +263,7 @@ def generate():
     template = (HERE / "template.tex").read_text(encoding="utf-8")
     values = {"NAME": rich(p["name"]), "TITLE": rich(CONFIG["headline"] or p["title"]),
               "CONTACT": r" \enspace\textbar\enspace ".join(contact), "LINKS": r" \enspace\textbar\enspace ".join(profiles),
-              "PHOTO": photo, "BODY": "\n".join(parts), "SIDEBAR": "\n".join(sidebar)}
+              "PHOTO": photo, "BODY": "\n".join(parts + publication_parts)}
     return re.sub(r"@@([A-Z]+)@@", lambda m: values[m.group(1)], template)
 
 def main(config, lang="en", translations=None):
