@@ -235,7 +235,19 @@ def generate():
         if rows:
             supervision.append(r"\subsection{" + labels[group] + "}\n" + "".join(rows))
     add("supervision", "Supervision", supervision)
-    add("teaching", "Teaching", [entry("", link(rich(r["title"]), r.get("url")), rich(r["level"]), desc(r.get("description"))) for r in teaching["courses"]])
+    def short_level(level):
+        labels = {
+            "ENSISA · 1st year": ("1st year eng.", "1re année ing."),
+            "ENSISA · 2nd year": ("2nd year eng.", "2e année ing."),
+            "ENSISA · 3rd year": ("3rd year eng.", "3e année ing."),
+            "FST · Master 2 · IM / IMDS / MIAGE": ("Master 2", "Master 2"),
+        }
+        return escape(labels.get(level, (level, level))[LANG == "fr"])
+
+    add("teaching", "Teaching", [
+        entry("", link(rich(r["title"]), r.get("url")) + r" {\normalfont\small (" + short_level(r["level"]) + ")}")
+        for r in teaching["courses"]
+    ])
     add("responsibilities", "Academic responsibilities", [entry(r["date"], rich(r["title"]), rich(r["place"])) for r in b["responsibilities"]])
     add("software", "Open-source software", [entry("", link(rich(r["title"]), r.get("repository")), rich(r.get("role")), desc(r.get("description"))) for r in software if CONFIG["software_ids"] is None or r["id"] in CONFIG["software_ids"]])
     for key, source, title in [("maintenance","maintainer","Software maintenance"),("mentoring","mentor","Open-source mentoring"),("tutorials","tutorial","Conference tutorials")]:
