@@ -1,0 +1,73 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[top=1cm,bottom=1cm,left=1.15cm,right=1.15cm]{geometry}
+\usepackage{fontspec,xcolor,graphicx,multicol,needspace,tabularx}
+\setmainfont{Latin Modern Sans}
+\definecolor{navy}{HTML}{183348}
+\definecolor{accent}{HTML}{167D82}
+\definecolor{ink}{HTML}{233342}
+\definecolor{muted}{HTML}{526473}
+\definecolor{pale}{HTML}{DCE9EB}
+\usepackage[colorlinks=true,urlcolor=accent]{hyperref}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1pt}
+\setlength{\columnsep}{0.65cm}
+\setlength{\columnseprule}{0.4pt}
+\def\columnseprulecolor{\color{pale}}
+\setlength{\tabcolsep}{0pt}
+\makeatletter
+\renewcommand{\section}[1]{%
+\par\addvspace{4pt}%
+{\normalsize\bfseries\color{accent}\MakeUppercase{#1}\par}%
+\nobreak
+{\color{accent}\hrule height .7pt}%
+\nobreak\vskip 2pt\nobreak
+\@afterindentfalse\@afterheading}
+\renewcommand{\subsection}[1]{%
+\par\addvspace{3pt}%
+{\bfseries\color{navy}#1\par}%
+\nobreak\@afterindentfalse\@afterheading}
+\makeatother
+\newcommand{\cventry}[3]{\par\vspace{2pt}
+\if\relax\detokenize{#1}\relax
+{\bfseries #2}\par
+\else
+\begin{tabularx}{\linewidth}{@{}X r@{}}
+{\bfseries #2}&\hspace{4pt}{\footnotesize\color{accent}#1}
+\end{tabularx}\par
+\fi
+\if\relax\detokenize{#3}\relax\else{\fontsize{8.5}{10}\selectfont\color{muted}#3\par}\fi}
+\newcommand{\pubentry}[5]{%
+\par\vspace{2pt}\noindent
+\begin{minipage}{\linewidth}
+\fontsize{8}{9.3}\selectfont\raggedright
+{\bfseries #2} {\color{accent}(#1)}\par
+{\color{muted}#3\par
+\textit{#4}}\if\relax\detokenize{#5}\relax\else\enspace #5\fi\par
+\end{minipage}\par}
+\begin{document}
+\color{ink}
+\noindent\begingroup\setlength{\fboxsep}{9pt}
+\colorbox{navy}{\begin{minipage}{\dimexpr\linewidth-2\fboxsep\relax}
+\color{white}\hypersetup{urlcolor=white}
+\if\relax\detokenize{@@PHOTO@@}\relax
+\begin{minipage}{\linewidth}
+\else
+\begin{minipage}{.79\linewidth}
+\fi
+{\fontsize{25}{28}\selectfont\bfseries @@NAME@@}\par
+\vspace{2pt}{\large @@TITLE@@}\par
+\vspace{4pt}{\small @@CONTACT@@\par @@LINKS@@}
+\end{minipage}%
+\if\relax\detokenize{@@PHOTO@@}\relax\else
+\hfill\begin{minipage}{.19\linewidth}\raggedleft @@PHOTO@@\end{minipage}
+\fi
+\end{minipage}}\endgroup
+\par\vspace{4pt}
+\begin{multicols}{2}
+\raggedright
+\raggedcolumns
+\fontsize{9}{10.5}\selectfont
+@@BODY@@
+\end{multicols}
+\end{document}
