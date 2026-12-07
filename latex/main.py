@@ -21,17 +21,17 @@ CONFIG = {
         "experience": True,
         "education": True,
         "awards": True,
-        "publications": True,
-        "projects": True,
-        "supervision": True,
+        "publications": False,
+        "projects": False,
+        "supervision": False,
         "teaching": True,
-        "responsibilities": True,
+        "responsibilities": False,
         "software": True,
-        "maintenance": True,
-        "mentoring": True,
-        "tutorials": True,
-        "talks": True,
-        "reviewer": True,
+        "maintenance": False,
+        "mentoring": False,
+        "tutorials": False,
+        "talks": False,
+        "reviewer": False,
         "subreviewer": False,
         "skills": True,
         "certificates": False,
@@ -44,6 +44,10 @@ CONFIG = {
                 "email": True, "phone": False},
     "profile_links": ["scholar", "orcid", "github", "hal"],
     "photo": False,
+    "education_limit": 3,  # None = all qualifications
+    "award_limit": 1,  # None = all awards
+    "headline": "Associate Professor in Computer Science | Machine Learning",
+    "appointment_date": "2025–present",
     "publication_categories": {
         "International journals": True,
         "International conferences": True,
@@ -59,9 +63,9 @@ CONFIG = {
     "student_groups": {"phd": True, "graduated": True, "postdoc": True,
                        "engineers": True, "past_engineers": True,
                        "master": True, "past_master": True},
-    "include_partners": True,
-    "include_descriptions": True,
-    "software_ids": None,  # None = all; e.g. ["aeon"]
+    "include_partners": False,
+    "include_descriptions": False,
+    "software_ids": ["aeon"],  # None = all projects
     "news_limit": 10,
 }
 
@@ -201,12 +205,12 @@ def generate():
     add("biography", "Biography", [rich(p["abstract"]) + "\n"])
     # The current appointment is in profil.json, not the historical experience list.
     add("experience", "Professional experience", [
-        entry("", rich(p["title"]), rich(p["contact"]["employer"]))
+        entry(CONFIG["appointment_date"], rich(p["title"]), rich(p["contact"]["employer"]))
     ] + [entry(r["date"], rich(r["type"]), rich(r["places"]), rich(r.get("duration")),
                desc(r.get("about")), field("Supervisors", r.get("supervisors")) if CONFIG["include_partners"] else "")
          for r in b["experience"]])
-    add("education", "Education", [entry(r["date"], rich(r["degree"]), rich(r["school"]), desc(r.get("content"))) for r in b["education"]])
-    add("awards", "Honours and awards", dated(a["awards"]))
+    add("education", "Education", [entry(r["date"], rich(r["degree"]), rich(r["school"]), desc(r.get("content"))) for r in b["education"][:CONFIG["education_limit"]]])
+    add("awards", "Honours and awards", dated(a["awards"][:CONFIG["award_limit"]]))
     if CONFIG["sections"]["publications"]:
         add("publications", "Publications", publications())
     add("projects", "Research projects", [
@@ -250,8 +254,8 @@ def generate():
             profiles.append(link(escape(key.upper() if key == "hal" else key.title()), value))
     photo = r"\includegraphics[width=2.2cm]{\detokenize{" + str(ROOT / p["image"]) + "}}" if CONFIG["photo"] else ""
     template = (HERE / "template.tex").read_text(encoding="utf-8")
-    values = {"NAME": rich(p["name"]), "TITLE": rich(p["title"]),
-              "CONTACT": r" \quad ".join(contact), "LINKS": r" \quad ".join(profiles),
+    values = {"NAME": rich(p["name"]), "TITLE": rich(CONFIG["headline"] or p["title"]),
+              "CONTACT": r" \enspace\textbar\enspace ".join(contact), "LINKS": r" \enspace\textbar\enspace ".join(profiles),
               "PHOTO": photo, "BODY": "\n".join(parts)}
     return re.sub(r"@@([A-Z]+)@@", lambda m: values[m.group(1)], template)
 
