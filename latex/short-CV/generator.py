@@ -279,6 +279,9 @@ def main(config, lang="en", translations=None):
     if not args.tex_only:
         if not shutil.which("latexmk"):
             parser.error("Install latexmk and LuaLaTeX, or use --tex-only")
+        # Remove stale auxiliary files from previous template versions.
+        for suffix in (".aux", ".out", ".toc", ".fls", ".fdb_latexmk", ".log"):
+            (output / ("cv" + suffix)).unlink(missing_ok=True)
         subprocess.run(["latexmk", "-lualatex", "-interaction=nonstopmode", "-halt-on-error", "cv.tex"], cwd=output, check=True)
         print(output / "cv.pdf")
 
