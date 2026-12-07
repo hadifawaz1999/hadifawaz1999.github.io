@@ -296,5 +296,7 @@ def main(config, lang="en", translations=None):
             (output / ("cv" + suffix)).unlink(missing_ok=True)
         subprocess.run(["latexmk", "-lualatex", "-interaction=nonstopmode", "-halt-on-error", "cv.tex"], cwd=output, check=True)
         print(output / "cv.pdf")
+        return output / "cv.pdf"
+    return None
 
 
