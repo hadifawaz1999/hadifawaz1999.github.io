@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="title"><title id="title">ECG and heart synchronization</title><defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#515866" stroke-width="1" opacity=".55"/></pattern><linearGradient id="heart" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2a0ad"/><stop offset="1" stop-color="#b84f71"/></linearGradient></defs><rect width="640" height="420" rx="18" fill="#22252c"/><rect x="22" y="22" width="596" height="376" rx="14" fill="url(#grid)"/><g transform="translate(0 5)"><path d="M320 260 C290 235 194 171 194 109 C194 48 271 29 320 88 C369 29 446 48 446 109 C446 171 350 235 320 260Z" fill="url(#heart)" stroke="#ffd0d8" stroke-width="3"/><path d="M320 88 C310 117 331 143 320 171 S310 220 320 260" fill="none" stroke="#ffd0d8" stroke-width="3" opacity=".45"/><path d="M218 128 C250 104 285 112 320 145 C355 112 390 104 422 128" fill="none" stroke="#ffd0d8" stroke-width="3" opacity=".45"/></g><path d="M38 310H91 Q105 310 114 292 Q125 275 137 310 H181 L199 322 L221 245 L244 350 L261 310 H302 Q324 310 341 285 Q360 264 380 310 H432 Q446 310 455 292 Q466 275 478 310 H510 L526 322 L548 245 L570 350 L586 310 H602" fill="none" stroke="#22252c" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><path d="M38 310H91 Q105 310 114 292 Q125 275 137 310 H181 L199 322 L221 245 L244 350 L261 310 H302 Q324 310 341 285 Q360 264 380 310 H432 Q446 310 455 292 Q466 275 478 310 H510 L526 322 L548 245 L570 350 L586 310 H602" fill="none" stroke="#a8c7fa" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="221" cy="245" r="7" fill="#e5e7eb"/><path d="M221 235V210" stroke="#a8c7fa" stroke-width="2" stroke-dasharray="4 5"/><text x="320" y="382" fill="#e5e7eb" font-family="system-ui,sans-serif" font-size="21" font-weight="600" text-anchor="middle" letter-spacing="2">ECG · HEART SYNCHRONIZATION</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#222b3b"/><stop offset="1" stop-color="#11151e"/></linearGradient>
+<radialGradient id="heart" cx=".29" cy=".24" r=".85"><stop stop-color="#ffb0ac"/><stop offset=".35" stop-color="#df6675"/><stop offset=".75" stop-color="#a72d50"/><stop offset="1" stop-color="#501b3a"/></radialGradient>
+<linearGradient id="artery"><stop stop-color="#802b4c"/><stop offset=".5" stop-color="#f68c91"/><stop offset="1" stop-color="#9e3454"/></linearGradient>
+<linearGradient id="vein"><stop stop-color="#394a82"/><stop offset=".5" stop-color="#a8b8ec"/><stop offset="1" stop-color="#515b91"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#a8c7fa" stroke-opacity=".08"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="body"><path d="M221 147C181 105 121 130 113 188C91 259 162 334 244 374C270 385 318 303 333 248C355 171 312 123 265 145C249 151 239 159 221 147Z"/></clipPath>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/><rect width="800" height="450" fill="url(#grid)"/>
+<g stroke="#a8c7fa" stroke-width="1" opacity=".15" fill="none"><rect x="55" y="72" width="330" height="320" rx="12"/><path d="M220 72V392M55 232H385" stroke-dasharray="4 6"/></g>
+<g stroke-linejoin="round" stroke-linecap="round">
+<path d="M151 174V85H179V166M151 238V345H179V249" fill="#718bc5" stroke="#a8c7fa" stroke-width="2"/>
+<path d="M225 175V104Q225 65 263 65Q303 65 303 104V123H276V105Q276 92 263 92Q252 92 252 105V175" fill="#d96b83" stroke="#f3a5b1" stroke-width="2"/>
+<path d="M205 245V139Q205 115 232 115H340V141H237V245" fill="#718bc5" stroke="#a8c7fa" stroke-width="2"/>
+<path d="M274 171H351V194H274M274 207H351V230H274" fill="#d96b83" stroke="#f3a5b1" stroke-width="2"/>
+<path d="M219 155C180 123 119 141 112 196C99 258 158 333 242 374C270 385 318 303 333 248C350 181 306 132 263 153C245 162 236 168 219 155Z" fill="#bd526b" stroke="#f2a0af" stroke-width="3"/>
+<path d="M208 171C177 149 137 160 133 195Q130 222 153 237L208 228Z" fill="#526fa8" stroke="#a8c7fa" stroke-width="2"/>
+<path d="M245 173Q294 145 311 190Q320 217 293 234L245 228Z" fill="#ed8999" stroke="#ffc0c8" stroke-width="2"/>
+<path d="M146 249Q173 238 208 242L220 333Q167 300 146 249Z" fill="#526fa8" stroke="#a8c7fa" stroke-width="2"/>
+<path d="M246 242Q276 237 308 249Q290 313 245 351L231 262Z" fill="#ed8999" stroke="#ffc0c8" stroke-width="2"/>
+<path d="M208 171L208 228M245 173V228M220 241L232 344" fill="none" stroke="#f2a0af" stroke-width="7"/>
+<path d="M151 238L176 248L204 235M247 235L273 248L298 237" fill="none" stroke="#f8e5e9" stroke-width="3"/>
+<g font-family="Arial,sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#fff"><text x="170" y="200">RA</text><text x="278" y="200">LA</text><text x="183" y="276">RV</text><text x="267" y="278">LV</text></g>
+<g fill="none" stroke="#83ead3" stroke-width="2.5" stroke-dasharray="4 5"><path d="M145 174Q175 185 214 228L231 253L239 317M231 253L184 294"/></g><circle cx="145" cy="174" r="5" fill="#83ead3"/><circle cx="214" cy="228" r="4" fill="#83ead3"/>
+</g>
+<g font-family="Arial,sans-serif"><text x="411" y="104" fill="#a8c7fa" font-size="13" letter-spacing="3">ELECTRICAL ACTIVITY</text><text x="411" y="147" fill="#e5e7eb" font-size="34" font-weight="bold">ECG × 2D</text><text x="411" y="173" fill="#a1a7b3" font-size="15">Cardiac synchronization</text></g>
+<rect x="405" y="204" width="350" height="125" rx="9" fill="#101722" stroke="#394658"/>
+<path d="M420 277H445Q455 277 462 266Q470 253 480 277H494L501 285L511 222L522 305L532 277H553Q570 246 587 277H616Q626 277 633 266Q641 253 651 277H665L672 285L682 222L693 305L703 277H740" fill="none" stroke="#83ead3" stroke-width="8" opacity=".35" filter="url(#glow)"/>
+<path d="M420 277H445Q455 277 462 266Q470 253 480 277H494L501 285L511 222L522 305L532 277H553Q570 246 587 277H616Q626 277 633 266Q641 253 651 277H665L672 285L682 222L693 305L703 277H740" fill="none" stroke="#83ead3" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511 204V329" stroke="#a8c7fa" stroke-dasharray="4 5" opacity=".5"/><circle cx="511" cy="222" r="4" fill="#e5fff7"/>
+<g font-family="Arial,sans-serif" font-size="12" fill="#a1a7b3" letter-spacing="2"><text x="411" y="358">SIGNAL</text><text x="655" y="358">MOTION</text></g><path d="M480 354H642M635 348L642 354L635 360" fill="none" stroke="#a8c7fa" stroke-width="1.5"/>
+<rect x="35" y="30" width="54" height="28" rx="5" fill="#a8c7fa"/><text x="62" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#191b20">2D</text>
+</svg>

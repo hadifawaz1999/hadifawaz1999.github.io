@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#222b3b"/><stop offset="1" stop-color="#11151e"/></linearGradient>
+<radialGradient id="heart" cx=".29" cy=".24" r=".85"><stop stop-color="#ffb0ac"/><stop offset=".35" stop-color="#df6675"/><stop offset=".75" stop-color="#a72d50"/><stop offset="1" stop-color="#501b3a"/></radialGradient>
+<linearGradient id="artery"><stop stop-color="#802b4c"/><stop offset=".5" stop-color="#f68c91"/><stop offset="1" stop-color="#9e3454"/></linearGradient>
+<linearGradient id="vein"><stop stop-color="#394a82"/><stop offset=".5" stop-color="#a8b8ec"/><stop offset="1" stop-color="#515b91"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#a8c7fa" stroke-opacity=".08"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="5"/></filter>
+<clipPath id="body"><path d="M221 147C181 105 121 130 113 188C91 259 162 334 244 374C270 385 318 303 333 248C355 171 312 123 265 145C249 151 239 159 221 147Z"/></clipPath>
+</defs>
+<rect width="800" height="450" fill="url(#bg)"/><rect width="800" height="450" fill="url(#grid)"/>
+<g fill="none" stroke="#a8c7fa" opacity=".18"><ellipse cx="224" cy="245" rx="164" ry="150" stroke-dasharray="5 9"/><ellipse cx="224" cy="245" rx="176" ry="67" transform="rotate(-22 224 245)"/><path d="M224 83V401M48 245H400" stroke-dasharray="3 8"/></g>
+<ellipse cx="226" cy="388" rx="95" ry="13" fill="#090c14" opacity=".6" filter="url(#glow)"/>
+<path d="M180 169L162 75Q177 60 196 75L216 164" fill="url(#vein)" stroke="#394a82" stroke-width="2"/>
+<path d="M227 169C218 120 207 65 249 54C285 44 311 72 308 111L282 111C283 84 258 78 252 100L260 170Z" fill="url(#artery)" stroke="#96334f" stroke-width="2"/>
+<path d="M250 145C273 107 311 104 347 119L340 145C302 130 286 150 280 178Z" fill="url(#vein)"/>
+<path d="M221 147C181 105 121 130 113 188C91 259 162 334 244 374C270 385 318 303 333 248C355 171 312 123 265 145C249 151 239 159 221 147Z" fill="url(#heart)" stroke="#e88a97" stroke-width="1.5"/>
+<g clip-path="url(#body)" fill="none" stroke-linecap="round">
+<path d="M218 143C191 181 200 217 231 248C256 278 260 327 244 375" stroke="#742341" stroke-width="10" opacity=".5"/>
+<path d="M215 154C196 190 205 218 231 249C252 275 254 310 249 343M230 247C197 235 167 250 151 283M242 267C272 249 294 226 305 198M206 205C178 194 155 201 137 221" stroke="#ffc0a5" stroke-width="3" opacity=".85"/>
+<path d="M182 242L174 270M280 238L287 263M161 204L155 185M249 301L275 317" stroke="#f7a18e" stroke-width="2"/>
+<path d="M128 183Q156 137 197 164" stroke="#ffd0c5" stroke-width="12" opacity=".18" filter="url(#glow)"/>
+</g>
+<g font-family="Arial,sans-serif"><text x="411" y="104" fill="#a8c7fa" font-size="13" letter-spacing="3">ELECTRICAL ACTIVITY</text><text x="411" y="147" fill="#e5e7eb" font-size="34" font-weight="bold">ECG × 3D</text><text x="411" y="173" fill="#a1a7b3" font-size="15">Cardiac synchronization</text></g>
+<rect x="405" y="204" width="350" height="125" rx="9" fill="#101722" stroke="#394658"/>
+<path d="M420 277H445Q455 277 462 266Q470 253 480 277H494L501 285L511 222L522 305L532 277H553Q570 246 587 277H616Q626 277 633 266Q641 253 651 277H665L672 285L682 222L693 305L703 277H740" fill="none" stroke="#83ead3" stroke-width="8" opacity=".35" filter="url(#glow)"/>
+<path d="M420 277H445Q455 277 462 266Q470 253 480 277H494L501 285L511 222L522 305L532 277H553Q570 246 587 277H616Q626 277 633 266Q641 253 651 277H665L672 285L682 222L693 305L703 277H740" fill="none" stroke="#83ead3" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511 204V329" stroke="#a8c7fa" stroke-dasharray="4 5" opacity=".5"/><circle cx="511" cy="222" r="4" fill="#e5fff7"/>
+<g font-family="Arial,sans-serif" font-size="12" fill="#a1a7b3" letter-spacing="2"><text x="411" y="358">SIGNAL</text><text x="655" y="358">MOTION</text></g><path d="M480 354H642M635 348L642 354L635 360" fill="none" stroke="#a8c7fa" stroke-width="1.5"/>
+<rect x="35" y="30" width="54" height="28" rx="5" fill="#a8c7fa"/><text x="62" y="49" text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" font-size="15" fill="#191b20">3D</text>
+</svg>
